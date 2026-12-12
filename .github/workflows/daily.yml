@@ -1,0 +1,121 @@
+name: Daily public notice index
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 23 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: daily-public-feed
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify public source lists and sanitize index
+        run: |
+          python3 - <<'PY'
+          import json,re,time,urllib.request,urllib.parse
+          from datetime import datetime,timezone,timedelta
+          from html.parser import HTMLParser
+          from pathlib import Path
+          KST=timezone(timedelta(hours=9))
+          MIRROR='https://pasanja.ai.kr/'
+          COURT='https://www.scourt.go.kr/portal/notice/realestate/RealNoticeList.work'
+          ONBID='https://www.onbid.co.kr/'
+          REGIONS=('서울특별시','경기도','인천광역시','부산광역시','대구광역시','대전광역시','광주광역시','울산광역시','세종특별자치시','강원특별자치도','강원도','충청북도','충청남도','전북특별자치도','전라북도','전라남도','경상북도','경상남도','제주특별자치도')
+          TAGS=('부동산','동산/비품/재고','차량/중장비','채권','지식재산권','지분/주식','회원권','기타','지분','상가','아파트','토지','임차인 있음','농지증','권리 확인')
+          def fetch(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'BankruptcyNoticeMonitor/1.0 (public notices only)','Accept':'text/html,application/xhtml+xml'})
+              with urllib.request.urlopen(req,timeout=12) as r:
+                  raw=r.read(8*1024*1024+1)
+                  if r.status!=200 or len(raw)>8*1024*1024:raise ValueError('invalid response')
+                  return raw.decode(r.headers.get_content_charset() or 'utf-8',errors='replace')
+          class Table(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True);self.rows=[];self.row=None;self.cell=None;self.link=None;self.text=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='tr':self.row=[]
+                  if tag=='td' and self.row is not None:self.cell={'text':[],'links':[]}
+                  if tag=='a' and self.cell is not None:
+                      self.link={'href':a.get('href',''),'text':[]};self.cell['links'].append(self.link)
+              def handle_data(self,data):
+                  v=data.strip()
+                  if not v:return
+                  self.text.append(v)
+                  if self.cell is not None:self.cell['text'].append(v)
+                  if self.link is not None:self.link['text'].append(v)
+              def handle_endtag(self,tag):
+                  if tag=='a':self.link=None
+                  if tag=='td' and self.cell is not None and self.row is not None:self.row.append(self.cell);self.cell=None
+                  if tag=='tr' and self.row is not None:self.rows.append(self.row);self.row=None;self.cell=None
+          def table(s):
+              p=Table();p.feed(s);return p
+          def txt(c):return ' '.join(c['text'])
+          def page(i):
+              p=table(fetch(MIRROR+'?page='+str(i)))
+              total=re.search(r'총\s*([\d,]+)\s*건',' '.join(p.text))
+              if not total:raise ValueError('list total unavailable')
+              rows={}
+              for r in p.rows:
+                  if len(r)<5 or not re.fullmatch(r'\d{4,8}',txt(r[0])):continue
+                  n=int(txt(r[0]));a=next((x for x in r[2]['links'] if re.search(r'seq_id='+str(n)+r'(?:&|$)',x['href'])),None)
+                  if not a or n in rows:raise ValueError('ID mismatch or duplicate '+str(n))
+                  raw_court=txt(r[1]);raw_tags=txt(r[3]);price_date=txt(r[4]);raw_title=' '.join(a['text'])
+                  date=re.search(r'\b\d{4}-\d{2}-\d{2}\b',price_date);price=re.search(r'([\d,]+)\s*원',price_date)
+                  if not raw_title or not raw_court or not date:raise ValueError('missing basic fields '+str(n))
+                  court_match=re.match(r'^([가-힣]{2,12}(?:회생법원|지방법원|고등법원|법원)(?:\s+[가-힣]{2,8}지원)?)',raw_court)
+                  court=court_match.group(1) if court_match else '관할 미확인'
+                  region=next((s for s in REGIONS if raw_court.endswith(s)),'')
+                  tags=' '.join(t for t in TAGS if t in raw_tags) or '기타'
+                  title=tags.split(' ')[0]+' 매각 공고'
+                  for tag in ('정정','취소','환가포기'):
+                      if tag in raw_title:title+=' '+tag+' 표기'
+                  case=re.search(r'\b\d{4}\s*하(?:단|합)\s*\d+\b',raw_title)
+                  if case:title+=' '+re.sub(r'\s+','',case.group())
+                  rows[n]={'id':n,'court_region':court+(' '+region if region else ''),'title':title,'tags':tags,'posted':date.group(),'listedPrice':int(price[1].replace(',','')) if price else None,'url':MIRROR+'notice.php?seq_id='+str(n)}
+              return int(total[1].replace(',','')),rows
+          def collect():
+              rows={};pages=0;total=None;errors=[]
+              try:
+                  total,first=page(1)
+                  if not 0<total<=10000:raise ValueError('unexpected total')
+                  for i in range(1,(total+19)//20+1):
+                      if i==1:t,rs=total,first
+                      else:time.sleep(.12);t,rs=page(i)
+                      if t!=total or len(rs)!=min(20,total-(i-1)*20) or rows.keys()&rs.keys():raise ValueError('page/ID mismatch '+str(i))
+                      rows.update(rs);pages=i
+                  t,again=page(1)
+                  if t!=total or again!=first or len(rows)!=total:raise ValueError('list changed during collection')
+              except Exception as e:errors.append(type(e).__name__+': '+str(e)[:180])
+              return {'complete':not errors and total==len(rows),'reported_total':total,'verified_count':len(rows),'pages':pages,'errors':errors},rows
+          def probe(url):
+              try:
+                  p=table(fetch(url));s=' '.join(p.text)
+                  if re.search(r'access denied|접근이 차단|요청하신 페이지|captcha',s,re.I):raise ValueError('access rejected or verification required')
+                  return {'complete':False,'status':'reachable; full listing parser not verified','reported_total':None,'verified_count':None}
+              except Exception as e:return {'complete':False,'status':'failed: '+type(e).__name__+' '+str(e)[:180],'reported_total':None,'verified_count':None}
+          m,verified=collect();c=probe(COURT);o=probe(ONBID);o['status']+='; official list/results API key not configured'
+          stamp=datetime.now(KST).isoformat(timespec='seconds')
+          path=Path('data/feed.json');path.parent.mkdir(exist_ok=True)
+          prior=json.loads(path.read_text()) if path.exists() else {}
+          old={r['id']:r for r in prior.get('records',[])};merged={**old,**verified}
+          report={'checked_at_kst':stamp,'last_complete_mirror':stamp if m['complete'] else prior.get('report',{}).get('last_complete_mirror'),'court':c,'pasanja':m,'onbid':o,'initial_snapshot':not bool(prior),'new_vs_repository':len(verified.keys()-old.keys()) if prior else 0,'changed_vs_repository':sum(old[i]!=verified[i] for i in verified.keys()&old.keys()),'absent_from_mirror_not_deleted':len(old.keys()-verified.keys()) if m['complete'] else 0,'confirmed_ended':0,'official_full_reconciliation':False,'records_preserved':len(merged)}
+          path.write_text(json.dumps({'schema':1,'report':report,'records':sorted(merged.values(),key=lambda r:-r['id'])},ensure_ascii=False,separators=(',',':'))+'\n')
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - name: Commit public-only data and report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public notice index'
+            git push
+          fi
+          python3 -c 'import json; print(json.dumps(json.load(open("data/feed.json"))["report"],ensure_ascii=False,indent=2))' >> "$GITHUB_STEP_SUMMARY"
+      - name: Mark incomplete official reconciliation as failed
+        run: python3 -c 'import json,sys; r=json.load(open("data/feed.json"))["report"]; sys.exit(0 if all(r[s]["complete"] for s in ("court","pasanja","onbid")) else 1)'
