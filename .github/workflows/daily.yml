@@ -164,6 +164,15 @@ jobs:
           c=collect_court(prior.get('report',{}).get('court',{}),verified,old)
           stamp=datetime.now(KST).isoformat(timespec='seconds')
           report={'checked_at_kst':stamp,'last_complete_mirror':stamp if m['complete'] else prior.get('report',{}).get('last_complete_mirror'),'court':c,'pasanja':m,'onbid':o,'initial_snapshot':not bool(prior),'new_vs_repository':len(verified.keys()-old.keys()) if prior else 0,'changed_vs_repository':sum(old[i]!=verified[i] for i in verified.keys()&old.keys()),'absent_from_mirror_not_deleted':len(old.keys()-verified.keys()) if m['complete'] else 0,'confirmed_ended':0,'official_full_reconciliation':False,'records_preserved':len(merged)}
+          prior_updates=prior.get('report',{}).get('item_updates',{})
+          updates={str(i):v for i,v in prior_updates.items() if isinstance(v,str)}
+          if prior:
+              for i,r in verified.items():
+                  if old.get(i)!=r:updates[str(i)]=stamp
+              previous_court={r['id']:r for r in prior.get('report',{}).get('court',{}).get('records',[])}
+              for r in c.get('records',[]):
+                  if previous_court.get(r['id'])!=r:updates[str(r['id'])]=stamp
+          report['item_updates']=updates
           path.write_text(json.dumps({'schema':1,'report':report,'records':sorted(merged.values(),key=lambda r:-r['id'])},ensure_ascii=False,separators=(',',':'))+'\n')
           print(json.dumps(report,ensure_ascii=False,indent=2))
           PY
