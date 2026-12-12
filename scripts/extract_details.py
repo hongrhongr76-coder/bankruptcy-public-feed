@@ -33,14 +33,17 @@ def parse(text):
 def extract_schedule(text):
  lines=text.splitlines(); candidates=[]
  for i,line in enumerate(lines):
-  if not re.search(r'입찰\s*(?:마감\s*일시|마감일|일시|기한|일자)',line):continue
+  header=re.search(r'입찰\s*(?:마감\s*일시|마감일|일시|기한|일자)',line)
+  if not header:continue
+  after=re.search(r'개찰\s*(?:일시|일자|일)|최저\s*입찰|입찰보증금',line[header.end():])
+  boundary=header.end()+after.start() if after else len(line)+80
   if not re.search(r'회\s*차|차\s*수|최저\s*입찰',' '.join(lines[max(0,i-2):i+3])):continue
   rows=[]
   for row in lines[i+1:i+30]:
    m=re.match(r'^\s*(?:제\s*)?(\d{1,2})\s*(?:회차|차|회)?\s+',row)
    if not m:continue
    dm=re.search(DATE,row)
-   if not dm:continue
+   if not dm or row[m.end():dm.start()].strip() or dm.start()<max(0,header.start()-8) or dm.start()>=boundary:continue
    # A range cannot be reduced to its first date.
    if re.search(r'~|～|부터',row):continue
    try:day=datetime.date(*map(int,dm.groups())).isoformat()
