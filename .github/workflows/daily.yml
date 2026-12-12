@@ -92,8 +92,15 @@ jobs:
                   if t!=total or again!=first or len(rows)!=total:raise ValueError('list changed during collection')
               except Exception as e:errors.append(type(e).__name__+': '+str(e)[:180])
               return {'complete':not errors and total==len(rows),'reported_total':total,'verified_count':len(rows),'pages':pages,'errors':errors},rows
+          def court_fetch(url):
+              for attempt in range(3):
+                  try:return fetch(url)
+                  except urllib.error.HTTPError:raise
+                  except (urllib.error.URLError,TimeoutError,ConnectionResetError):
+                      if attempt==2:raise
+                      time.sleep(3*(attempt+1))
           def court_page(i):
-              p=table(fetch(COURT+'?pageIndex='+str(i)))
+              p=table(court_fetch(COURT+'?pageIndex='+str(i)))
               rows=[]
               for r in p.rows:
                   if len(r)!=5 or not re.fullmatch(r'\d{1,8}',txt(r[0])):continue
@@ -126,7 +133,7 @@ jobs:
                   if not 0<total<=10000:raise ValueError('unexpected total')
                   for i in range(1,(total+9)//10+1):
                       if i==1:rows=first
-                      else:time.sleep(.18);rows=court_page(i)
+                      else:time.sleep(.7);rows=court_page(i)
                       expected=list(range(total-(i-1)*10,max(0,total-i*10),-1))
                       if [n for n,r in rows]!=expected or len({r['id'] for n,r in rows})!=len(rows) or any(r['id'] in verified for n,r in rows):raise ValueError('page or ID mismatch '+str(i))
                       verified.update((r['id'],r) for n,r in rows);pages=i
@@ -142,7 +149,7 @@ jobs:
                       try:time.sleep(.18);court_detail(r)
                       except Exception:detail_errors+=1
               merged={**old,**verified}
-              return {'complete':complete,'reported_total':total,'verified_count':len(verified),'pages':pages,'errors':errors,'detail_errors':detail_errors,'last_success':snapshot,'records':list(merged.values())}
+              return {'complete':complete,'reported_total':total,'verified_count':len(verified),'pages':pages,'errors':errors,'detail_errors':detail_errors,'current_ids':list(verified),'last_success':snapshot,'records':list(merged.values())}
           def probe(url):
               try:
                   p=table(fetch(url));s=' '.join(p.text)
