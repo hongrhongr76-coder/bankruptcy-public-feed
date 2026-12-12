@@ -106,12 +106,14 @@ def main():
  records=prior.get('records',{});attempts=prior.get('attempts',{})
  eligible=[r for r in feed['records'] if not ('취소 표기' in r['title'] or '정정 표기' in r['title'])]
  eligible.sort(key=lambda r:(attempts.get(str(r['id']),{}).get('at',''),-r['id']))
- selected=[r for r in eligible if not all(k in records.get(str(r['id']),{}) for k in (('address','rounds','schedule') if '부동산' in r['tags'] else ('itemName','rounds','schedule')))][:70]
+ selected=[r for r in eligible if not (records.get(str(r['id']),{}).get('address' if '부동산' in r['tags'] else 'itemName') and records.get(str(r['id']),{}).get('rounds'))][:70]
  stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
   for i,result,status in ex.map(one,selected):
    key=str(i);attempts[key]={'at':stamp,'status':status}
-   if result:records[key]={**records.get(key,{}),**result,'source':status,'checked_at':stamp}
+   if result:
+    previous=records.get(key,{})
+    if any(previous.get(k)!=v for k,v in result.items()):records[key]={**previous,**result,'source':status,'checked_at':stamp}
  path.write_text(json.dumps({'schema':1,'checked_at':stamp,'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
  print('attempted',len(selected),'records',len(records))
 if __name__=='__main__':main()
