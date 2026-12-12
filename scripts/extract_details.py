@@ -55,12 +55,12 @@ def extract_schedule(text):
 def extract_item(text):
  section=re.split(r'\n\s*2\s*[.]\s*(?:입찰|매각|최저)',text,maxsplit=1)[0]
  for line in section.splitlines():
-  m=re.search(r'(?:차\s*명|차량명|품목명|물품명|물건명|품명)\s*[:：]\s*([가-힣A-Za-z0-9·() /-]{2,60})\s*$',line)
+  m=re.search(r'(?:차\s*명|차량명|품목명|물품명|물건명|품명|특허명|발명의 명칭|상표명|회원권명|종목명|주식명|채권 종류)\s*[:：]\s*([가-힣A-Za-z0-9·() /-]{2,60})\s*$',line)
   if not m:m=re.search(r'차\s*명\s{2,}([가-힣A-Za-z0-9·() /-]{2,60})\s*$',line)
   if m and not re.search(r'주소|전화|성명|등록번호|차대번호|채무자|관재인',m[1]):return m[1].strip()
  lines=section.splitlines()
  for i,line in enumerate(lines):
-  if re.search(r'(?:순번|연번|번호)\s+(?:품명|품목명|품목|물품명|항\s*목|명칭|차명|차종)',line):
+  if re.search(r'(?:순번|연번|번호)\s+(?:품명|품목명|품목|물품명|항\s*목|명칭|차명|차종|특허명|상표명|종목명|회원권명)',line):
    names=[]
    for row in lines[i+1:i+35]:
     m=re.match(r'^\s*(\d{1,3})\s+([가-힣A-Za-z0-9·() /-]{2,60}?)\s{2,}',row)
@@ -104,9 +104,9 @@ def main():
  path=Path('data/details.json'); prior=json.loads(path.read_text()) if path.exists() else {'records':{},'attempts':{}}
  feed=json.loads(Path('data/feed.json').read_text())
  records=prior.get('records',{});attempts=prior.get('attempts',{})
- eligible=[r for r in feed['records'] if any(t in r['tags'] for t in ('부동산','동산/비품/재고','차량/중장비')) and not ('취소 표기' in r['title'] or '정정 표기' in r['title'])]
+ eligible=[r for r in feed['records'] if not ('취소 표기' in r['title'] or '정정 표기' in r['title'])]
  eligible.sort(key=lambda r:(attempts.get(str(r['id']),{}).get('at',''),-r['id']))
- selected=[r for r in eligible if not all(k in records.get(str(r['id']),{}) for k in (('address','rounds','schedule') if '부동산' in r['tags'] else ('itemName','rounds','schedule')))][:50]
+ selected=[r for r in eligible if not all(k in records.get(str(r['id']),{}) for k in (('address','rounds','schedule') if '부동산' in r['tags'] else ('itemName','rounds','schedule')))][:70]
  stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
   for i,result,status in ex.map(one,selected):
