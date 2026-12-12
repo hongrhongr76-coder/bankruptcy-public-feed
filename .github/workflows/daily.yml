@@ -11,7 +11,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Verify public source lists and sanitize index
@@ -167,11 +167,15 @@ jobs:
           path.write_text(json.dumps({'schema':1,'report':report,'records':sorted(merged.values(),key=lambda r:-r['id'])},ensure_ascii=False,separators=(',',':'))+'\n')
           print(json.dumps(report,ensure_ascii=False,indent=2))
           PY
+      - name: Install Korean OCR and PDF tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-kor
+      - name: Enrich missing details from public PDFs
+        run: python3 scripts/extract_details.py
       - name: Commit public-only data and report
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/feed.json
+          git add data/feed.json data/details.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public notice index'
             git push
