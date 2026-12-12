@@ -1,0 +1,65 @@
+"""Conservative PDF enrichment. Only explicitly labelled asset addresses and unambiguous bid tables are published."""
+import json,re,subprocess,tempfile,urllib.request,datetime,concurrent.futures
+from pathlib import Path
+BASE='https://pub-1d31fbeccd2a487890cf402c2a380ea2.r2.dev/pdfs/'
+DATE=r'(20\d\d)\s*[.년]\s*(\d{1,2})\s*[.월]\s*(\d{1,2})\s*[.일]?'
+AMOUNT=r'(\d{1,3}(?:,\d{3})+|0)'
+PROVINCE=r'(?:서울(?:특별시|시)?|부산(?:광역시)?|대구(?:광역시)?|인천(?:광역시|시)?|광주(?:광역시)?|대전(?:광역시)?|울산(?:광역시)?|세종(?:특별자치시)?|경기(?:도)?|강원(?:특별자치도|도)?|충북|충남|전북|전남|경북|경남|충청북도|충청남도|전라북도|전라남도|전북특별자치도|경상북도|경상남도|제주(?:특별자치도|도)?)'
+ADDR=re.compile(r'^\s*(?:부동산\s*)?소재지\s+('+PROVINCE+r'\s+[가-힣0-9\s]{2,42}?(?:[동리읍면로길가])\s*(?:산\s*)?\d+(?:-\d+)?)(?=\s|,|$)',re.M)
+def parse(text):
+ text=text.replace('，',',')
+ # Only accept an unambiguous single asset address in the asset section, before bidding instructions.
+ section=re.split(r'\n\s*2\s*[.]\s*(?:입찰|매각|최저)',text,maxsplit=1)[0]
+ addresses=set(ADDR.findall(section))
+ result={}
+ if len(addresses)==1: result['address']=addresses.pop().strip()
+ # Do not infer price for multiple properties or cash-only/assumption conditions.
+ if re.search(r'개별\s*입찰|개별\s*매각|물건별|추가\s*현금|보증금\s*반환채무|단위\s*[:：]?\s*만원|최저입찰가\s*\(만원\)',text): return result
+ rows=[]
+ for i,line in enumerate(text.splitlines()):
+  if not re.search(r'최저\s*(?:입찰|매각)\s*(?:금액|가격|가)',line):continue
+  if not re.search(r'회\s*차|회\s*수|입찰\s*(?:일시|마감|기한)',line):continue
+  for row in text.splitlines()[i+1:i+35]:
+   m=re.match(r'^\s*(\d{1,2})\s*(?:회차|차|회)?\s+'+DATE+r'\s*(?:\([^)]*\))?\s*(?:\d{1,2}:\d{2}|\d{1,2}시)?\s*(?:금\s*)?'+AMOUNT+r'(?:원)?(?:\s|$)',row)
+   if not m:continue
+   n,y,mo,d,price=m.groups()
+   try: day=datetime.date(int(y),int(mo),int(d)).isoformat()
+   except ValueError:continue
+   rows.append([day,int(price.replace(',','')),int(n)])
+  if rows:break
+ if len(re.findall(r'^\s*1\s*(?:회차|차|회)?\s+20\d\d\s*[.년]',text,re.M))>1:return result
+ if len(rows)>=2 and [r[2] for r in rows]==list(range(1,len(rows)+1)) and all(a[0]<=b[0] and a[1]>=b[1] for a,b in zip(rows,rows[1:])):result['rounds']=rows
+ return result
+def one(r):
+ i=r['id']
+ try:
+  with urllib.request.urlopen(BASE+str(i)+'.pdf',timeout=15) as f: raw=f.read(12_000_001)
+  if not raw.startswith(b'%PDF-') or len(raw)>12_000_000:return i,{},'pdf_unavailable'
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp)/'a.pdf';p.write_bytes(raw)
+   text=subprocess.run(['pdftotext','-layout',str(p),'-'],capture_output=True,timeout=20,check=True).stdout.decode('utf-8','replace')
+   if len(text.strip())<80:
+    subprocess.run(['pdftoppm','-f','1','-l','2','-r','220','-png',str(p),str(Path(tmp)/'page')],capture_output=True,timeout=30,check=True)
+    text='\n'.join(subprocess.run(['tesseract',str(x),'stdout','-l','kor+eng'],capture_output=True,timeout=45,check=True).stdout.decode('utf-8','replace') for x in sorted(Path(tmp).glob('page-*.png')))
+    # OCR candidates are not applied automatically: misread digits require verification.
+    return i,{},'ocr_review_required'
+   result=parse(text)
+   # Mirror list price is a necessary independent check before auto publishing rounds.
+   if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
+   return i,result,'partial_or_verified' if result else 'manual_review_required'
+ except Exception:return i,{},'pdf_unavailable'
+def main():
+ path=Path('data/details.json'); prior=json.loads(path.read_text()) if path.exists() else {'records':{},'attempts':{}}
+ feed=json.loads(Path('data/feed.json').read_text())
+ records=prior.get('records',{});attempts=prior.get('attempts',{})
+ eligible=[r for r in feed['records'] if '부동산' in r['tags'] and not ('취소 표기' in r['title'] or '정정 표기' in r['title'])]
+ eligible.sort(key=lambda r:(attempts.get(str(r['id']),{}).get('at',''),-r['id']))
+ selected=[r for r in eligible if not all(k in records.get(str(r['id']),{}) for k in ('address','rounds'))][:50]
+ stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
+ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+  for i,result,status in ex.map(one,selected):
+   key=str(i);attempts[key]={'at':stamp,'status':status}
+   if result:records[key]={**records.get(key,{}),**result,'source':'PDF text + conservative extraction','checked_at':stamp}
+ path.write_text(json.dumps({'schema':1,'checked_at':stamp,'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
+ print('attempted',len(selected),'records',len(records))
+if __name__=='__main__':main()
