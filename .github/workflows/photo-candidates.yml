@@ -1,0 +1,32 @@
+name: Daily public notice photo candidate scan
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: daily-public-feed
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF scanning tools
+        run: python -m pip install pymupdf==1.26.5 numpy==2.3.4
+      - name: Scan all pages for photo candidates
+        run: python scripts/extract_photo_candidates.py
+      - name: Save candidate locations only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/photo_candidates.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh photo candidate index'
+            git push
+          fi
