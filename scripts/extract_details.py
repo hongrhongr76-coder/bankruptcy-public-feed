@@ -30,6 +30,41 @@ def parse(text):
  if len(re.findall(r'^\s*1\s*(?:회차|차|회)?\s+20\d\d\s*[.년]',text,re.M))>1:return result
  if len(rows)>=2 and [r[2] for r in rows]==list(range(1,len(rows)+1)) and all(a[0]<=b[0] and a[1]>=b[1] for a,b in zip(rows,rows[1:])):result['rounds']=rows
  return result
+def extract_schedule(text):
+ lines=text.splitlines(); candidates=[]
+ for i,line in enumerate(lines):
+  if not re.search(r'입찰\s*(?:마감\s*일시|마감일|일시|기한|일자)',line):continue
+  if not re.search(r'회\s*차|차\s*수|최저\s*입찰',' '.join(lines[max(0,i-2):i+3])):continue
+  rows=[]
+  for row in lines[i+1:i+30]:
+   m=re.match(r'^\s*(?:제\s*)?(\d{1,2})\s*(?:회차|차|회)?\s+',row)
+   if not m:continue
+   dm=re.search(DATE,row)
+   if not dm:continue
+   # A range cannot be reduced to its first date.
+   if re.search(r'~|～|부터',row):continue
+   try:day=datetime.date(*map(int,dm.groups())).isoformat()
+   except ValueError:continue
+   rows.append([day,None,int(m[1])])
+  if rows and [r[2] for r in rows]==list(range(1,len(rows)+1)) and all(a[0]<=b[0] for a,b in zip(rows,rows[1:])):candidates.append(rows)
+ if candidates and all(x==candidates[0] for x in candidates):return candidates[0]
+ return []
+def extract_item(text):
+ section=re.split(r'\n\s*2\s*[.]\s*(?:입찰|매각|최저)',text,maxsplit=1)[0]
+ for line in section.splitlines():
+  m=re.search(r'(?:차\s*명|차량명|품목명|물품명|물건명|품명)\s*[:：]\s*([가-힣A-Za-z0-9·() /-]{2,60})\s*$',line)
+  if not m:m=re.search(r'차\s*명\s{2,}([가-힣A-Za-z0-9·() /-]{2,60})\s*$',line)
+  if m and not re.search(r'주소|전화|성명|등록번호|차대번호|채무자|관재인',m[1]):return m[1].strip()
+ lines=section.splitlines()
+ for i,line in enumerate(lines):
+  if re.search(r'(?:순번|연번|번호)\s+(?:품명|품목명|품목|물품명|항\s*목|명칭|차명|차종)',line):
+   names=[]
+   for row in lines[i+1:i+35]:
+    m=re.match(r'^\s*(\d{1,3})\s+([가-힣A-Za-z0-9·() /-]{2,60}?)\s{2,}',row)
+    if m and int(m[1])==len(names)+1:names.append(m[2].strip())
+   if names:return names[0]+(' 외' if len(names)>1 else '')
+ return ''
+
 def one(r):
  i=r['id']
  try:
@@ -44,12 +79,20 @@ def one(r):
     # Two independent OCR layouts must agree; price also needs independent list-price agreement.
     second='\n'.join(subprocess.run(['tesseract',str(x),'stdout','-l','kor+eng','--psm','6'],capture_output=True,timeout=45,check=True).stdout.decode('utf-8','replace') for x in sorted(Path(tmp).glob('page-*.png')))
     a,b=parse(text),parse(second)
-    result={k:v for k,v in a.items() if b.get(k)==v}
+    a['schedule'],b['schedule']=extract_schedule(text),extract_schedule(second)
+    if '부동산' not in r['tags']:a['itemName'],b['itemName']=extract_item(text),extract_item(second)
+    result={k:v for k,v in a.items() if v and b.get(k)==v}
     if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
     # OCR address requires human review, since matching OCR layouts can share the same error.
     result.pop('address',None)
     return i,result,'ocr_price_crosschecked' if result else 'ocr_review_required'
    result=parse(text)
+   schedule=extract_schedule(text)
+   if schedule:result['schedule']=schedule
+   if '부동산' not in r['tags']:
+    result.pop('address',None)
+    item=extract_item(text)
+    if item:result['itemName']=item
    # Mirror list price is a necessary independent check before auto publishing rounds.
    if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
    return i,result,'partial_or_verified' if result else 'manual_review_required'
@@ -58,9 +101,9 @@ def main():
  path=Path('data/details.json'); prior=json.loads(path.read_text()) if path.exists() else {'records':{},'attempts':{}}
  feed=json.loads(Path('data/feed.json').read_text())
  records=prior.get('records',{});attempts=prior.get('attempts',{})
- eligible=[r for r in feed['records'] if '부동산' in r['tags'] and not ('취소 표기' in r['title'] or '정정 표기' in r['title'])]
+ eligible=[r for r in feed['records'] if any(t in r['tags'] for t in ('부동산','동산/비품/재고','차량/중장비')) and not ('취소 표기' in r['title'] or '정정 표기' in r['title'])]
  eligible.sort(key=lambda r:(attempts.get(str(r['id']),{}).get('at',''),-r['id']))
- selected=[r for r in eligible if not all(k in records.get(str(r['id']),{}) for k in ('address','rounds'))][:50]
+ selected=[r for r in eligible if not all(k in records.get(str(r['id']),{}) for k in (('address','rounds','schedule') if '부동산' in r['tags'] else ('itemName','rounds','schedule')))][:50]
  stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
   for i,result,status in ex.map(one,selected):
@@ -69,3 +112,4 @@ def main():
  path.write_text(json.dumps({'schema':1,'checked_at':stamp,'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
  print('attempted',len(selected),'records',len(records))
 if __name__=='__main__':main()
+
