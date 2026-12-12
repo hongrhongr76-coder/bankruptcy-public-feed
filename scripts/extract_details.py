@@ -41,8 +41,14 @@ def one(r):
    if len(text.strip())<80:
     subprocess.run(['pdftoppm','-f','1','-l','2','-r','220','-png',str(p),str(Path(tmp)/'page')],capture_output=True,timeout=30,check=True)
     text='\n'.join(subprocess.run(['tesseract',str(x),'stdout','-l','kor+eng'],capture_output=True,timeout=45,check=True).stdout.decode('utf-8','replace') for x in sorted(Path(tmp).glob('page-*.png')))
-    # OCR candidates are not applied automatically: misread digits require verification.
-    return i,{},'ocr_review_required'
+    # Two independent OCR layouts must agree; price also needs independent list-price agreement.
+    second='\n'.join(subprocess.run(['tesseract',str(x),'stdout','-l','kor+eng','--psm','6'],capture_output=True,timeout=45,check=True).stdout.decode('utf-8','replace') for x in sorted(Path(tmp).glob('page-*.png')))
+    a,b=parse(text),parse(second)
+    result={k:v for k,v in a.items() if b.get(k)==v}
+    if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
+    # OCR address requires human review, since matching OCR layouts can share the same error.
+    result.pop('address',None)
+    return i,result,'ocr_price_crosschecked' if result else 'ocr_review_required'
    result=parse(text)
    # Mirror list price is a necessary independent check before auto publishing rounds.
    if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
@@ -59,7 +65,7 @@ def main():
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
   for i,result,status in ex.map(one,selected):
    key=str(i);attempts[key]={'at':stamp,'status':status}
-   if result:records[key]={**records.get(key,{}),**result,'source':'PDF text + conservative extraction','checked_at':stamp}
+   if result:records[key]={**records.get(key,{}),**result,'source':status,'checked_at':stamp}
  path.write_text(json.dumps({'schema':1,'checked_at':stamp,'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
  print('attempted',len(selected),'records',len(records))
 if __name__=='__main__':main()
