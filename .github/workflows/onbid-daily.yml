@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/onbid-daily.yml'
       - 'scripts/onbid_collect.py'
+      - 'scripts/onbid_details.py'
 permissions:
   contents: write
 concurrency:
@@ -21,7 +22,9 @@ jobs:
       - name: Collect verified Onbid notices
         env:
           ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
-        run: python3 scripts/onbid_collect.py
+        run: |
+          python3 scripts/onbid_collect.py
+          python3 scripts/onbid_details.py
       - name: Publish validated data
         run: |
           git config user.name "github-actions[bot]"
