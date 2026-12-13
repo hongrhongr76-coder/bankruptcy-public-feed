@@ -1,0 +1,35 @@
+name: Onbid detail API check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/onbid-detail-check.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    env:
+      ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.parse,datetime
+          key=os.environ['ONBID_SERVICE_KEY']
+          base='https://apis.data.go.kr/B010003/'
+          d=datetime.date.today()
+          def call(path,params):
+              try:
+                  with urllib.request.urlopen(base+path+'?'+urllib.parse.urlencode(dict(params,serviceKey=key,pageNo=1,numOfRows=10,resultType='json')),timeout=30) as r:
+                      x=json.load(r)
+                  x=x.get('response',x); b=x['body']; a=b.get('items',[])
+                  if isinstance(a,dict): a=a.get('item',[])
+                  if isinstance(a,dict): a=[a]
+                  return a
+              except Exception: raise RuntimeError('API unavailable') from None
+          for code in ('0001','0002','0003'):
+              a=call('OnbidPbancListSrvc2/getPbancList2',dict(cltrTypeCd=code,prptDivCd='0013',opbdDtStart=d.strftime('%Y%m%d'),opbdDtEnd=(d+datetime.timedelta(days=29)).strftime('%Y%m%d')))
+              if not a:continue
+              b=call('OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',dict(pbancMngNo=a[0]['pbancMngNo']))
+              if b: print('DETAIL FIELDS',code,','.join(sorted(b[0])))
+          PY
