@@ -30,7 +30,7 @@ out={};counts={}
 for code,asset in [('0001','부동산'),('0002','차량/중장비'),('0003','동산/비품/재고')]:
     subtotal=0
     # Rolling window covers recent and upcoming scheduled openings, not an assertion of all historical notices.
-    for offset in range(-30,61,30):
+    for offset in range(-30,1,30):
         start=now.date()+datetime.timedelta(days=offset)
         end=start+datetime.timedelta(days=29)
         p=dict(pageNo=1,numOfRows=100,resultType='json',cltrTypeCd=code,prptDivCd='0013',opbdDtStart=start.strftime('%Y%m%d'),opbdDtEnd=end.strftime('%Y%m%d'))
@@ -61,5 +61,5 @@ for k,row in out.items():
     previous=old.get(k,{})
     row['updatedAt']=previous.get('updatedAt',now.isoformat()) if all(previous.get(f)==v for f,v in row.items()) else now.isoformat()
     old[k]=row
-path.write_text(json.dumps(dict(schema=1,checked_at_kst=now.isoformat(),counts=counts,current_count=len(out),records=list(old.values())),ensure_ascii=False,indent=1))
+path.write_text(json.dumps(dict(schema=1,checked_at_kst=now.isoformat(),window_start=(now.date()-datetime.timedelta(days=30)).isoformat(),window_end=(now.date()+datetime.timedelta(days=29)).isoformat(),counts=counts,current_count=len(out),records=list(old.values())),ensure_ascii=False,indent=1))
 print('Verified paginated notice rounds:',counts,'unique:',len(out),'preserved:',len(old))
