@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T00:24:59.629337+09:00",
+  "checked_at": "2026-12-14T06:57:13.163410+09:00",
   "total_notices": 309,
-  "saved_notices": 203,
+  "saved_notices": 248,
   "active_notices": 115,
   "records": {
     "918868": {
@@ -13,8 +13,8 @@
     },
     "917187": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:28:07.498308+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-14T06:53:34.979649+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916979": {
       "status": "saved",
@@ -90,7 +90,7 @@
     },
     "918498": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:28:24.079973+09:00",
+      "checked_at": "2026-12-14T06:53:48.882347+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916999": {
@@ -119,12 +119,12 @@
     },
     "918425": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:28:39.624191+09:00",
+      "checked_at": "2026-12-14T06:54:02.205356+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918442": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:28:59.123951+09:00",
+      "checked_at": "2026-12-14T06:54:15.505373+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916855": {
@@ -171,12 +171,12 @@
     },
     "917337": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:29:14.970176+09:00",
+      "checked_at": "2026-12-14T06:54:29.056991+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918373": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:29:30.134325+09:00",
+      "checked_at": "2026-12-14T06:54:42.280508+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "919012": {
@@ -187,8 +187,8 @@
     },
     "916326": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:29:58.172729+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-14T06:54:55.721174+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "918674": {
       "status": "saved",
@@ -198,7 +198,7 @@
     },
     "910687": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:30:15.046610+09:00",
+      "checked_at": "2026-12-14T06:55:09.191355+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918628": {
@@ -239,7 +239,7 @@
     },
     "919023": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:30:29.273970+09:00",
+      "checked_at": "2026-12-14T06:55:22.529207+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916719": {
@@ -250,17 +250,17 @@
     },
     "917139": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:30:57.312867+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-14T06:55:35.825903+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917116": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:31:12.798916+09:00",
+      "checked_at": "2026-12-14T06:55:49.749296+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917113": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:31:27.230476+09:00",
+      "checked_at": "2026-12-14T06:56:03.291040+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916716": {
@@ -343,7 +343,7 @@
     },
     "917469": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:31:42.290805+09:00",
+      "checked_at": "2026-12-14T06:56:16.847878+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917395": {
@@ -372,17 +372,17 @@
     },
     "917185": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:23:44.063649+09:00",
+      "checked_at": "2026-12-14T06:50:26.595071+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917194": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:23:57.722851+09:00",
+      "checked_at": "2026-12-14T06:50:40.254267+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910783": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:24:17.269736+09:00",
+      "checked_at": "2026-12-14T06:50:53.443790+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914383": {
@@ -399,13 +399,13 @@
     },
     "915758": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:24:31.108713+09:00",
+      "checked_at": "2026-12-14T06:51:06.695494+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917147": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:24:59.149434+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-14T06:51:20.107576+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "915323": {
       "status": "saved",
@@ -427,18 +427,18 @@
     },
     "914137": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:25:14.733407+09:00",
+      "checked_at": "2026-12-14T06:51:33.305198+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "911078": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:25:30.624340+09:00",
+      "checked_at": "2026-12-14T06:51:46.555614+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915715": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:25:58.665554+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-14T06:51:59.693057+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916880": {
       "status": "saved",
@@ -466,12 +466,12 @@
     },
     "914104": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:26:15.351759+09:00",
+      "checked_at": "2026-12-14T06:52:12.926741+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915917": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:26:30.908187+09:00",
+      "checked_at": "2026-12-14T06:52:26.208351+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914734": {
@@ -554,12 +554,12 @@
     },
     "917942": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:26:48.560590+09:00",
+      "checked_at": "2026-12-14T06:52:39.488202+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917855": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:27:05.175336+09:00",
+      "checked_at": "2026-12-14T06:52:52.902956+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917380": {
@@ -570,7 +570,7 @@
     },
     "916115": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:27:22.939039+09:00",
+      "checked_at": "2026-12-14T06:53:08.367609+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918715": {
@@ -623,7 +623,7 @@
     },
     "914131": {
       "status": "failed",
-      "checked_at": "2026-12-13T15:27:39.460689+09:00",
+      "checked_at": "2026-12-14T06:53:21.573508+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917389": {
@@ -670,12 +670,12 @@
     },
     "910432": {
       "status": "failed",
-      "checked_at": "2026-12-13T14:58:36.947015+09:00",
+      "checked_at": "2026-12-14T06:56:30.172433+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910819": {
       "status": "failed",
-      "checked_at": "2026-12-13T14:58:43.633612+09:00",
+      "checked_at": "2026-12-14T06:56:43.494972+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "907309": {
@@ -686,7 +686,7 @@
     },
     "911549": {
       "status": "failed",
-      "checked_at": "2026-12-13T14:59:00.610216+09:00",
+      "checked_at": "2026-12-14T06:56:56.772808+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "911919": {
@@ -703,7 +703,7 @@
     },
     "908328": {
       "status": "failed",
-      "checked_at": "2026-12-13T14:59:28.805390+09:00",
+      "checked_at": "2026-12-14T06:57:10.134379+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912875": {
@@ -1507,6 +1507,296 @@
       "checked_at": "2026-12-14T00:24:56.595491+09:00",
       "sha256": "52292a6487575acc65cdb4079231fdf49a9b8d397bd1f2a76556329fbfcccdbd",
       "bytes": 116869
+    },
+    "916521": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:40:35.159798+09:00",
+      "sha256": "0ea386002a5e7c3b63e5a945d6057e89358e3cf289e531b2cded9eb94e895477",
+      "bytes": 106733
+    },
+    "916536": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:40:46.826608+09:00",
+      "sha256": "2089a49c31176a0f039f76d792ceba942e7ecb29732ab952154b9155bc9331f6",
+      "bytes": 240155
+    },
+    "915921": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:40:59.035645+09:00",
+      "sha256": "3dd98eb47e6c5cccce33ecbac9f4af73e54bf60aabed13980c4811d5ec57db0e",
+      "bytes": 3442942
+    },
+    "916272": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:41:10.836089+09:00",
+      "sha256": "7b89c049a9f25c1a369e30df004ec86fc73b44c3c65688a4f9e6ec5562226fa1",
+      "bytes": 2083195
+    },
+    "915589": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:41:23.448417+09:00",
+      "sha256": "2cf0af1a769503786e0c3a6d47b53761c0750f1f770cfbe903755f9458541240",
+      "bytes": 136092
+    },
+    "916563": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:41:35.789747+09:00",
+      "sha256": "1ff9bb78cef777748beab898d896999ff1d44acabd4ac4c338de370692c48cc6",
+      "bytes": 260709
+    },
+    "910763": {
+      "status": "failed",
+      "checked_at": "2026-12-14T06:41:49.282030+09:00",
+      "reason": "ValueError: public PDF link not found"
+    },
+    "915540": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:00.676046+09:00",
+      "sha256": "f1b98c23f4bbe1c539fcd2bcc97150085d00cf7ad9987a01867557e30f6430e8",
+      "bytes": 191452
+    },
+    "915004": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:13.563315+09:00",
+      "sha256": "f8affc4c6ced12aa380b14be612e08707f8b69382bf3e250057c04fc20532ba6",
+      "bytes": 7990818
+    },
+    "915777": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:26.119270+09:00",
+      "sha256": "0a57de7826aa2da8428600dc842374cabf29d36004d40c55d328621f5aa48a87",
+      "bytes": 148660
+    },
+    "911150": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:37.690098+09:00",
+      "sha256": "f35cb2f9e328d768404526f795c55fe4657b42dccc935aa389c0ec33bd5be2ea",
+      "bytes": 130753
+    },
+    "911158": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:49.381161+09:00",
+      "sha256": "98a560c4be18da69a5a3289f20921e0da2fde434050a8b3faadca84abe0d2444",
+      "bytes": 139936
+    },
+    "910877": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:00.936731+09:00",
+      "sha256": "fa5d1c7c6b58288696ecf1eeb7801372786987026f3d4e4188d6e631e820be81",
+      "bytes": 131044
+    },
+    "916962": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:13.272688+09:00",
+      "sha256": "26ca99213f8123771e6a8521e05625148a414cbb3701d8392a95a8a9e1317791",
+      "bytes": 164848
+    },
+    "915435": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:25.291359+09:00",
+      "sha256": "2c3800e4558d39a4e8a6002597b879ea5a9efd7227b8a2e53c7fc3a3e1dfd255",
+      "bytes": 107323
+    },
+    "916978": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:36.904224+09:00",
+      "sha256": "64d99bc24bbd33ee77dd305c8869e29ff589aa74481c0f031d83ba300ab840a2",
+      "bytes": 260225
+    },
+    "917171": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:48.421697+09:00",
+      "sha256": "03a6cdb859ec1dca86be3719fb0545f550dcced0a0b477397fa8891d50474a32",
+      "bytes": 178994
+    },
+    "915942": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:00.531934+09:00",
+      "sha256": "bad74472964eec9693d29ec26ce0e8d882306dfa92c47caf37a375f8c0a9c71d",
+      "bytes": 1725120
+    },
+    "916043": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:13.665759+09:00",
+      "sha256": "1208fa052b1a9de9e69a4261295c9faa8a74e75f07d871b94a237320f7552a6b",
+      "bytes": 2552415
+    },
+    "911649": {
+      "status": "failed",
+      "checked_at": "2026-12-14T06:44:27.008923+09:00",
+      "reason": "ValueError: public PDF link not found"
+    },
+    "916082": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:38.656953+09:00",
+      "sha256": "198d6d49f2677c722022288396d7a8077b02331878178097c0606505d86e525f",
+      "bytes": 136638
+    },
+    "913030": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:50.475495+09:00",
+      "sha256": "f26dcde753ee04bd46de9adecb9fed13c6df84127494144f1d71d6e17f3db7cf",
+      "bytes": 872774
+    },
+    "917002": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:02.551029+09:00",
+      "sha256": "ba729b06589c4977aea431ff9d0777f44ee18a73c2f611110f24c7865435001b",
+      "bytes": 135892
+    },
+    "913659": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:14.197218+09:00",
+      "sha256": "c9c1d6d4089aff8fd7f6c62a464b4cfea134dde8b34142551d9ce50d769cd88d",
+      "bytes": 657145
+    },
+    "915539": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:26.084898+09:00",
+      "sha256": "cc6bb3ee84ec7f56ac510d8686138626ebb4667a24ea6946eb74724aa2241794",
+      "bytes": 126019
+    },
+    "916428": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:37.369733+09:00",
+      "sha256": "da8237fba29c00c6dac380ead0c8399f5e7d37f4ed5d82f2e450074359e6b2f3",
+      "bytes": 127699
+    },
+    "915547": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:48.915151+09:00",
+      "sha256": "52e66dadf8ed0b332b81735eabc0e48d0afaecd2d66a53ee102d2ef88857d5ac",
+      "bytes": 162890
+    },
+    "915583": {
+      "status": "failed",
+      "checked_at": "2026-12-14T06:46:02.254896+09:00",
+      "reason": "ValueError: public PDF link not found"
+    },
+    "910686": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:46:14.460922+09:00",
+      "sha256": "0f2e26a4bb164f0ee53e0988dbef8ad41eb1e861819efe99ef85beaf8cb3ecdd",
+      "bytes": 685469
+    },
+    "912308": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:46:26.137586+09:00",
+      "sha256": "0a70f41b5005970ac0c55b85552dfdf5e679ecb1506cc7be41e0a8e4caa0d81f",
+      "bytes": 87753
+    },
+    "912284": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:46:38.053745+09:00",
+      "sha256": "a4c6451ea37750d35af623afa300d9107668df63afcc32367b15b3eae16567f9",
+      "bytes": 545435
+    },
+    "916499": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:46:49.697430+09:00",
+      "sha256": "1cc9e505b5ce519c1470c21393cf43502dbf242fa5b9bda43b0f0ce4bf406552",
+      "bytes": 123714
+    },
+    "916510": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:01.334270+09:00",
+      "sha256": "175feca95e7fcf95b4ed08c75ca3fbb7eb8c2c5dbf4ea6208de811655311e81a",
+      "bytes": 135124
+    },
+    "916095": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:14.432611+09:00",
+      "sha256": "a97e8d63cde0c2b9a59859853f98e3f5506adbdd5f1687b2f13eb1048e845b5b",
+      "bytes": 838388
+    },
+    "917432": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:26.139953+09:00",
+      "sha256": "70f76b786bc72ddf7c320b50086e966d05b8aad603211731bfb6e9b9468fb2fa",
+      "bytes": 222394
+    },
+    "916656": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:37.556431+09:00",
+      "sha256": "7c342fc0cd09cbbd35990b1e83c0b2d36cad1b7ab3cf0b7cdeda404d954a4764",
+      "bytes": 177302
+    },
+    "911456": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:49.544767+09:00",
+      "sha256": "079a5d54ccc333f33dbafd3b5963c5fbf59bcdd97980d13bba005915a8b8991e",
+      "bytes": 103010
+    },
+    "914676": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:00.954757+09:00",
+      "sha256": "1405b7e25573e6d91ab8eb00962d8f4dfaedfcf707a9df6926c792e8fff53a89",
+      "bytes": 97695
+    },
+    "910412": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:13.762931+09:00",
+      "sha256": "dc18a99517c0fd13388e9ed636903cc9226791afa1d3e60677512c958322e6d2",
+      "bytes": 113406
+    },
+    "917284": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:26.576034+09:00",
+      "sha256": "7c79cb61060ac916070fa22f5a83b32f172dea367993abcadfadde870e6d04f6",
+      "bytes": 2210574
+    },
+    "916752": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:38.336567+09:00",
+      "sha256": "1e8508606424f04e9ea7e2705f22bd0d2b89c7c3eca68062246962a6da3be607",
+      "bytes": 557571
+    },
+    "916798": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:49.974663+09:00",
+      "sha256": "385a21c5950fc613d3fb1a0e3fa73b21976e4ab020db635c8a717ff6a3863d53",
+      "bytes": 628773
+    },
+    "916568": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:01.581249+09:00",
+      "sha256": "b6a12c31d76b29f1338bf2986b805daee571a5fd658bbda03f1f80172bb1d50b",
+      "bytes": 117896
+    },
+    "915911": {
+      "status": "failed",
+      "checked_at": "2026-12-14T06:49:14.762095+09:00",
+      "reason": "ValueError: public PDF link not found"
+    },
+    "913945": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:27.080037+09:00",
+      "sha256": "15811d828ef16da3b5bbcf32983125ed0f47388ea18821eac80dc10b2a4ff1bf",
+      "bytes": 1025835
+    },
+    "917040": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:38.539807+09:00",
+      "sha256": "28f652fe26f3fea75153f8e527a4c622dce277737691d5406fdccbf2f4a7bad3",
+      "bytes": 86457
+    },
+    "916928": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:50.270916+09:00",
+      "sha256": "c158165bbe706a6d91c918aec69c8479fb775ec91f081f79b18864ac58b7fcdc",
+      "bytes": 779236
+    },
+    "917303": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:50:01.753881+09:00",
+      "sha256": "36fdb107dc5cc2f8b3a2e772139893530f3be44ecbd36912d4bdcd1fb9c6646f",
+      "bytes": 120623
+    },
+    "915872": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:50:13.328199+09:00",
+      "sha256": "0d67d5dec8242a5eb26b75cb0c0e13ef525a4def76f10435dd4554c1d727903c",
+      "bytes": 163807
     }
   }
 }
