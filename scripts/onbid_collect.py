@@ -30,7 +30,7 @@ out={};counts={}
 for code,asset in [('0001','부동산'),('0002','차량/중장비'),('0003','동산/비품/재고')]:
     subtotal=0
     # Rolling window covers recent and upcoming scheduled openings, not an assertion of all historical notices.
-    for offset in range(-30,91,30):
+    for offset in range(-30,61,30):
         start=now.date()+datetime.timedelta(days=offset)
         end=start+datetime.timedelta(days=29)
         p=dict(pageNo=1,numOfRows=100,resultType='json',cltrTypeCd=code,prptDivCd='0013',opbdDtStart=start.strftime('%Y%m%d'),opbdDtEnd=end.strftime('%Y%m%d'))
