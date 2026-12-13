@@ -20,12 +20,18 @@ candidates=[(no,bid,start,end) for no,(bid,start,end) in by.items() if end[:10]>
 candidates.sort(key=lambda r:(r[0]!='918868',prior.get(r[0],{}).get('checked_at',''),r[3]))
 with sync_playwright() as pw:
     browser=pw.chromium.launch(headless=True)
-    for no,bid,start,end in candidates[:12]:
+    started=time.monotonic()
+    for no,bid,start,end in candidates[:48]:
+        if time.monotonic()-started>30*60: break
         context=browser.new_context(accept_downloads=True,locale='ko-KR')
         status='failed'
+        stop=False
         try:
             page=context.new_page()
-            page.goto('https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo='+no+'&pbctNo='+bid+'&iPinFlag=&urlAdr=',wait_until='domcontentloaded',timeout=25000)
+            response=page.goto('https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo='+no+'&pbctNo='+bid+'&iPinFlag=&urlAdr=',wait_until='domcontentloaded',timeout=25000)
+            if response and response.status in (401,403,429,503):
+                stop=True
+                raise ValueError('source access restricted: '+str(response.status))
             link=page.locator('a[href*="fn_chkPdfRead"]').filter(has_text=re.compile(r'공고.*\.pdf',re.I)).first
             if not link.count(): link=page.locator('a[href*="fn_chkPdfRead"]').filter(has_text=re.compile(r'\.pdf',re.I)).first
             if not link.count(): raise ValueError('public PDF link not found')
@@ -49,6 +55,7 @@ with sync_playwright() as pw:
         finally:
             context.close()
         print(no,status,flush=True)
-        time.sleep(2)
+        if stop: break
+        time.sleep(3)
     browser.close()
 report_path.write_text(json.dumps({'schema':1,'checked_at':datetime.now(KST).isoformat(),'records':prior},ensure_ascii=False,indent=2)+'\n')
