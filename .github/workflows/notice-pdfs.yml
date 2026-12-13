@@ -1,0 +1,32 @@
+name: Public notice PDF collection
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 0 * * *'
+  push:
+    paths:
+      - '.github/workflows/notice-pdfs.yml'
+permissions:
+  contents: write
+concurrency:
+  group: public-notice-pdfs
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/collect_notice_pdfs.py
+      - name: Save verified public documents and status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A data/notice-pdfs data/notice-pdf-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update verified public notice PDFs'
+            git pull --rebase
+            git push
+          fi
