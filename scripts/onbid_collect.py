@@ -10,10 +10,12 @@ def req(params):
             with urllib.request.urlopen(base+'?'+urllib.parse.urlencode(dict(params,serviceKey=KEY)),timeout=35) as r:
                 x=json.load(r)
             x=x.get('response',x)
-            if str(x.get('header',{}).get('resultCode')) not in ('00','0','0000'): raise ValueError('API rejected request')
+            if str(x.get('header',{}).get('resultCode')) not in ('00','0','0000'): raise ValueError('API code '+re.sub(r'[^0-9A-Za-z_]','',str(x.get('header',{}).get('resultCode','unknown')))[:20])
             return x['body']
-        except Exception:
-            if attempt==2: raise RuntimeError('Onbid request failed (credentials not logged)') from None
+        except Exception as exc:
+            if attempt==2:
+                print('Request failed:',params.get('cltrTypeCd'),params.get('opbdDtStart'),params.get('opbdDtEnd'),params.get('pageNo'),type(exc).__name__,getattr(exc,'code',''),str(exc) if isinstance(exc,ValueError) else '')
+                raise RuntimeError('Onbid request failed (credentials not logged)') from None
             time.sleep(2)
 def norm(x):
     s=re.sub(r'[^0-9]','',str(x or ''))
