@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-13T14:08:38.929741+09:00",
+  "records": {
+    "918868": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:06:39.762088+09:00",
+      "sha256": "29600be74def4c54faa19edf93996257a46d23ee59182b7da9d768eb47122225",
+      "bytes": 948647
+    },
+    "917187": {
+      "status": "failed",
+      "checked_at": "2026-12-13T14:06:46.136539+09:00",
+      "reason": "ValueError: public PDF link not found"
+    },
+    "916979": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:06:57.085180+09:00",
+      "sha256": "e36fdff51b2815dcc4a6c4a6f0adf775cdcb93884e6929e2194162cb5d7eb069",
+      "bytes": 79906
+    },
+    "915987": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:08.484806+09:00",
+      "sha256": "e98c9823b70d36dfe0f963c8bba9d929eb7eeb33ba60bee978c74ec23bd127a9",
+      "bytes": 2352169
+    },
+    "916934": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:18.913221+09:00",
+      "sha256": "f80f42359c79aaff3d2d6c863f9f19759c35edf0cb9d02f148a86fcf238ae85b",
+      "bytes": 86189
+    },
+    "917493": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:31.214687+09:00",
+      "sha256": "ccb5f7406d114504fb2fea1a05b979716a9ef76bf8ca0d692ec50d1e0f0f0c10",
+      "bytes": 1896192
+    },
+    "918314": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:42.118838+09:00",
+      "sha256": "3708b37589781253285f616f051fc5ad8ab182d266ec1d5836ccc1438afe258c",
+      "bytes": 172368
+    },
+    "918332": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:53.445720+09:00",
+      "sha256": "5341bd43868c347a06feb61eb741ddb53b2affbc05720f83f92d46d3e0f92d9d",
+      "bytes": 181425
+    },
+    "918559": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:04.250300+09:00",
+      "sha256": "9036b6426280a48cc9ce2538dccfaf56147bf1705f28b8c6892188aa1e979979",
+      "bytes": 580170
+    },
+    "916092": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:15.499159+09:00",
+      "sha256": "99a843ec4b68ffe8bd5fdbec46547a4f9133ca8b9ae79f2143b1163553def9e2",
+      "bytes": 1988797
+    },
+    "917874": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:26.159861+09:00",
+      "sha256": "3cf4e01a628acd45a26fb6f4a85defb5da5867758ed8c7b1afec9efff578a82e",
+      "bytes": 417420
+    },
+    "917876": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:36.897736+09:00",
+      "sha256": "533d9fc827b9259710c8338acaa6c0157f33cc6c6f28e7683ecc50e1e5bc801c",
+      "bytes": 1202605
+    }
+  }
+}
