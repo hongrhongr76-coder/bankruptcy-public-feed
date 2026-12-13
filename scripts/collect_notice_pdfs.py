@@ -24,7 +24,8 @@ for no,rounds in by.items():
     future=[r for r in rounds if r[1][:10]>today]
     bid,start,end=(min(active,key=lambda r:r[2]) if active else min(future,key=lambda r:r[1]) if future else max(rounds,key=lambda r:r[2]))
     candidates.append((no,bid,start,end))
-candidates.sort(key=lambda r:(r[3][:10]<today,bool(prior.get(r[0])),prior.get(r[0],{}).get('checked_at',''),r[3]))
+# Give all unattempted notices a first pass before retrying failures; within each group prefer current/future rounds.
+candidates.sort(key=lambda r:(bool(prior.get(r[0])),r[3][:10]<today,prior.get(r[0],{}).get('checked_at',''),r[3]))
 with sync_playwright() as pw:
     browser=pw.chromium.launch(headless=True)
     started=time.monotonic()
