@@ -1,0 +1,63 @@
+import os,json,urllib.request,urllib.parse,datetime,re,pathlib,time
+KEY=os.environ.get('ONBID_SERVICE_KEY')
+if not KEY: raise SystemExit('Missing ONBID_SERVICE_KEY')
+KST=datetime.timezone(datetime.timedelta(hours=9))
+now=datetime.datetime.now(KST)
+base='https://apis.data.go.kr/B010003/OnbidPbancListSrvc2/getPbancList2'
+def req(params):
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(base+'?'+urllib.parse.urlencode(dict(params,serviceKey=KEY)),timeout=35) as r:
+                x=json.load(r)
+            x=x.get('response',x)
+            if str(x.get('header',{}).get('resultCode')) not in ('00','0','0000'): raise ValueError('API rejected request')
+            return x['body']
+        except Exception:
+            if attempt==2: raise RuntimeError('Onbid request failed (credentials not logged)') from None
+            time.sleep(2)
+def norm(x):
+    s=re.sub(r'[^0-9]','',str(x or ''))
+    if len(s)<8:return ''
+    return s[:4]+'-'+s[4:6]+'-'+s[6:8]+(' '+s[8:10]+':'+s[10:12] if len(s)>=12 else '')
+def items(b):
+    a=b.get('items',[])
+    if isinstance(a,dict):a=a.get('item',[])
+    if isinstance(a,dict):a=[a]
+    return a or []
+out={};counts={}
+for code,asset in [('0001','부동산'),('0002','차량/중장비'),('0003','동산/비품/재고')]:
+    subtotal=0
+    # Rolling window covers recent and upcoming scheduled openings, not an assertion of all historical notices.
+    for offset in range(-30,91,30):
+        start=now.date()+datetime.timedelta(days=offset)
+        end=start+datetime.timedelta(days=29)
+        p=dict(pageNo=1,numOfRows=100,resultType='json',cltrTypeCd=code,prptDivCd='0013',opbdDtStart=start.strftime('%Y%m%d'),opbdDtEnd=end.strftime('%Y%m%d'))
+        first=req(p);total=int(first['totalCount']);raw=[]
+        for page in range(1,max(1,(total+99)//100)+1):
+            b=first if page==1 else req(dict(p,pageNo=page))
+            if int(b['totalCount'])!=total:raise RuntimeError('Changing Onbid count')
+            raw.extend(items(b))
+        if len(raw)!=total:raise RuntimeError('Incomplete Onbid pagination')
+        subtotal+=total
+        for x in raw:
+            no=str(x.get('onbidPbancNo') or '');bid=str(x.get('pbctNo') or '')
+            if not re.fullmatch(r'\d{1,12}',no) or not re.fullmatch(r'\d{1,12}',bid):raise RuntimeError('Missing notice or bid ID')
+            title=str(x.get('onbidPbancNm',''))
+            court=re.search(r'[가-힣]{2,12}(?:회생법원|지방법원)(?: [가-힣]{2,8}지원)?',str(x.get('orgNm',''))+' '+title)
+            # Never publish raw names or personal identifiers in notice titles.
+            a=asset
+            for label,words in [('지식재산권',('특허','상표','지식재산')),('지분/주식',('주식','출자증권')),('채권',('채권',)),('회원권',('회원권',))]:
+                if any(w in title for w in words):a=label;break
+            row=dict(no=no,bid=bid,asset=a,court=court.group() if court else '관할 미확인',posted=norm(x.get('pbancYmd'))[:10],start=norm(x.get('cltrBidBgngDt')),end=norm(x.get('cltrBidEndDt')),opening=norm(x.get('cltrOpbdDt')),round=str(x.get('pbctsn') or x.get('pbctNsq') or ''))
+            out[no+':'+bid]=row
+    counts[code]=subtotal
+path=pathlib.Path('data/onbid.json');path.parent.mkdir(exist_ok=True)
+old={}
+if path.exists():
+    old={x['no']+':'+x['bid']:x for x in json.loads(path.read_text())['records']}
+for k,row in out.items():
+    previous=old.get(k,{})
+    row['updatedAt']=previous.get('updatedAt',now.isoformat()) if all(previous.get(f)==v for f,v in row.items()) else now.isoformat()
+    old[k]=row
+path.write_text(json.dumps(dict(schema=1,checked_at_kst=now.isoformat(),counts=counts,current_count=len(out),records=list(old.values())),ensure_ascii=False,indent=1))
+print('Verified paginated notice rounds:',counts,'unique:',len(out),'preserved:',len(old))
