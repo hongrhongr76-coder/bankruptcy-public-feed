@@ -60,6 +60,7 @@ if path.exists():
 for k,row in out.items():
     previous=old.get(k,{})
     row['updatedAt']=previous.get('updatedAt',now.isoformat()) if all(previous.get(f)==v for f,v in row.items()) else now.isoformat()
+    if previous.get('lots'):row['lots']=previous['lots']
     old[k]=row
 path.write_text(json.dumps(dict(schema=1,checked_at_kst=now.isoformat(),window_start=(now.date()-datetime.timedelta(days=30)).isoformat(),window_end=(now.date()+datetime.timedelta(days=29)).isoformat(),counts=counts,current_count=len(out),records=list(old.values())),ensure_ascii=False,indent=1))
 print('Verified paginated notice rounds:',counts,'unique:',len(out),'preserved:',len(old))
