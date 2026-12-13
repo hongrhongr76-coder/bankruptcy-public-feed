@@ -12,17 +12,24 @@ by={}
 for r in feed.get('records',[]):
     no=str(r.get('no',''));bid=str(r.get('bid',''))
     if re.fullmatch(r'\d{1,9}',no) and re.fullmatch(r'\d{1,12}',bid):
-        by.setdefault(no,(bid,str(r.get('start','')),str(r.get('end',''))))
+        by.setdefault(no,[]).append((bid,str(r.get('start','')),str(r.get('end',''))))
 today=datetime.now(KST).strftime('%Y-%m-%d')
 def valid(p):
     return p.exists() and 10<p.stat().st_size<=24000000 and p.open('rb').read(5)==b'%PDF-'
-candidates=[(no,bid,start,end) for no,(bid,start,end) in by.items() if end[:10]>=today and not valid(root/(str(1000000000+int(no))+'.pdf'))]
-candidates.sort(key=lambda r:(r[0]!='918868',prior.get(r[0],{}).get('checked_at',''),r[3]))
+candidates=[]
+for no,rounds in by.items():
+    if valid(root/(str(1000000000+int(no))+'.pdf')): continue
+    # Prefer ongoing round, then closest future round, then latest historical round.
+    active=[r for r in rounds if r[1][:10]<=today<=r[2][:10]]
+    future=[r for r in rounds if r[1][:10]>today]
+    bid,start,end=(min(active,key=lambda r:r[2]) if active else min(future,key=lambda r:r[1]) if future else max(rounds,key=lambda r:r[2]))
+    candidates.append((no,bid,start,end))
+candidates.sort(key=lambda r:(r[3][:10]<today,bool(prior.get(r[0])),prior.get(r[0],{}).get('checked_at',''),r[3]))
 with sync_playwright() as pw:
     browser=pw.chromium.launch(headless=True)
     started=time.monotonic()
-    for no,bid,start,end in candidates[:48]:
-        if time.monotonic()-started>30*60: break
+    for no,bid,start,end in candidates[:80]:
+        if time.monotonic()-started>45*60: break
         context=browser.new_context(accept_downloads=True,locale='ko-KR')
         status='failed'
         stop=False
@@ -58,4 +65,4 @@ with sync_playwright() as pw:
         if stop: break
         time.sleep(3)
     browser.close()
-report_path.write_text(json.dumps({'schema':1,'checked_at':datetime.now(KST).isoformat(),'records':prior},ensure_ascii=False,indent=2)+'\n')
+report_path.write_text(json.dumps({'schema':1,'checked_at':datetime.now(KST).isoformat(),'total_notices':len(by),'saved_notices':sum(valid(root/(str(1000000000+int(no))+'.pdf')) for no in by),'active_notices':sum(any(r[2][:10]>=today for r in rounds) for rounds in by.values()),'records':prior},ensure_ascii=False,indent=2)+'\n')
