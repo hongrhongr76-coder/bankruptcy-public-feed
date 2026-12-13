@@ -50,7 +50,7 @@ for code,asset in [('0001','부동산'),('0002','차량/중장비'),('0003','동
             a=asset
             for label,words in [('지식재산권',('특허','상표','지식재산')),('지분/주식',('주식','출자증권')),('채권',('채권',)),('회원권',('회원권',))]:
                 if any(w in title for w in words):a=label;break
-            row=dict(no=no,bid=bid,asset=a,court=court.group() if court else '관할 미확인',posted=norm(x.get('pbancYmd'))[:10],start=norm(x.get('cltrBidBgngDt')),end=norm(x.get('cltrBidEndDt')),opening=norm(x.get('cltrOpbdDt')),round=str(x.get('pbctsn') or x.get('pbctNsq') or ''))
+            row=dict(no=no,bid=bid,management=str(x.get('pbancMngNo') or ''),asset=a,court=court.group() if court else '관할 미확인',posted=norm(x.get('pbancYmd'))[:10],start=norm(x.get('cltrBidBgngDt')),end=norm(x.get('cltrBidEndDt')),opening=norm(x.get('cltrOpbdDt')),round=str(x.get('pbctsn') or x.get('pbctNsq') or ''))
             out[no+':'+bid]=row
     counts[code]=subtotal
 path=pathlib.Path('data/onbid.json');path.parent.mkdir(exist_ok=True)
