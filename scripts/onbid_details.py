@@ -1,0 +1,47 @@
+import json,os,pathlib,urllib.request,urllib.parse,re,datetime,time
+p=pathlib.Path('data/onbid.json');data=json.loads(p.read_text())
+key=os.environ['ONBID_SERVICE_KEY'];base='https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2'
+def get(m,page):
+    params=dict(serviceKey=key,pbancMngNo=m,pageNo=page,numOfRows=100,resultType='json')
+    try:
+        with urllib.request.urlopen(base+'?'+urllib.parse.urlencode(params),timeout=20) as r:x=json.load(r)
+        x=x.get('response',x)
+        if str(x.get('header',{}).get('resultCode')) not in ('00','0','0000'):raise ValueError()
+        b=x['body'];a=b.get('items',[])
+        if isinstance(a,dict):a=a.get('item',[])
+        if isinstance(a,dict):a=[a]
+        return int(b['totalCount']),a or []
+    except Exception:raise RuntimeError('detail request unavailable') from None
+def clean(x,n=300):return re.sub(r'[\x00-\x1f\x7f]',' ',str(x or '')).strip()[:n]
+def amount(x):
+    s=str(x or '').replace(',','').strip()
+    if re.fullmatch(r'\d+(?:\.0+)?',s):return int(float(s))
+    return None
+rows=data['records'];groups={}
+for r in rows:
+    m=r.get('management','')
+    if re.fullmatch(r'[0-9-]{6,40}',m):groups.setdefault(m,[]).append(r)
+ok=fail=0; now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat()
+for m,rs in sorted(groups.items(),key=lambda kv: max(r.get('end','') for r in kv[1]),reverse=True)[:350]:
+    try:
+        total,raw=get(m,1)
+        if total>3000:raise ValueError()
+        for page in range(2,(total+99)//100+1):
+            t,a=get(m,page)
+            if t!=total:raise ValueError()
+            raw+=a
+        if len(raw)!=total:raise ValueError()
+        for r in rs:
+            matched=[x for x in raw if str(x.get('pbctNo',''))==r['bid'] and str(x.get('onbidPbancNo',''))==r['no']]
+            if not matched:continue
+            lots=[]
+            for x in matched:
+                lots.append(dict(id=clean(x.get('onbidCltrno') or x.get('cltrMngNo'),60),name=clean(x.get('onbidCltrNm')),address=clean(x.get('cltrAdr')),category=clean(x.get('cltrUsgSclsCtgrNm') or x.get('cltrUsgMclsCtgrNm'),80),price=amount(x.get('lowstBidPrcIndctCont')),appraisal=amount(x.get('apslEvlAmt')),status=clean(x.get('pbctStatNm'),40)))
+            if lots!=r.get('lots'):r['updatedAt']=now
+            r['lots']=lots
+        ok+=1
+    except Exception:fail+=1
+    time.sleep(.12)
+data['detail_status']=dict(checked_at_kst=now,verified=ok,failed=fail,eligible=len(groups))
+p.write_text(json.dumps(data,ensure_ascii=False,indent=1))
+print('Detail notices verified:',ok,'failed:',fail,'eligible:',len(groups),'rounds with lots:',sum(bool(r.get('lots')) for r in rows))
