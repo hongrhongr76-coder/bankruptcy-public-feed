@@ -39,7 +39,10 @@ with sync_playwright() as pw:
             if response and response.status in (401,403,429,503):
                 stop=True
                 raise ValueError('source access restricted: '+str(response.status))
-            link=page.locator('a[href*="fn_chkPdfRead"]').filter(has_text=re.compile(r'공고.*\.pdf',re.I)).first
+            pdf_links=page.locator('a[href*="fn_chkPdfRead"]').filter(has_text=re.compile(r'\.pdf',re.I))
+            try: pdf_links.first.wait_for(state='attached',timeout=6000)
+            except Exception: pass
+            link=pdf_links.filter(has_text=re.compile(r'공고.*\.pdf',re.I)).first
             if not link.count(): link=page.locator('a[href*="fn_chkPdfRead"]').filter(has_text=re.compile(r'\.pdf',re.I)).first
             if not link.count(): raise ValueError('public PDF link not found')
             with context.expect_page(timeout=15000) as popup:
