@@ -2,7 +2,7 @@ name: Public notice PDF collection
 on:
   workflow_dispatch:
   schedule:
-    - cron: '20 0 * * *'
+    - cron: '20 */4 * * *'
   push:
     paths:
       - '.github/workflows/notice-pdfs.yml'
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: pip install playwright==1.51.0
