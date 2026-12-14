@@ -16,13 +16,24 @@ for r in feed.get('records',[]):
 today=datetime.now(KST).strftime('%Y-%m-%d')
 def valid(p):
     return p.exists() and 10<p.stat().st_size<=24000000 and p.open('rb').read(5)==b'%PDF-'
+def choose_round(rounds, previous, today):
+    # Only use rounds explicitly listed by the public feed for this notice.
+    # Prefer ongoing, then future, then newest historical.
+    active=sorted((r for r in rounds if r[1][:10]<=today<=r[2][:10]),key=lambda r:r[2])
+    future=sorted((r for r in rounds if r[1][:10]>today),key=lambda r:r[1])
+    historical=sorted((r for r in rounds if r[2][:10]<today and r[1][:10]<=today),key=lambda r:r[2],reverse=True)
+    ordered=list(dict((r[0],r) for r in active+future+historical).values()) or rounds
+    # A missing link is not evidence of no PDF. Try another explicitly listed
+    # public round on the next scheduled pass, not an access-restricted page.
+    if previous.get('reason')=='ValueError: public PDF link not found' and len(ordered)>1:
+        last=next((i for i,r in enumerate(ordered) if r[0]==previous.get('bid')),0)
+        return ordered[(last+1)%len(ordered)]
+    return ordered[0]
+
 candidates=[]
 for no,rounds in by.items():
     if valid(root/(str(1000000000+int(no))+'.pdf')): continue
-    # Prefer ongoing round, then closest future round, then latest historical round.
-    active=[r for r in rounds if r[1][:10]<=today<=r[2][:10]]
-    future=[r for r in rounds if r[1][:10]>today]
-    bid,start,end=(min(active,key=lambda r:r[2]) if active else min(future,key=lambda r:r[1]) if future else max(rounds,key=lambda r:r[2]))
+    bid,start,end=choose_round(rounds,prior.get(no,{}),today)
     candidates.append((no,bid,start,end))
 # Give all unattempted notices a first pass before retrying failures; within each group prefer current/future rounds.
 candidates.sort(key=lambda r:(bool(prior.get(r[0])),r[3][:10]<today,prior.get(r[0],{}).get('checked_at',''),r[3]))
@@ -40,6 +51,8 @@ with sync_playwright() as pw:
             if response and response.status in (401,403,429,503):
                 stop=True
                 raise ValueError('source access restricted: '+str(response.status))
+            if response and not 200<=response.status<300:
+                raise ValueError('source HTTP status: '+str(response.status))
             pdf_links=page.locator('a[href*="fn_chkPdfRead"]').filter(has_text=re.compile(r'\.pdf',re.I))
             try: pdf_links.first.wait_for(state='attached',timeout=6000)
             except Exception: pass
@@ -60,9 +73,9 @@ with sync_playwright() as pw:
             dest=root/(str(1000000000+int(no))+'.pdf')
             tmp.replace(dest)
             status='saved'
-            prior[no]={'status':status,'checked_at':datetime.now(KST).isoformat(),'sha256':hashlib.sha256(dest.read_bytes()).hexdigest(),'bytes':dest.stat().st_size}
+            prior[no]={'status':status,'bid':bid,'checked_at':datetime.now(KST).isoformat(),'sha256':hashlib.sha256(dest.read_bytes()).hexdigest(),'bytes':dest.stat().st_size}
         except Exception as e:
-            prior[no]={'status':status,'checked_at':datetime.now(KST).isoformat(),'reason':type(e).__name__+': '+str(e).splitlines()[0][:120]}
+            prior[no]={'status':status,'bid':bid,'checked_at':datetime.now(KST).isoformat(),'reason':type(e).__name__+': '+str(e).splitlines()[0][:120]}
         finally:
             context.close()
         print(no,status,flush=True)
