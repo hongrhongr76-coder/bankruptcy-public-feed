@@ -1,0 +1,43 @@
+name: Restore previously checked court PDF copies
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/restore-court-pdfs.yml'
+permissions:
+  contents: write
+concurrency:
+  group: restore-court-pdfs
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore original public PDF copies by court notice ID
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p data/notice-pdfs
+          for id in 35785 35786 35796 35811 35812 35887 35911 35912 35913 35918 35919 35920 35921 35979 36058 36059 36072 36102 36104 36123 36134 36152 36169 36170 36171 36234 36275 36276 36281 36286 36289 36290 36343 36345 36346 36356 36385 36403 36443 36452 36453 36486 36487 36488 36489 36490 36491 36517 36520 36521 36522 36523 36524 36525 36526 36527 36528 36531 36535 36536 36581 36582 36583 36587; do
+            dest="data/notice-pdfs/$id.pdf"
+            if [[ -s "$dest" ]] && [[ "$(head -c 5 "$dest")" == '%PDF-' ]]; then continue; fi
+            part=$(mktemp)
+            if curl --fail --silent --show-error --location --max-time 25 --max-filesize 24000000 "https://pub-1d31fbeccd2a487890cf402c2a380ea2.r2.dev/pdfs/$id.pdf" -o "$part" && [[ "$(head -c 5 "$part")" == '%PDF-' ]]; then
+              mv "$part" "$dest"
+              echo "Restored $id"
+            else
+              rm -f "$part"
+              echo "Unavailable $id; no existing file removed"
+            fi
+            sleep 0.4
+          done
+          git add data/notice-pdfs
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Restore original court notice PDF copies'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
