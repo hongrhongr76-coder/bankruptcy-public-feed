@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,10 +24,22 @@ jobs:
       - name: Collect verified Onbid notices
         env:
           ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+        run: python3 scripts/onbid_collect.py
+      - name: Publish verified notice list before detail enrichment
         run: |
-          python3 scripts/onbid_collect.py
-          python3 scripts/onbid_details.py
-      - name: Publish validated data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/onbid.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified Onbid notice rounds"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Enrich Onbid notices with verified details
+        env:
+          ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+        run: python3 scripts/onbid_details.py
+      - name: Publish validated details
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
