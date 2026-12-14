@@ -37,10 +37,20 @@ def analyze(raw):
 def one(r):
     id=str(r['id'])
     try:
-        req=urllib.request.Request(BASE+id+'.pdf',headers={'User-Agent':'BankruptcyPhotoCandidateScanner/1.0'})
-        with urllib.request.urlopen(req,timeout=20) as resp:raw=resp.read(MAX_BYTES+1)
+        # Use the already recovered public archive when available; never publish its images automatically.
+        cached=Path('data/notice-pdfs')/(id+'.pdf')
+        raw=None
+        if id.isdecimal() and cached.is_file():
+            with cached.open('rb') as f: candidate=f.read(MAX_BYTES+1)
+            if candidate.startswith(b'%PDF-') and len(candidate)<=MAX_BYTES:
+                raw=candidate
+        source='archived_public_pdf'
+        if raw is None:
+            req=urllib.request.Request(BASE+id+'.pdf',headers={'User-Agent':'BankruptcyPhotoCandidateScanner/1.0'})
+            with urllib.request.urlopen(req,timeout=20) as resp:raw=resp.read(MAX_BYTES+1)
+            source='public_pdf_storage'
         if not raw.startswith(b'%PDF-') or len(raw)>MAX_BYTES:return id,{'status':'pdf_unavailable_or_large'}
-        return id,{**analyze(raw),'pdf_sha256':hashlib.sha256(raw).hexdigest()}
+        return id,{**analyze(raw),'pdf_sha256':hashlib.sha256(raw).hexdigest(),'pdf_source':source}
     except Exception:return id,{'status':'scan_failed'}
 def main():
     feed=json.loads(Path('data/feed.json').read_text())
