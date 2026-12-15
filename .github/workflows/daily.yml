@@ -71,8 +71,9 @@ jobs:
                   court=court_match.group(1) if court_match else '관할 미확인'
                   region=next((s for s in REGIONS if raw_court.endswith(s)),'')
                   tags=' '.join(t for t in TAGS if t in raw_tags) or '기타'
-                  title=tags.split(' ')[0]+' 매각 공고'
-                  for tag in ('정정','취소','환가포기'):
+                  title=tags.split(' ')[0]+(' 재매각 공고' if '재매각' in raw_title else ' 매각 공고')
+                  for tag in ('정정','취소','취하','재공고','환가포기','포기'):
+                      if tag=='포기' and '환가포기' in raw_title:continue
                       if tag in raw_title:title+=' '+tag+' 표기'
                   case=re.search(r'\b\d{4}\s*하(?:단|합)\s*\d+\b',raw_title)
                   if case:title+=' '+re.sub(r'\s+','',case.group())
@@ -111,7 +112,7 @@ jobs:
                   n=int(q['seq_id'][0]);court=txt(r[1]);raw=txt(r[3])
                   if not re.fullmatch(r'[가-힣 ]{2,50}법원(?: [가-힣]{2,8}지원)?',court):raise ValueError('unexpected court')
                   asset=next((a for a,terms in [('부동산',('부동산','토지','건물','아파트')),('차량/중장비',('자동차','차량','이륜차','중장비')),('지분/주식',('주식','출자증권','지분증권')),('채권',('채권',)),('지식재산권',('특허','상표','지식재산')),('동산/비품/재고',('동산','비품','재고','노트북','컴퓨터')),('회원권',('회원권',))] if any(t in raw for t in terms)),'기타')
-                  title=asset+' 매각 공고'+''.join(' '+t+' 표기' for t in ('정정','취소','환가포기','포기') if t in raw)
+                  title=asset+(' 재매각 공고' if '재매각' in raw else ' 매각 공고')+''.join(' '+t+' 표기' for t in ('정정','취소','취하','재공고','환가포기','포기') if t in raw and not (t=='포기' and '환가포기' in raw))
                   m=re.search(r'\d{4}\s*하(?:단|합)\s*\d+',raw)
                   rows.append((int(txt(r[0])),{'id':n,'court':court,'asset':asset,'title':title,'case':re.sub(r'\s+','',m.group()) if m else '', 'posted':'','expires':'','attachment':False}))
               if not rows:raise ValueError('official list rows unavailable')
