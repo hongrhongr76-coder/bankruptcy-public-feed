@@ -68,11 +68,22 @@ def extract_item(text):
    if names:return names[0]+(' 외' if len(names)>1 else '')
  return ''
 
+MAX_PDF_BYTES=12_000_000
+def read_public_pdf(i):
+ # Reuse previously recovered public notice files; do not bypass source access controls.
+ cached=Path('data/notice-pdfs')/(str(i)+'.pdf')
+ if str(i).isdecimal() and cached.is_file():
+  try:
+   with cached.open('rb') as f: raw=f.read(MAX_PDF_BYTES+1)
+   if raw.startswith(b'%PDF-') and len(raw)<=MAX_PDF_BYTES:return raw,'archived_public_pdf'
+  except OSError:pass
+ with urllib.request.urlopen(BASE+str(i)+'.pdf',timeout=15) as f: raw=f.read(MAX_PDF_BYTES+1)
+ return raw,'public_pdf_storage'
 def one(r):
- i=r['id']
+ i=r['id'];pdf_source=None
  try:
-  with urllib.request.urlopen(BASE+str(i)+'.pdf',timeout=15) as f: raw=f.read(12_000_001)
-  if not raw.startswith(b'%PDF-') or len(raw)>12_000_000:return i,{},'pdf_unavailable'
+  raw,pdf_source=read_public_pdf(i)
+  if not raw.startswith(b'%PDF-') or len(raw)>MAX_PDF_BYTES:return i,{},'pdf_unavailable',pdf_source
   with tempfile.TemporaryDirectory() as tmp:
    p=Path(tmp)/'a.pdf';p.write_bytes(raw)
    text=subprocess.run(['pdftotext','-layout',str(p),'-'],capture_output=True,timeout=20,check=True).stdout.decode('utf-8','replace')
@@ -88,7 +99,7 @@ def one(r):
     if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
     # OCR address requires human review, since matching OCR layouts can share the same error.
     result.pop('address',None)
-    return i,result,'ocr_price_crosschecked' if result else 'ocr_review_required'
+    return i,result,('ocr_price_crosschecked' if result else 'ocr_review_required'),pdf_source
    result=parse(text)
    schedule=extract_schedule(text)
    if schedule:result['schedule']=schedule
@@ -98,8 +109,8 @@ def one(r):
     if item:result['itemName']=item
    # Mirror list price is a necessary independent check before auto publishing rounds.
    if 'rounds' in result and r.get('listedPrice')!=result['rounds'][0][1]:result.pop('rounds')
-   return i,result,'partial_or_verified' if result else 'manual_review_required'
- except Exception:return i,{},'pdf_unavailable'
+   return i,result,('partial_or_verified' if result else 'manual_review_required'),pdf_source
+ except Exception:return i,{},'pdf_unavailable',pdf_source
 def main():
  path=Path('data/details.json'); prior=json.loads(path.read_text()) if path.exists() else {'records':{},'attempts':{}}
  feed=json.loads(Path('data/feed.json').read_text())
@@ -109,10 +120,12 @@ def main():
  selected=[r for r in eligible if not (records.get(str(r['id']),{}).get('address' if '부동산' in r['tags'] else 'itemName') and records.get(str(r['id']),{}).get('rounds'))][:70]
  stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
-  for i,result,status in ex.map(one,selected):
-   key=str(i);attempts[key]={'at':stamp,'status':status}
+  for i,result,status,pdf_source in ex.map(one,selected):
+   key=str(i);attempts[key]={'at':stamp,'status':status,'pdf_source':pdf_source}
    if result:
     previous=records.get(key,{})
+    # An archived copy may precede an amendment; never overwrite an existing detail using it.
+    if pdf_source=='archived_public_pdf':result={k:v for k,v in result.items() if not previous.get(k)}
     if any(previous.get(k)!=v for k,v in result.items()):records[key]={**previous,**result,'source':status,'checked_at':stamp}
  path.write_text(json.dumps({'schema':1,'checked_at':stamp,'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
  print('attempted',len(selected),'records',len(records))
