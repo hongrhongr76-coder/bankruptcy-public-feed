@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T20:00:01.761225+09:00",
-  "total_notices": 337,
-  "saved_notices": 278,
-  "active_notices": 124,
+  "checked_at": "2026-12-17T02:29:58.765768+09:00",
+  "total_notices": 338,
+  "saved_notices": 283,
+  "active_notices": 116,
   "records": {
     "918868": {
       "status": "saved",
@@ -13,9 +13,9 @@
     },
     "917187": {
       "status": "failed",
-      "bid": "10126624",
-      "checked_at": "2026-12-16T19:46:15.609827+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126625",
+      "checked_at": "2026-12-17T02:22:21.316995+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916979": {
       "status": "saved",
@@ -91,9 +91,9 @@
     },
     "918498": {
       "status": "failed",
-      "bid": "10129495",
-      "checked_at": "2026-12-16T19:45:47.572888+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10129496",
+      "checked_at": "2026-12-17T02:22:07.896930+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916999": {
       "status": "saved",
@@ -122,14 +122,14 @@
     "918425": {
       "status": "failed",
       "bid": "10129315",
-      "checked_at": "2026-12-16T19:43:55.428361+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:21:23.588148+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "918442": {
       "status": "failed",
       "bid": "10129338",
-      "checked_at": "2026-12-16T19:44:23.468180+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:21:37.122210+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916855": {
       "status": "saved",
@@ -175,15 +175,15 @@
     },
     "917337": {
       "status": "failed",
-      "bid": "10126980",
-      "checked_at": "2026-12-16T19:38:09.718965+09:00",
+      "bid": "10126981",
+      "checked_at": "2026-12-17T02:18:13.271125+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918373": {
       "status": "failed",
-      "bid": "10129169",
-      "checked_at": "2026-12-16T19:38:37.755722+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10129168",
+      "checked_at": "2026-12-17T02:18:27.286665+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "919012": {
       "status": "saved",
@@ -194,8 +194,8 @@
     "916326": {
       "status": "failed",
       "bid": "10124876",
-      "checked_at": "2026-12-16T19:39:05.793628+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:18:40.791976+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "918674": {
       "status": "saved",
@@ -206,7 +206,7 @@
     "910687": {
       "status": "failed",
       "bid": "10112438",
-      "checked_at": "2026-12-16T19:39:24.588215+09:00",
+      "checked_at": "2026-12-17T02:18:54.194104+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918628": {
@@ -247,8 +247,8 @@
     },
     "919023": {
       "status": "failed",
-      "bid": "10130591",
-      "checked_at": "2026-12-16T19:39:42.854071+09:00",
+      "bid": "10130592",
+      "checked_at": "2026-12-17T02:19:07.897355+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916719": {
@@ -259,20 +259,20 @@
     },
     "917139": {
       "status": "failed",
-      "bid": "10126524",
-      "checked_at": "2026-12-16T19:40:10.889612+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126528",
+      "checked_at": "2026-12-17T02:19:21.152859+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917116": {
       "status": "failed",
-      "bid": "10126518",
-      "checked_at": "2026-12-16T19:40:28.068359+09:00",
+      "bid": "10126519",
+      "checked_at": "2026-12-17T02:19:34.584612+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917113": {
       "status": "failed",
-      "bid": "10126505",
-      "checked_at": "2026-12-16T19:40:44.918723+09:00",
+      "bid": "10126506",
+      "checked_at": "2026-12-17T02:19:47.962139+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916716": {
@@ -355,8 +355,8 @@
     },
     "917469": {
       "status": "failed",
-      "bid": "10127221",
-      "checked_at": "2026-12-16T19:41:07.207491+09:00",
+      "bid": "10127218",
+      "checked_at": "2026-12-17T02:20:01.129865+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917395": {
@@ -385,20 +385,20 @@
     },
     "917185": {
       "status": "failed",
-      "bid": "10126621",
-      "checked_at": "2026-12-16T19:48:35.782185+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126622",
+      "checked_at": "2026-12-17T02:23:41.432655+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917194": {
       "status": "failed",
-      "bid": "10126694",
-      "checked_at": "2026-12-16T19:58:05.456882+09:00",
+      "bid": "10126693",
+      "checked_at": "2026-12-17T02:28:48.636841+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910783": {
       "status": "failed",
-      "bid": "10112577",
-      "checked_at": "2026-12-16T19:58:29.706816+09:00",
+      "bid": "10112576",
+      "checked_at": "2026-12-17T02:29:01.915244+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914383": {
@@ -415,15 +415,15 @@
     },
     "915758": {
       "status": "failed",
-      "bid": "10123794",
-      "checked_at": "2026-12-16T19:48:07.747681+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10123797",
+      "checked_at": "2026-12-17T02:23:28.294903+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917147": {
       "status": "failed",
-      "bid": "10126551",
-      "checked_at": "2026-12-16T19:47:11.679945+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126556",
+      "checked_at": "2026-12-17T02:22:34.616397+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "915323": {
       "status": "saved",
@@ -445,21 +445,21 @@
     },
     "914137": {
       "status": "failed",
-      "bid": "10120585",
-      "checked_at": "2026-12-16T19:46:43.642921+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10120586",
+      "checked_at": "2026-12-17T02:23:15.015057+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "911078": {
       "status": "failed",
       "bid": "10113209",
-      "checked_at": "2026-12-16T19:45:19.538084+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:23:01.674319+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "915715": {
       "status": "failed",
       "bid": "10123733",
-      "checked_at": "2026-12-16T19:42:31.320534+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:20:43.778004+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916880": {
       "status": "saved",
@@ -487,15 +487,15 @@
     },
     "914104": {
       "status": "failed",
-      "bid": "10120540",
-      "checked_at": "2026-12-16T19:42:59.355684+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10120539",
+      "checked_at": "2026-12-17T02:20:57.057784+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "915917": {
       "status": "failed",
-      "bid": "10124105",
-      "checked_at": "2026-12-16T19:47:39.713245+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10124109",
+      "checked_at": "2026-12-17T02:22:47.987434+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "914734": {
       "status": "saved",
@@ -577,15 +577,15 @@
     },
     "917942": {
       "status": "failed",
-      "bid": "10128264",
-      "checked_at": "2026-12-16T19:41:35.245966+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10128263",
+      "checked_at": "2026-12-17T02:20:14.875849+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917855": {
       "status": "failed",
-      "bid": "10128150",
-      "checked_at": "2026-12-16T19:42:03.284083+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10128149",
+      "checked_at": "2026-12-17T02:20:28.111256+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917380": {
       "status": "saved",
@@ -596,8 +596,8 @@
     "916115": {
       "status": "failed",
       "bid": "10124480",
-      "checked_at": "2026-12-16T19:44:51.502276+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:21:50.867592+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "918715": {
       "status": "saved",
@@ -649,9 +649,9 @@
     },
     "914131": {
       "status": "failed",
-      "bid": "10120570",
-      "checked_at": "2026-12-16T19:43:27.391017+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10120568",
+      "checked_at": "2026-12-17T02:21:10.273068+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "917389": {
       "status": "saved",
@@ -698,14 +698,14 @@
     "910432": {
       "status": "failed",
       "bid": "10111929",
-      "checked_at": "2026-12-16T19:58:57.741254+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:29:15.224317+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "910819": {
       "status": "failed",
       "bid": "10112666",
-      "checked_at": "2026-12-16T19:59:25.776210+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:29:29.047011+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "907309": {
       "status": "saved",
@@ -715,8 +715,8 @@
     },
     "911549": {
       "status": "failed",
-      "bid": "10114363",
-      "checked_at": "2026-12-16T19:59:41.314421+09:00",
+      "bid": "10114364",
+      "checked_at": "2026-12-17T02:29:42.382290+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "911919": {
@@ -734,7 +734,7 @@
     "908328": {
       "status": "failed",
       "bid": "10107449",
-      "checked_at": "2026-12-16T19:59:58.726214+09:00",
+      "checked_at": "2026-12-17T02:29:55.738838+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912875": {
@@ -746,8 +746,8 @@
     "912378": {
       "status": "failed",
       "bid": "10116299",
-      "checked_at": "2026-12-16T19:49:03.819394+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:23:54.778256+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "909891": {
       "status": "saved",
@@ -845,8 +845,8 @@
     "914433": {
       "status": "failed",
       "bid": "10121189",
-      "checked_at": "2026-12-16T19:49:31.854761+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:24:08.160076+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "905424": {
       "status": "saved",
@@ -858,8 +858,8 @@
     "909033": {
       "status": "failed",
       "bid": "10108894",
-      "checked_at": "2026-12-16T19:49:59.897439+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:24:21.551191+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "912649": {
       "status": "saved",
@@ -889,8 +889,8 @@
     "913853": {
       "status": "failed",
       "bid": "10119804",
-      "checked_at": "2026-12-16T19:50:27.934533+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:24:34.910763+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "912060": {
       "status": "saved",
@@ -974,20 +974,20 @@
     "912169": {
       "status": "failed",
       "bid": "10115782",
-      "checked_at": "2026-12-16T19:50:55.969475+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:24:48.276126+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "909942": {
       "status": "failed",
       "bid": "10110855",
-      "checked_at": "2026-12-16T19:51:24.004157+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:25:01.616616+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "911637": {
       "status": "failed",
       "bid": "10114715",
-      "checked_at": "2026-12-16T19:51:52.041604+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:25:14.868564+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "912326": {
       "status": "saved",
@@ -1036,20 +1036,20 @@
     "910615": {
       "status": "failed",
       "bid": "10120647",
-      "checked_at": "2026-12-16T19:52:20.074365+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:25:28.379004+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "910620": {
       "status": "failed",
       "bid": "10120649",
-      "checked_at": "2026-12-16T19:52:48.113538+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:25:41.924704+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "910623": {
       "status": "failed",
       "bid": "10120650",
-      "checked_at": "2026-12-16T19:53:16.147676+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:25:55.092201+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "913037": {
       "status": "saved",
@@ -1077,9 +1077,9 @@
     },
     "909026": {
       "status": "failed",
-      "bid": "10108870",
-      "checked_at": "2026-12-16T19:53:44.185272+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10108871",
+      "checked_at": "2026-12-17T02:26:08.510147+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "913649": {
       "status": "saved",
@@ -1167,8 +1167,8 @@
     },
     "913574": {
       "status": "failed",
-      "bid": "10119072",
-      "checked_at": "2026-12-16T19:54:01.040414+09:00",
+      "bid": "10119071",
+      "checked_at": "2026-12-17T02:26:21.964338+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912828": {
@@ -1227,8 +1227,8 @@
     },
     "912680": {
       "status": "failed",
-      "bid": "10117061",
-      "checked_at": "2026-12-16T19:54:23.955013+09:00",
+      "bid": "10117062",
+      "checked_at": "2026-12-17T02:26:35.156380+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912068": {
@@ -1240,8 +1240,8 @@
     "909205": {
       "status": "failed",
       "bid": "10109234",
-      "checked_at": "2026-12-16T19:54:51.991416+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:26:48.626854+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "914741": {
       "status": "saved",
@@ -1269,8 +1269,8 @@
     },
     "912697": {
       "status": "failed",
-      "bid": "10117039",
-      "checked_at": "2026-12-16T19:55:09.639695+09:00",
+      "bid": "10117040",
+      "checked_at": "2026-12-17T02:27:02.221328+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "913691": {
@@ -1413,8 +1413,8 @@
     },
     "914487": {
       "status": "failed",
-      "bid": "10121321",
-      "checked_at": "2026-12-16T19:55:27.433105+09:00",
+      "bid": "10121317",
+      "checked_at": "2026-12-17T02:27:15.527873+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915504": {
@@ -1479,8 +1479,8 @@
     },
     "911625": {
       "status": "failed",
-      "bid": "10114632",
-      "checked_at": "2026-12-16T19:55:46.988859+09:00",
+      "bid": "10114631",
+      "checked_at": "2026-12-17T02:27:28.797179+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914992": {
@@ -1533,9 +1533,9 @@
     },
     "915881": {
       "status": "failed",
-      "bid": "10124039",
-      "checked_at": "2026-12-16T19:56:15.023740+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10124037",
+      "checked_at": "2026-12-17T02:27:42.113173+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "915129": {
       "status": "saved",
@@ -1611,8 +1611,8 @@
     },
     "910763": {
       "status": "failed",
-      "bid": "10112564",
-      "checked_at": "2026-12-16T19:56:36.463140+09:00",
+      "bid": "10112563",
+      "checked_at": "2026-12-17T02:27:55.457268+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915540": {
@@ -1689,9 +1689,9 @@
     },
     "911649": {
       "status": "failed",
-      "bid": "10114682",
-      "checked_at": "2026-12-16T19:57:04.496868+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10114684",
+      "checked_at": "2026-12-17T02:28:08.845088+09:00",
+      "reason": "ValueError: public PDF link not found"
     },
     "916082": {
       "status": "saved",
@@ -1738,7 +1738,7 @@
     "915583": {
       "status": "failed",
       "bid": "10123525",
-      "checked_at": "2026-12-16T19:57:22.382667+09:00",
+      "checked_at": "2026-12-17T02:28:22.154033+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910686": {
@@ -1833,8 +1833,8 @@
     },
     "915911": {
       "status": "failed",
-      "bid": "10124084",
-      "checked_at": "2026-12-16T19:57:43.840257+09:00",
+      "bid": "10124083",
+      "checked_at": "2026-12-17T02:28:35.376210+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "913945": {
@@ -1960,8 +1960,8 @@
     },
     "919524": {
       "status": "failed",
-      "bid": "10131596",
-      "checked_at": "2026-12-16T19:37:53.211589+09:00",
+      "bid": "10131594",
+      "checked_at": "2026-12-17T02:17:59.953712+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "919343": {
@@ -2014,22 +2014,24 @@
       "bytes": 836415
     },
     "919773": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10132101",
-      "checked_at": "2026-12-16T19:35:15.554789+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:16:58.001850+09:00",
+      "sha256": "710f4f7ed7dba1b54aa010d6086cfa6e967afa9330d523528f3a4c69fb0868df",
+      "bytes": 349279
     },
     "919774": {
       "status": "failed",
-      "bid": "10132103",
-      "checked_at": "2026-12-16T19:35:41.335147+09:00",
+      "bid": "10132104",
+      "checked_at": "2026-12-17T02:17:11.252697+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "919411": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10131400",
-      "checked_at": "2026-12-16T19:36:09.372069+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:17:22.661876+09:00",
+      "sha256": "80ffaa3baa6c1b0d443cb702c01368b32c5ce55e082f32ebbc183ee40b2740c1",
+      "bytes": 92021
     },
     "919804": {
       "status": "saved",
@@ -2039,10 +2041,11 @@
       "bytes": 105664
     },
     "919613": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10131873",
-      "checked_at": "2026-12-16T19:36:51.583166+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:17:34.211416+09:00",
+      "sha256": "38e17511ad5cefb454793196b6ea12ce47755b8cf89cc0df08223e46e06ceb8b",
+      "bytes": 197944
     },
     "919715": {
       "status": "saved",
@@ -2052,10 +2055,18 @@
       "bytes": 74565
     },
     "919687": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10131973",
-      "checked_at": "2026-12-16T19:37:39.397052+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-17T02:17:46.644119+09:00",
+      "sha256": "378a45e6900b43181fcc1ea97b3d78a9e1b46e50424cbb9dbf548832bc39e454",
+      "bytes": 1711469
+    },
+    "919801": {
+      "status": "saved",
+      "bid": "10132156",
+      "checked_at": "2026-12-17T02:16:46.311040+09:00",
+      "sha256": "5197e0ceee82754fcb789e9ab85762528df36f3cd4b6168bccabd1e0c6838dd0",
+      "bytes": 136371
     }
   }
 }
