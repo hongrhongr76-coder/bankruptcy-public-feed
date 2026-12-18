@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T18:51:35.615808+09:00",
+  "checked_at": "2026-12-19T02:55:28.994530+09:00",
   "total_notices": 341,
   "saved_notices": 286,
-  "active_notices": 108,
+  "active_notices": 99,
   "records": {
     "918868": {
       "status": "saved",
@@ -13,8 +13,8 @@
     },
     "917187": {
       "status": "failed",
-      "bid": "10126625",
-      "checked_at": "2026-12-18T18:43:01.213957+09:00",
+      "bid": "10126624",
+      "checked_at": "2026-12-19T02:47:57.485297+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916979": {
@@ -91,8 +91,8 @@
     },
     "918498": {
       "status": "failed",
-      "bid": "10129496",
-      "checked_at": "2026-12-18T18:42:47.815238+09:00",
+      "bid": "10129497",
+      "checked_at": "2026-12-19T02:46:15.726424+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916999": {
@@ -121,14 +121,14 @@
     },
     "918425": {
       "status": "failed",
-      "bid": "10129318",
-      "checked_at": "2026-12-18T18:41:40.711074+09:00",
+      "bid": "10129320",
+      "checked_at": "2026-12-19T02:45:13.189919+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918442": {
       "status": "failed",
-      "bid": "10129341",
-      "checked_at": "2026-12-18T18:41:54.147353+09:00",
+      "bid": "10129342",
+      "checked_at": "2026-12-19T02:45:25.127144+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916855": {
@@ -175,14 +175,14 @@
     },
     "917337": {
       "status": "failed",
-      "bid": "10126981",
-      "checked_at": "2026-12-18T18:42:21.122828+09:00",
+      "bid": "10126982",
+      "checked_at": "2026-12-19T02:45:51.650186+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918373": {
       "status": "failed",
-      "bid": "10129167",
-      "checked_at": "2026-12-18T18:43:14.473207+09:00",
+      "bid": "10129168",
+      "checked_at": "2026-12-19T02:46:28.252080+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "919012": {
@@ -193,8 +193,8 @@
     },
     "916326": {
       "status": "failed",
-      "bid": "10124879",
-      "checked_at": "2026-12-18T18:39:53.100570+09:00",
+      "bid": "10124875",
+      "checked_at": "2026-12-19T02:46:53.956337+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918674": {
@@ -206,7 +206,7 @@
     "910687": {
       "status": "failed",
       "bid": "10112438",
-      "checked_at": "2026-12-18T18:43:54.275738+09:00",
+      "checked_at": "2026-12-19T02:48:34.323092+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918628": {
@@ -247,8 +247,8 @@
     },
     "919023": {
       "status": "failed",
-      "bid": "10130591",
-      "checked_at": "2026-12-18T18:40:06.661449+09:00",
+      "bid": "10130592",
+      "checked_at": "2026-12-19T02:44:36.133886+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916719": {
@@ -259,20 +259,20 @@
     },
     "917139": {
       "status": "failed",
-      "bid": "10126526",
-      "checked_at": "2026-12-18T18:40:20.065928+09:00",
+      "bid": "10126527",
+      "checked_at": "2026-12-19T02:47:06.344777+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917116": {
       "status": "failed",
-      "bid": "10126520",
-      "checked_at": "2026-12-18T18:40:33.577496+09:00",
+      "bid": "10126521",
+      "checked_at": "2026-12-19T02:47:18.581731+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917113": {
       "status": "failed",
-      "bid": "10126502",
-      "checked_at": "2026-12-18T18:40:46.889132+09:00",
+      "bid": "10126503",
+      "checked_at": "2026-12-19T02:47:32.056881+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916716": {
@@ -355,8 +355,8 @@
     },
     "917469": {
       "status": "failed",
-      "bid": "10127219",
-      "checked_at": "2026-12-18T18:41:00.487860+09:00",
+      "bid": "10127220",
+      "checked_at": "2026-12-19T02:44:48.775507+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917395": {
@@ -385,20 +385,20 @@
     },
     "917185": {
       "status": "failed",
-      "bid": "10126622",
-      "checked_at": "2026-12-18T18:45:15.880629+09:00",
+      "bid": "10126621",
+      "checked_at": "2026-12-19T02:49:36.381262+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917194": {
       "status": "failed",
-      "bid": "10126694",
-      "checked_at": "2026-12-18T18:50:25.711560+09:00",
+      "bid": "10126693",
+      "checked_at": "2026-12-19T02:54:23.247936+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910783": {
       "status": "failed",
-      "bid": "10112575",
-      "checked_at": "2026-12-18T18:50:39.042209+09:00",
+      "bid": "10112574",
+      "checked_at": "2026-12-19T02:54:35.602795+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914383": {
@@ -415,14 +415,14 @@
     },
     "915758": {
       "status": "failed",
-      "bid": "10123795",
-      "checked_at": "2026-12-18T18:45:02.605104+09:00",
+      "bid": "10123796",
+      "checked_at": "2026-12-19T02:49:23.144780+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917147": {
       "status": "failed",
-      "bid": "10126559",
-      "checked_at": "2026-12-18T18:42:07.417192+09:00",
+      "bid": "10126560",
+      "checked_at": "2026-12-19T02:45:38.439823+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915323": {
@@ -445,20 +445,20 @@
     },
     "914137": {
       "status": "failed",
-      "bid": "10120583",
-      "checked_at": "2026-12-18T18:44:49.109932+09:00",
+      "bid": "10120582",
+      "checked_at": "2026-12-19T02:49:10.794197+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "911078": {
       "status": "failed",
-      "bid": "10113209",
-      "checked_at": "2026-12-18T18:44:35.798879+09:00",
+      "bid": "10113208",
+      "checked_at": "2026-12-19T02:48:58.565530+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915715": {
       "status": "failed",
-      "bid": "10123731",
-      "checked_at": "2026-12-18T18:43:27.663319+09:00",
+      "bid": "10123730",
+      "checked_at": "2026-12-19T02:48:09.542944+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916880": {
@@ -487,14 +487,14 @@
     },
     "914104": {
       "status": "failed",
-      "bid": "10120524",
-      "checked_at": "2026-12-18T18:44:07.983268+09:00",
+      "bid": "10120540",
+      "checked_at": "2026-12-19T02:46:41.536257+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915917": {
       "status": "failed",
-      "bid": "10124104",
-      "checked_at": "2026-12-18T18:44:21.743379+09:00",
+      "bid": "10124109",
+      "checked_at": "2026-12-19T02:48:46.506603+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914734": {
@@ -577,14 +577,14 @@
     },
     "917942": {
       "status": "failed",
-      "bid": "10128266",
-      "checked_at": "2026-12-18T18:41:13.810115+09:00",
+      "bid": "10128267",
+      "checked_at": "2026-12-19T02:45:00.739263+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917855": {
       "status": "failed",
-      "bid": "10128152",
-      "checked_at": "2026-12-18T18:41:27.095579+09:00",
+      "bid": "10128149",
+      "checked_at": "2026-12-19T02:47:44.606778+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917380": {
@@ -595,8 +595,8 @@
     },
     "916115": {
       "status": "failed",
-      "bid": "10124480",
-      "checked_at": "2026-12-18T18:42:34.414542+09:00",
+      "bid": "10124481",
+      "checked_at": "2026-12-19T02:46:03.629586+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "918715": {
@@ -649,8 +649,8 @@
     },
     "914131": {
       "status": "failed",
-      "bid": "10120563",
-      "checked_at": "2026-12-18T18:43:41.010442+09:00",
+      "bid": "10120562",
+      "checked_at": "2026-12-19T02:48:22.459867+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "917389": {
@@ -698,13 +698,13 @@
     "910432": {
       "status": "failed",
       "bid": "10111929",
-      "checked_at": "2026-12-18T18:50:52.317135+09:00",
+      "checked_at": "2026-12-19T02:54:49.445531+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910819": {
       "status": "failed",
       "bid": "10112666",
-      "checked_at": "2026-12-18T18:51:05.642869+09:00",
+      "checked_at": "2026-12-19T02:55:01.664443+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "907309": {
@@ -715,8 +715,8 @@
     },
     "911549": {
       "status": "failed",
-      "bid": "10114365",
-      "checked_at": "2026-12-18T18:51:19.362121+09:00",
+      "bid": "10114366",
+      "checked_at": "2026-12-19T02:55:13.867329+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "911919": {
@@ -734,7 +734,7 @@
     "908328": {
       "status": "failed",
       "bid": "10107449",
-      "checked_at": "2026-12-18T18:51:32.587505+09:00",
+      "checked_at": "2026-12-19T02:55:25.959131+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912875": {
@@ -746,7 +746,7 @@
     "912378": {
       "status": "failed",
       "bid": "10116299",
-      "checked_at": "2026-12-18T18:45:29.371186+09:00",
+      "checked_at": "2026-12-19T02:49:49.762735+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "909891": {
@@ -845,7 +845,7 @@
     "914433": {
       "status": "failed",
       "bid": "10121189",
-      "checked_at": "2026-12-18T18:45:42.739678+09:00",
+      "checked_at": "2026-12-19T02:50:01.910111+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "905424": {
@@ -858,7 +858,7 @@
     "909033": {
       "status": "failed",
       "bid": "10108894",
-      "checked_at": "2026-12-18T18:45:56.186609+09:00",
+      "checked_at": "2026-12-19T02:50:13.919037+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912649": {
@@ -889,7 +889,7 @@
     "913853": {
       "status": "failed",
       "bid": "10119804",
-      "checked_at": "2026-12-18T18:46:09.569798+09:00",
+      "checked_at": "2026-12-19T02:50:26.048823+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912060": {
@@ -973,20 +973,20 @@
     },
     "912169": {
       "status": "failed",
-      "bid": "10115781",
-      "checked_at": "2026-12-18T18:46:23.190301+09:00",
+      "bid": "10115782",
+      "checked_at": "2026-12-19T02:50:38.838991+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "909942": {
       "status": "failed",
       "bid": "10110855",
-      "checked_at": "2026-12-18T18:46:36.486261+09:00",
+      "checked_at": "2026-12-19T02:50:51.424450+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "911637": {
       "status": "failed",
-      "bid": "10114714",
-      "checked_at": "2026-12-18T18:46:49.713618+09:00",
+      "bid": "10114715",
+      "checked_at": "2026-12-19T02:51:03.912104+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912326": {
@@ -1036,19 +1036,19 @@
     "910615": {
       "status": "failed",
       "bid": "10120647",
-      "checked_at": "2026-12-18T18:47:02.937878+09:00",
+      "checked_at": "2026-12-19T02:51:16.055893+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910620": {
       "status": "failed",
       "bid": "10120649",
-      "checked_at": "2026-12-18T18:47:16.362673+09:00",
+      "checked_at": "2026-12-19T02:51:29.750864+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910623": {
       "status": "failed",
       "bid": "10120650",
-      "checked_at": "2026-12-18T18:47:29.726319+09:00",
+      "checked_at": "2026-12-19T02:51:41.699075+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "913037": {
@@ -1077,8 +1077,8 @@
     },
     "909026": {
       "status": "failed",
-      "bid": "10108870",
-      "checked_at": "2026-12-18T18:47:43.035245+09:00",
+      "bid": "10108871",
+      "checked_at": "2026-12-19T02:51:53.639857+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "913649": {
@@ -1167,8 +1167,8 @@
     },
     "913574": {
       "status": "failed",
-      "bid": "10119072",
-      "checked_at": "2026-12-18T18:47:56.310820+09:00",
+      "bid": "10119071",
+      "checked_at": "2026-12-19T02:52:07.087334+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912828": {
@@ -1227,8 +1227,8 @@
     },
     "912680": {
       "status": "failed",
-      "bid": "10117061",
-      "checked_at": "2026-12-18T18:48:09.764658+09:00",
+      "bid": "10117062",
+      "checked_at": "2026-12-19T02:52:19.544343+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "912068": {
@@ -1239,8 +1239,8 @@
     },
     "909205": {
       "status": "failed",
-      "bid": "10109234",
-      "checked_at": "2026-12-18T18:48:23.027764+09:00",
+      "bid": "10109233",
+      "checked_at": "2026-12-19T02:52:31.803658+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914741": {
@@ -1269,8 +1269,8 @@
     },
     "912697": {
       "status": "failed",
-      "bid": "10117039",
-      "checked_at": "2026-12-18T18:48:36.510661+09:00",
+      "bid": "10117040",
+      "checked_at": "2026-12-19T02:52:44.221719+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "913691": {
@@ -1413,8 +1413,8 @@
     },
     "914487": {
       "status": "failed",
-      "bid": "10121318",
-      "checked_at": "2026-12-18T18:48:49.794522+09:00",
+      "bid": "10121319",
+      "checked_at": "2026-12-19T02:52:56.843710+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915504": {
@@ -1479,8 +1479,8 @@
     },
     "911625": {
       "status": "failed",
-      "bid": "10114633",
-      "checked_at": "2026-12-18T18:49:03.162657+09:00",
+      "bid": "10114632",
+      "checked_at": "2026-12-19T02:53:09.931445+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "914992": {
@@ -1533,8 +1533,8 @@
     },
     "915881": {
       "status": "failed",
-      "bid": "10124042",
-      "checked_at": "2026-12-18T18:49:16.599289+09:00",
+      "bid": "10124043",
+      "checked_at": "2026-12-19T02:53:22.091102+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915129": {
@@ -1611,8 +1611,8 @@
     },
     "910763": {
       "status": "failed",
-      "bid": "10112563",
-      "checked_at": "2026-12-18T18:49:30.338709+09:00",
+      "bid": "10112566",
+      "checked_at": "2026-12-19T02:53:33.989550+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "915540": {
@@ -1689,8 +1689,8 @@
     },
     "911649": {
       "status": "failed",
-      "bid": "10114681",
-      "checked_at": "2026-12-18T18:49:44.062671+09:00",
+      "bid": "10114684",
+      "checked_at": "2026-12-19T02:53:46.148109+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "916082": {
@@ -1738,7 +1738,7 @@
     "915583": {
       "status": "failed",
       "bid": "10123525",
-      "checked_at": "2026-12-18T18:49:57.721695+09:00",
+      "checked_at": "2026-12-19T02:53:58.174347+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "910686": {
@@ -1833,8 +1833,8 @@
     },
     "915911": {
       "status": "failed",
-      "bid": "10124083",
-      "checked_at": "2026-12-18T18:50:11.393334+09:00",
+      "bid": "10124086",
+      "checked_at": "2026-12-19T02:54:10.463522+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "913945": {
@@ -1960,8 +1960,8 @@
     },
     "919524": {
       "status": "failed",
-      "bid": "10131597",
-      "checked_at": "2026-12-18T18:39:39.931787+09:00",
+      "bid": "10131594",
+      "checked_at": "2026-12-19T02:44:22.998444+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "919343": {
@@ -2022,8 +2022,8 @@
     },
     "919774": {
       "status": "failed",
-      "bid": "10132106",
-      "checked_at": "2026-12-18T18:39:26.716255+09:00",
+      "bid": "10132107",
+      "checked_at": "2026-12-19T02:44:10.895765+09:00",
       "reason": "ValueError: public PDF link not found"
     },
     "919411": {
