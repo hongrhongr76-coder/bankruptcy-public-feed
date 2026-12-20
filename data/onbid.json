@@ -41040,9 +41040,9 @@
   }
  ],
  "detail_status": {
-  "checked_at_kst": "2026-12-20T11:02:00.530175+09:00",
-  "verified": 267,
-  "failed": 83,
+  "checked_at_kst": "2026-12-20T19:05:55.568461+09:00",
+  "verified": 272,
+  "failed": 78,
   "eligible": 361
  },
  "public_check": {
