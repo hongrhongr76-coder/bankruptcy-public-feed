@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "checked_at_kst": "2026-12-19T19:00:08.943699+09:00",
- "window_start": "2026-11-19",
- "window_end": "2027-12-19",
+ "checked_at_kst": "2026-12-20T10:58:55.147135+09:00",
+ "window_start": "2026-11-20",
+ "window_end": "2027-12-20",
  "counts": {
-  "0001": 417,
-  "0002": 102,
-  "0003": 929
+  "0001": 406,
+  "0002": 101,
+  "0003": 881
  },
- "current_count": 1448,
+ "current_count": 1388,
  "records": [
   {
    "no": "912378",
@@ -41077,58 +41077,58 @@
    }
   ]
  },
- "current_notice_count": 331,
+ "current_notice_count": 317,
  "scope": "official API / bankruptcy assets / all three asset codes / required opening-date range; not all historical notices or award results",
  "coverage_complete": false,
  "coverage": [
   {
    "asset_code": "0001",
-   "opening_from": "2026-11-19",
-   "opening_to": "2026-12-18",
-   "reported_total": 245,
-   "verified_rows": 245,
-   "unique_rounds": 245,
+   "opening_from": "2026-11-20",
+   "opening_to": "2026-12-19",
+   "reported_total": 234,
+   "verified_rows": 234,
+   "unique_rounds": 234,
    "duplicates": 0,
    "pages": 3,
    "complete": true
   },
   {
    "asset_code": "0002",
-   "opening_from": "2026-11-19",
-   "opening_to": "2026-12-18",
-   "reported_total": 47,
-   "verified_rows": 47,
-   "unique_rounds": 47,
+   "opening_from": "2026-11-20",
+   "opening_to": "2026-12-19",
+   "reported_total": 46,
+   "verified_rows": 46,
+   "unique_rounds": 46,
    "duplicates": 0,
    "pages": 1,
    "complete": true
   },
   {
    "asset_code": "0003",
-   "opening_from": "2026-11-19",
-   "opening_to": "2026-12-18",
-   "reported_total": 612,
-   "verified_rows": 612,
-   "unique_rounds": 612,
+   "opening_from": "2026-11-20",
+   "opening_to": "2026-12-19",
+   "reported_total": 564,
+   "verified_rows": 564,
+   "unique_rounds": 564,
    "duplicates": 0,
-   "pages": 7,
+   "pages": 6,
    "complete": true
   },
   {
    "asset_code": "0001",
-   "opening_from": "2026-12-19",
-   "opening_to": "2027-01-17",
-   "reported_total": 138,
-   "verified_rows": 138,
-   "unique_rounds": 138,
+   "opening_from": "2026-12-20",
+   "opening_to": "2027-01-18",
+   "reported_total": 140,
+   "verified_rows": 140,
+   "unique_rounds": 140,
    "duplicates": 0,
    "pages": 2,
    "complete": true
   },
   {
    "asset_code": "0002",
-   "opening_from": "2026-12-19",
-   "opening_to": "2027-01-17",
+   "opening_from": "2026-12-20",
+   "opening_to": "2027-01-18",
    "reported_total": 55,
    "verified_rows": 55,
    "unique_rounds": 55,
@@ -41138,8 +41138,8 @@
   },
   {
    "asset_code": "0003",
-   "opening_from": "2026-12-19",
-   "opening_to": "2027-01-17",
+   "opening_from": "2026-12-20",
+   "opening_to": "2027-01-18",
    "reported_total": 312,
    "verified_rows": 312,
    "unique_rounds": 312,
@@ -41149,26 +41149,26 @@
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-01-18",
-   "opening_to": "2027-02-16",
-   "reported_total": 26,
-   "verified_rows": 26,
-   "unique_rounds": 26,
+   "opening_from": "2027-01-19",
+   "opening_to": "2027-02-17",
+   "reported_total": 27,
+   "verified_rows": 27,
+   "unique_rounds": 27,
    "duplicates": 0,
    "pages": 1,
    "complete": true
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-01-18",
-   "opening_to": "2027-02-16",
+   "opening_from": "2027-01-19",
+   "opening_to": "2027-02-17",
    "complete": false,
    "error": "RuntimeError"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-01-18",
-   "opening_to": "2027-02-16",
+   "opening_from": "2027-01-19",
+   "opening_to": "2027-02-17",
    "reported_total": 4,
    "verified_rows": 4,
    "unique_rounds": 4,
@@ -41178,26 +41178,26 @@
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-02-17",
-   "opening_to": "2027-03-18",
-   "reported_total": 8,
-   "verified_rows": 8,
-   "unique_rounds": 8,
+   "opening_from": "2027-02-18",
+   "opening_to": "2027-03-19",
+   "reported_total": 5,
+   "verified_rows": 5,
+   "unique_rounds": 5,
    "duplicates": 0,
    "pages": 1,
    "complete": true
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-02-17",
-   "opening_to": "2027-03-18",
+   "opening_from": "2027-02-18",
+   "opening_to": "2027-03-19",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-02-17",
-   "opening_to": "2027-03-18",
+   "opening_from": "2027-02-18",
+   "opening_to": "2027-03-19",
    "reported_total": 1,
    "verified_rows": 1,
    "unique_rounds": 1,
@@ -41207,211 +41207,211 @@
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-03-19",
-   "opening_to": "2027-04-17",
+   "opening_from": "2027-03-20",
+   "opening_to": "2027-04-18",
    "complete": false,
    "error": "RuntimeError"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-03-19",
-   "opening_to": "2027-04-17",
+   "opening_from": "2027-03-20",
+   "opening_to": "2027-04-18",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-03-19",
-   "opening_to": "2027-04-17",
+   "opening_from": "2027-03-20",
+   "opening_to": "2027-04-18",
    "complete": false,
    "error": "RuntimeError"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-04-18",
-   "opening_to": "2027-05-17",
+   "opening_from": "2027-04-19",
+   "opening_to": "2027-05-18",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-04-18",
-   "opening_to": "2027-05-17",
+   "opening_from": "2027-04-19",
+   "opening_to": "2027-05-18",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-04-18",
-   "opening_to": "2027-05-17",
+   "opening_from": "2027-04-19",
+   "opening_to": "2027-05-18",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-05-18",
-   "opening_to": "2027-06-16",
+   "opening_from": "2027-05-19",
+   "opening_to": "2027-06-17",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-05-18",
-   "opening_to": "2027-06-16",
+   "opening_from": "2027-05-19",
+   "opening_to": "2027-06-17",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-05-18",
-   "opening_to": "2027-06-16",
+   "opening_from": "2027-05-19",
+   "opening_to": "2027-06-17",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-06-17",
-   "opening_to": "2027-07-16",
+   "opening_from": "2027-06-18",
+   "opening_to": "2027-07-17",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-06-17",
-   "opening_to": "2027-07-16",
+   "opening_from": "2027-06-18",
+   "opening_to": "2027-07-17",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-06-17",
-   "opening_to": "2027-07-16",
+   "opening_from": "2027-06-18",
+   "opening_to": "2027-07-17",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-07-17",
-   "opening_to": "2027-08-15",
+   "opening_from": "2027-07-18",
+   "opening_to": "2027-08-16",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-07-17",
-   "opening_to": "2027-08-15",
+   "opening_from": "2027-07-18",
+   "opening_to": "2027-08-16",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-07-17",
-   "opening_to": "2027-08-15",
+   "opening_from": "2027-07-18",
+   "opening_to": "2027-08-16",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-08-16",
-   "opening_to": "2027-09-14",
+   "opening_from": "2027-08-17",
+   "opening_to": "2027-09-15",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-08-16",
-   "opening_to": "2027-09-14",
+   "opening_from": "2027-08-17",
+   "opening_to": "2027-09-15",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-08-16",
-   "opening_to": "2027-09-14",
+   "opening_from": "2027-08-17",
+   "opening_to": "2027-09-15",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-09-15",
-   "opening_to": "2027-10-14",
+   "opening_from": "2027-09-16",
+   "opening_to": "2027-10-15",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-09-15",
-   "opening_to": "2027-10-14",
+   "opening_from": "2027-09-16",
+   "opening_to": "2027-10-15",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-09-15",
-   "opening_to": "2027-10-14",
+   "opening_from": "2027-09-16",
+   "opening_to": "2027-10-15",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-10-15",
-   "opening_to": "2027-11-13",
+   "opening_from": "2027-10-16",
+   "opening_to": "2027-11-14",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-10-15",
-   "opening_to": "2027-11-13",
+   "opening_from": "2027-10-16",
+   "opening_to": "2027-11-14",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-10-15",
-   "opening_to": "2027-11-13",
+   "opening_from": "2027-10-16",
+   "opening_to": "2027-11-14",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-11-14",
-   "opening_to": "2027-12-13",
+   "opening_from": "2027-11-15",
+   "opening_to": "2027-12-14",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-11-14",
-   "opening_to": "2027-12-13",
+   "opening_from": "2027-11-15",
+   "opening_to": "2027-12-14",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-11-14",
-   "opening_to": "2027-12-13",
+   "opening_from": "2027-11-15",
+   "opening_to": "2027-12-14",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0001",
-   "opening_from": "2027-12-14",
-   "opening_to": "2027-12-19",
+   "opening_from": "2027-12-15",
+   "opening_to": "2027-12-20",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0002",
-   "opening_from": "2027-12-14",
-   "opening_to": "2027-12-19",
+   "opening_from": "2027-12-15",
+   "opening_to": "2027-12-20",
    "complete": false,
    "error": "Not checked after service connection failure"
   },
   {
    "asset_code": "0003",
-   "opening_from": "2027-12-14",
-   "opening_to": "2027-12-19",
+   "opening_from": "2027-12-15",
+   "opening_to": "2027-12-20",
    "complete": false,
    "error": "Not checked after service connection failure"
   }
