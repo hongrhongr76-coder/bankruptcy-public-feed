@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T07:05:34.420121+09:00",
+  "checked_at": "2026-12-21T08:46:14.102319+09:00",
   "total_notices": 362,
-  "saved_notices": 305,
+  "saved_notices": 338,
   "active_notices": 120,
   "records": {
     "905424": {
@@ -27,8 +27,8 @@
     "908328": {
       "status": "failed",
       "bid": "10107449",
-      "checked_at": "2026-12-21T07:05:31.389202+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:46:11.043109+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "908361": {
       "status": "saved",
@@ -56,22 +56,34 @@
       "bytes": 124570
     },
     "909026": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10108871",
-      "checked_at": "2026-12-21T06:57:34.824878+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:42:44.932397+09:00",
+      "sha256": "d2b9545034dc2976cfe7cb7c1db7537f7e9c08e631dcb1cf9ffc990055d00cb9",
+      "bytes": 685523,
+      "attachment_format": "hwp",
+      "pages": 8,
+      "method": "official_viewer_rendered_copy"
     },
     "909033": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10108894",
-      "checked_at": "2026-12-21T06:53:50.561204+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:41:03.414422+09:00",
+      "sha256": "2163e9054205b387ef85415f859ac5340701098c30b9c437a0a5c1f4044fcd6a",
+      "bytes": 406037,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "909205": {
-      "status": "failed",
-      "bid": "10109232",
-      "checked_at": "2026-12-21T06:58:58.924974+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10109234",
+      "checked_at": "2026-12-21T08:43:20.840514+09:00",
+      "sha256": "28e384c54e1af3492a0e1c969c532e2f7f1d31cd38d6d99394d47b9ad2e3a9bb",
+      "bytes": 256614,
+      "attachment_format": "hwp",
+      "pages": 3,
+      "method": "official_viewer_rendered_copy"
     },
     "909569": {
       "status": "saved",
@@ -99,10 +111,14 @@
       "bytes": 97888
     },
     "909942": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10110855",
-      "checked_at": "2026-12-21T06:55:14.656054+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:41:44.194938+09:00",
+      "sha256": "85a9689b4542bc35194dd9f0b06138da8fcb85d22148762a090b53673608bccd",
+      "bytes": 447014,
+      "attachment_format": "hwp",
+      "pages": 5,
+      "method": "official_viewer_rendered_copy"
     },
     "910412": {
       "status": "saved",
@@ -119,8 +135,8 @@
     "910432": {
       "status": "failed",
       "bid": "10111929",
-      "checked_at": "2026-12-21T07:04:07.291704+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:45:32.788664+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "910433": {
       "status": "saved",
@@ -165,22 +181,34 @@
       "bytes": 104191
     },
     "910615": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10120647",
-      "checked_at": "2026-12-21T06:56:10.725101+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:42:08.224847+09:00",
+      "sha256": "9ce39d660a59ad03f69faa52a925df556f68a2d4822318634c3c9ebe26e3c6df",
+      "bytes": 273849,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "910620": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10120649",
-      "checked_at": "2026-12-21T06:56:38.759958+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:42:20.609062+09:00",
+      "sha256": "7fdeb465172c06b9706e3281b3b02cf5d090af9efa9a39156013273906a3902b",
+      "bytes": 273849,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "910623": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10120650",
-      "checked_at": "2026-12-21T06:57:06.793519+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:42:31.961307+09:00",
+      "sha256": "cf39907574db7ebeedbb23a4733b70265a0934acd6051d586afdecd530bd3401",
+      "bytes": 273849,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "910686": {
       "status": "saved",
@@ -191,26 +219,38 @@
     "910687": {
       "status": "failed",
       "bid": "10112438",
-      "checked_at": "2026-12-21T06:50:06.292935+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:39:27.112100+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "910763": {
-      "status": "failed",
-      "bid": "10112564",
-      "checked_at": "2026-12-21T07:01:19.088827+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10112566",
+      "checked_at": "2026-12-21T08:44:19.627307+09:00",
+      "sha256": "9c96971b8dc7525dc198d3cd396e4610bb66e6bae8ae0679b66ac6b37d6c93f3",
+      "bytes": 936643,
+      "attachment_format": "hwp",
+      "pages": 9,
+      "method": "official_viewer_rendered_copy"
     },
     "910783": {
-      "status": "failed",
-      "bid": "10112574",
-      "checked_at": "2026-12-21T07:03:39.257960+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10112578",
+      "checked_at": "2026-12-21T08:45:20.592698+09:00",
+      "sha256": "c45c4fa8fa84a6e485f6a2fd1960f5913342d76fdb772c7fa239404235cdd626",
+      "bytes": 905553,
+      "attachment_format": "hwp",
+      "pages": 9,
+      "method": "official_viewer_rendered_copy"
     },
     "910819": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10112666",
-      "checked_at": "2026-12-21T07:04:35.323676+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:45:44.911408+09:00",
+      "sha256": "75efe019856be4096c1216f467c1ba5fe28a23c82bf761b8eb4d79901bf33751",
+      "bytes": 264644,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "910875": {
       "status": "saved",
@@ -231,10 +271,14 @@
       "bytes": 146162
     },
     "911078": {
-      "status": "failed",
-      "bid": "10113207",
-      "checked_at": "2026-12-21T06:51:02.357728+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10113209",
+      "checked_at": "2026-12-21T08:39:49.363520+09:00",
+      "sha256": "a485452e05d19beaaeb4b60506295ed8374e32a8d8b1de77856d884adb7f23e2",
+      "bytes": 237569,
+      "attachment_format": "hwp",
+      "pages": 3,
+      "method": "official_viewer_rendered_copy"
     },
     "911150": {
       "status": "saved",
@@ -280,9 +324,9 @@
     },
     "911549": {
       "status": "failed",
-      "bid": "10114366",
-      "checked_at": "2026-12-21T07:05:03.355802+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10114362",
+      "checked_at": "2026-12-21T08:45:58.052762+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "911553": {
       "status": "saved",
@@ -310,22 +354,26 @@
       "bytes": 1290159
     },
     "911625": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10114634",
-      "checked_at": "2026-12-21T07:00:23.021885+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:43:56.117161+09:00",
+      "sha256": "2054cdf97efe33f36be8a525cfa8a1f1bd851d60562fd15d17575d904a53707c",
+      "bytes": 183973,
+      "attachment_format": "hwp",
+      "pages": 2,
+      "method": "official_viewer_rendered_copy"
     },
     "911637": {
       "status": "failed",
       "bid": "10114715",
-      "checked_at": "2026-12-21T06:55:42.691927+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:41:57.243560+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "911649": {
       "status": "failed",
-      "bid": "10114682",
-      "checked_at": "2026-12-21T07:01:47.121062+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10114684",
+      "checked_at": "2026-12-21T08:44:31.926084+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "911753": {
       "status": "saved",
@@ -358,10 +406,14 @@
       "bytes": 311894
     },
     "912169": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10115782",
-      "checked_at": "2026-12-21T06:54:46.624623+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:41:27.035799+09:00",
+      "sha256": "ee29bbe9609fd44ec588a07cffb9f9d7af67b45b610a01f6a279d7ae4ae676e2",
+      "bytes": 631293,
+      "attachment_format": "hwp",
+      "pages": 6,
+      "method": "official_viewer_rendered_copy"
     },
     "912193": {
       "status": "saved",
@@ -445,8 +497,8 @@
     "912378": {
       "status": "failed",
       "bid": "10116299",
-      "checked_at": "2026-12-21T06:52:54.487122+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:40:39.045765+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "912492": {
       "status": "saved",
@@ -485,16 +537,24 @@
       "bytes": 89873
     },
     "912680": {
-      "status": "failed",
-      "bid": "10117063",
-      "checked_at": "2026-12-21T06:58:30.890678+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10117061",
+      "checked_at": "2026-12-21T08:43:10.091791+09:00",
+      "sha256": "367634e562e5331c283ccf120ef3ee0bf69c6ded1eac4e1d940d7434236f1d9a",
+      "bytes": 270838,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "912697": {
-      "status": "failed",
-      "bid": "10117041",
-      "checked_at": "2026-12-21T06:59:26.957690+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10117039",
+      "checked_at": "2026-12-21T08:43:31.906978+09:00",
+      "sha256": "3786d99792040b9f6221aafbaf5b48a8d2bf4247d24c266426496fbbc8ddec55",
+      "bytes": 276038,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "912729": {
       "status": "saved",
@@ -650,10 +710,14 @@
       "bytes": 147932
     },
     "913574": {
-      "status": "failed",
-      "bid": "10119070",
-      "checked_at": "2026-12-21T06:58:02.857482+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10119072",
+      "checked_at": "2026-12-21T08:42:57.978899+09:00",
+      "sha256": "d0ca970055eceeb235188bcc7fc9ea751918ab0ecef02e8da0a321a7e54abeab",
+      "bytes": 632952,
+      "attachment_format": "hwp",
+      "pages": 6,
+      "method": "official_viewer_rendered_copy"
     },
     "913649": {
       "status": "saved",
@@ -694,8 +758,8 @@
     "913853": {
       "status": "failed",
       "bid": "10119804",
-      "checked_at": "2026-12-21T06:54:18.592839+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:41:15.539006+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "913945": {
       "status": "saved",
@@ -754,8 +818,8 @@
     "914104": {
       "status": "failed",
       "bid": "10120540",
-      "checked_at": "2026-12-21T06:44:29.886371+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:36:59.024318+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "914127": {
       "status": "saved",
@@ -771,15 +835,19 @@
     },
     "914131": {
       "status": "failed",
-      "bid": "10120562",
-      "checked_at": "2026-12-21T06:48:14.160687+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10120568",
+      "checked_at": "2026-12-21T08:38:37.425298+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "914137": {
-      "status": "failed",
-      "bid": "10120582",
-      "checked_at": "2026-12-21T06:51:30.389018+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10120586",
+      "checked_at": "2026-12-21T08:40:01.474868+09:00",
+      "sha256": "606cb5272e1450b0d53e5ba67884b510a2fdc04c2e396ac69113e64a766243d9",
+      "bytes": 798232,
+      "attachment_format": "hwp",
+      "pages": 10,
+      "method": "official_viewer_rendered_copy"
     },
     "914152": {
       "status": "saved",
@@ -844,8 +912,8 @@
     "914433": {
       "status": "failed",
       "bid": "10121189",
-      "checked_at": "2026-12-21T06:53:22.520250+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:40:51.144772+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "914436": {
       "status": "saved",
@@ -855,9 +923,9 @@
     },
     "914487": {
       "status": "failed",
-      "bid": "10121319",
-      "checked_at": "2026-12-21T06:59:54.989300+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10121320",
+      "checked_at": "2026-12-21T08:43:44.069578+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "914505": {
       "status": "saved",
@@ -1053,10 +1121,14 @@
       "bytes": 162890
     },
     "915583": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10123525",
-      "checked_at": "2026-12-21T07:02:15.155792+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:44:42.885842+09:00",
+      "sha256": "0c6bcd8a8ce29b23c2fd3b7caf3bdfb36c1ba65095a1f4edf16510140c22679f",
+      "bytes": 201361,
+      "attachment_format": "hwp",
+      "pages": 3,
+      "method": "official_viewer_rendered_copy"
     },
     "915589": {
       "status": "saved",
@@ -1084,15 +1156,19 @@
     },
     "915715": {
       "status": "failed",
-      "bid": "10123730",
-      "checked_at": "2026-12-21T06:47:46.128717+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10123733",
+      "checked_at": "2026-12-21T08:38:23.978197+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "915758": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10123797",
-      "checked_at": "2026-12-21T06:51:58.424274+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:40:12.318670+09:00",
+      "sha256": "d2b3f3dc7c0cf62b39e05fc44b7ce7c2032e8b75a483b54c1495223cf140902f",
+      "bytes": 412568,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "915764": {
       "status": "saved",
@@ -1113,10 +1189,14 @@
       "bytes": 163807
     },
     "915881": {
-      "status": "failed",
-      "bid": "10124043",
-      "checked_at": "2026-12-21T07:00:51.052960+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10124037",
+      "checked_at": "2026-12-21T08:44:07.093460+09:00",
+      "sha256": "e973385961221581d7caa670ba2f1effe91a244aa7d5de3474887155afa88789",
+      "bytes": 533605,
+      "attachment_format": "hwp",
+      "pages": 5,
+      "method": "official_viewer_rendered_copy"
     },
     "915889": {
       "status": "saved",
@@ -1125,16 +1205,24 @@
       "bytes": 212920
     },
     "915911": {
-      "status": "failed",
-      "bid": "10124084",
-      "checked_at": "2026-12-21T07:02:43.188511+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10124086",
+      "checked_at": "2026-12-21T08:44:54.574359+09:00",
+      "sha256": "51fa996095cc3f28430db7eb0668c2ab6d01f690346b28f59bbcc5286d15dd9e",
+      "bytes": 378032,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "915917": {
-      "status": "failed",
-      "bid": "10124105",
-      "checked_at": "2026-12-21T06:50:34.325895+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10124109",
+      "checked_at": "2026-12-21T08:39:38.334673+09:00",
+      "sha256": "b78678f577e86b2f5d4250d22f164542be628d1d66af34a3310a2d231db09a27",
+      "bytes": 381935,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "915921": {
       "status": "saved",
@@ -1186,9 +1274,9 @@
     },
     "916115": {
       "status": "failed",
-      "bid": "10124479",
-      "checked_at": "2026-12-21T06:46:22.026542+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10124480",
+      "checked_at": "2026-12-21T08:37:48.219639+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "916207": {
       "status": "saved",
@@ -1209,10 +1297,14 @@
       "bytes": 2083195
     },
     "916326": {
-      "status": "failed",
-      "bid": "10124875",
-      "checked_at": "2026-12-21T06:44:57.920007+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10124876",
+      "checked_at": "2026-12-21T08:37:12.374766+09:00",
+      "sha256": "0845002b77ea4fcaf2bdcaabcdfc1250599952113cf780a0d7ac5a03b095e3ec",
+      "bytes": 650265,
+      "attachment_format": "hwp",
+      "pages": 7,
+      "method": "official_viewer_rendered_copy"
     },
     "916358": {
       "status": "saved",
@@ -1444,27 +1536,31 @@
     },
     "917113": {
       "status": "failed",
-      "bid": "10126503",
-      "checked_at": "2026-12-21T06:49:38.259880+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126504",
+      "checked_at": "2026-12-21T08:39:14.053977+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917116": {
       "status": "failed",
-      "bid": "10126521",
-      "checked_at": "2026-12-21T06:49:10.226672+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126517",
+      "checked_at": "2026-12-21T08:39:01.968579+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917139": {
       "status": "failed",
-      "bid": "10126527",
-      "checked_at": "2026-12-21T06:48:42.192926+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126528",
+      "checked_at": "2026-12-21T08:38:49.568744+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917147": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10126556",
-      "checked_at": "2026-12-21T06:43:33.819248+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:36:33.597233+09:00",
+      "sha256": "fb6dbeca59ade8f8afa685a84807cc78ca6ca0e89417353e9cd1c07e14a79939",
+      "bytes": 747758,
+      "attachment_format": "hwpx",
+      "pages": 7,
+      "method": "official_viewer_rendered_copy"
     },
     "917171": {
       "status": "saved",
@@ -1474,21 +1570,21 @@
     },
     "917185": {
       "status": "failed",
-      "bid": "10126620",
-      "checked_at": "2026-12-21T06:52:26.453671+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126622",
+      "checked_at": "2026-12-21T08:40:26.193899+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917187": {
       "status": "failed",
       "bid": "10126626",
-      "checked_at": "2026-12-21T06:44:01.854300+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:36:46.642311+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917194": {
       "status": "failed",
-      "bid": "10126692",
-      "checked_at": "2026-12-21T07:03:11.223462+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10126694",
+      "checked_at": "2026-12-21T08:45:07.883030+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917246": {
       "status": "saved",
@@ -1527,10 +1623,14 @@
       "bytes": 181243
     },
     "917337": {
-      "status": "failed",
-      "bid": "10126980",
-      "checked_at": "2026-12-21T06:45:53.994472+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10126981",
+      "checked_at": "2026-12-21T08:37:35.631722+09:00",
+      "sha256": "e57e7bff530a859be556d4d5272845855056af5dfbd82a45b6b31d023bf226a2",
+      "bytes": 391501,
+      "attachment_format": "hwpx",
+      "pages": 5,
+      "method": "official_viewer_rendered_copy"
     },
     "917350": {
       "status": "saved",
@@ -1582,9 +1682,9 @@
     },
     "917469": {
       "status": "failed",
-      "bid": "10127220",
-      "checked_at": "2026-12-21T06:41:13.643020+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10127222",
+      "checked_at": "2026-12-21T08:35:32.624968+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "917493": {
       "status": "saved",
@@ -1665,10 +1765,14 @@
       "bytes": 174851
     },
     "917855": {
-      "status": "failed",
-      "bid": "10128149",
-      "checked_at": "2026-12-21T06:45:25.958121+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10128150",
+      "checked_at": "2026-12-21T08:37:24.595806+09:00",
+      "sha256": "219c8e419a55e7eeb855dc1aa112e36e974bdaeea92fa8f68a6bb4b1db5e1523",
+      "bytes": 659191,
+      "attachment_format": "hwp",
+      "pages": 6,
+      "method": "official_viewer_rendered_copy"
     },
     "917874": {
       "status": "saved",
@@ -1696,10 +1800,14 @@
       "bytes": 137924
     },
     "917942": {
-      "status": "failed",
-      "bid": "10128261",
-      "checked_at": "2026-12-21T06:47:18.094411+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10128264",
+      "checked_at": "2026-12-21T08:38:11.569460+09:00",
+      "sha256": "59876f196242ae6b4ff192840631d81581640711ea670387ad38059d877ac214",
+      "bytes": 238832,
+      "attachment_format": "hwp",
+      "pages": 3,
+      "method": "official_viewer_rendered_copy"
     },
     "917987": {
       "status": "saved",
@@ -1771,9 +1879,9 @@
     },
     "918373": {
       "status": "failed",
-      "bid": "10129170",
-      "checked_at": "2026-12-21T06:42:37.744155+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10129168",
+      "checked_at": "2026-12-21T08:36:07.766094+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "918414": {
       "status": "saved",
@@ -1782,16 +1890,24 @@
       "bytes": 2812451
     },
     "918425": {
-      "status": "failed",
-      "bid": "10129318",
-      "checked_at": "2026-12-21T06:41:41.675874+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10129315",
+      "checked_at": "2026-12-21T08:35:43.579271+09:00",
+      "sha256": "ee040ec22beb5035b1456ca2215d0587840a1461d6553dda6e4c430b9a704ba4",
+      "bytes": 471253,
+      "attachment_format": "hwp",
+      "pages": 5,
+      "method": "official_viewer_rendered_copy"
     },
     "918442": {
-      "status": "failed",
-      "bid": "10129340",
-      "checked_at": "2026-12-21T06:42:09.709781+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10129338",
+      "checked_at": "2026-12-21T08:35:55.443254+09:00",
+      "sha256": "3eb57c80742883592c04e5ba09ff2ea4e8702553d870ee0feaa2c5814bd1d97a",
+      "bytes": 476223,
+      "attachment_format": "hwp",
+      "pages": 5,
+      "method": "official_viewer_rendered_copy"
     },
     "918449": {
       "status": "saved",
@@ -1800,10 +1916,14 @@
       "bytes": 228807
     },
     "918498": {
-      "status": "failed",
-      "bid": "10129495",
-      "checked_at": "2026-12-21T06:46:50.060290+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10129496",
+      "checked_at": "2026-12-21T08:37:59.987380+09:00",
+      "sha256": "137091956dfffcafddd490d629c6464c8cf867bec27a4e9068ba4546f790fa4f",
+      "bytes": 224413,
+      "attachment_format": "hwp",
+      "pages": 3,
+      "method": "official_viewer_rendered_copy"
     },
     "918519": {
       "status": "saved",
@@ -1891,9 +2011,9 @@
     },
     "919023": {
       "status": "failed",
-      "bid": "10130593",
-      "checked_at": "2026-12-21T06:43:05.780897+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10130592",
+      "checked_at": "2026-12-21T08:36:21.224712+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "919102": {
       "status": "saved",
@@ -2009,9 +2129,9 @@
     },
     "919524": {
       "status": "failed",
-      "bid": "10131596",
-      "checked_at": "2026-12-21T06:40:45.606376+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "bid": "10131594",
+      "checked_at": "2026-12-21T08:35:19.431528+09:00",
+      "reason": "ValueError: public previewable notice link not found"
     },
     "919592": {
       "status": "saved",
@@ -2063,10 +2183,14 @@
       "bytes": 349279
     },
     "919774": {
-      "status": "failed",
-      "bid": "10132109",
-      "checked_at": "2026-12-21T06:40:17.571930+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10132103",
+      "checked_at": "2026-12-21T08:35:06.262208+09:00",
+      "sha256": "91abebaf6ae69912173f9e76d60504011a7af05395798b3d43fe233713425545",
+      "bytes": 415031,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "919801": {
       "status": "saved",
@@ -2153,16 +2277,24 @@
       "bytes": 99992
     },
     "919992": {
-      "status": "failed",
-      "bid": "10132577",
-      "checked_at": "2026-12-21T06:39:49.536522+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "status": "saved",
+      "bid": "10132575",
+      "checked_at": "2026-12-21T08:34:53.459601+09:00",
+      "sha256": "f17a16bba1cc2c98e440bcf2fe264bfc16ce9c2e0a15150a5456b3bb91fa1863",
+      "bytes": 254102,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "920059": {
-      "status": "failed",
+      "status": "saved",
       "bid": "10132693",
-      "checked_at": "2026-12-21T06:39:21.498512+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+      "checked_at": "2026-12-21T08:34:42.373829+09:00",
+      "sha256": "c040091037eb7cfc0cac303d114ea1ecd71d37ecbb23fd1999c39d762c523e00",
+      "bytes": 399317,
+      "attachment_format": "hwp",
+      "pages": 4,
+      "method": "official_viewer_rendered_copy"
     },
     "920090": {
       "status": "saved",
