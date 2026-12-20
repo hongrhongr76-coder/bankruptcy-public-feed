@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT=Path('data/notice-pdfs')
 REPORT=Path('data/asset-details.json')
 KST=datetime.timezone(datetime.timedelta(hours=9))
-PROVINCE=r'(?:서울(?:특별시|시)?|부산(?:광역시)?|대구(?:광역시)?|인천(?:광역시|시)?|광주(?:광역시)?|대전(?:광역시)?|울산(?:광역시)?|세종(?:특별자치시)?|경기(?:도)?|강원(?:특별자치도|도)?|충북|충남|전북|전남|경북|경남|충청북도|충청남도|전라북도|전라남도|전북특별자치도|경상북도|경상남도|제주(?:특별자치도|도)?)'
+PROVINCE=r'(?:전남광주통합특별시|서울(?:특별시|시)?|부산(?:광역시)?|대구(?:광역시)?|인천(?:광역시|시)?|광주(?:광역시)?|대전(?:광역시)?|울산(?:광역시)?|세종(?:특별자치시)?|경기(?:도)?|강원(?:특별자치도|도)?|충북|충남|전북|전남|경북|경남|충청북도|충청남도|전라북도|전라남도|전북특별자치도|경상북도|경상남도|제주(?:특별자치도|도)?)'
 # A full province and place name plus a real street or parcel number are required.
 ADDRESS=re.compile(r'(?<![가-힣])('+PROVINCE+r'\s+(?:[가-힣0-9.·-]+\s+){0,6}?[가-힣0-9.·-]+[동리읍면로길가]\s*(?:산\s*)?\d{1,5}(?:-\d{1,5})?(?:\s+제?\s*\d{1,5}(?:동|층|호)) {0,0})(?![\d,])'.replace(' {0,0}','{0,3}'))
 HEAD=re.compile(r'^\s*(?:제\s*)?[1-3]\s*[.)．]\s*(?:본건\s*)?(?:(?:매각|공매|환가|처분)\s*(?:대상|부동산)|대상\s*자산)[^\n]{0,100}',re.M)
@@ -183,7 +183,16 @@ def main():
         if id not in {x['id'] for x in eligible} and (ROOT/(str(id)+'.pdf')).is_file() and '취소' not in r.get('title','') and not any(x['id']==id for x in feed['records']):eligible.append({'id':id,'tags':r['asset'],'title':r['title']})
     # Retry new-parser failures, newest first; subsequent runs rotate older uncompleted records.
     eligible.sort(key=lambda r:(attempts.get(str(r['id']),{}).get('parser_version',0)==PARSER_VERSION, attempts.get(str(r['id']),{}).get('at','') if attempts.get(str(r['id']),{}).get('parser_version',0)==PARSER_VERSION else '',-int(r['id'])))
-    selected=[r for r in eligible if str(r['id']) not in records and attempts.get(str(r['id']),{}).get('status')!='source_object_missing'][:12]
+    def needs_retry(r):
+        key=str(r['id'])
+        if key in records:return False
+        old_attempt=attempts.get(key,{})
+        if old_attempt.get('status') in ('source_object_missing','source_attachment_missing'):
+            # Revisit once a replacement source PDF is archived; don't repeatedly OCR an unchanged broken original.
+            try:return hashlib.sha256((ROOT/(key+'.pdf')).read_bytes()).hexdigest()!=old_attempt.get('pdf_sha256')
+            except OSError:return False
+        return True
+    selected=[r for r in eligible if needs_retry(r)][:12]
     stamp=datetime.datetime.now(KST).isoformat(); n=0
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
         for id,result,status,digest in ex.map(one,selected):
