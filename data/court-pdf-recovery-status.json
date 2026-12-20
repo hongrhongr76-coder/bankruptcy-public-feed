@@ -1,12 +1,12 @@
 {
-  "checked_at_kst": "2026-12-20T13:04:30.556710+09:00",
+  "checked_at_kst": "2026-12-20T19:06:04.944863+09:00",
   "scope": "Stored court notice IDs; PDF copies only; no nationwide recheck",
   "total": 1259,
   "active_notices": 503,
-  "active_pdf_saved": 236,
+  "active_pdf_saved": 336,
   "counts": {
-    "pending": 933,
-    "already_saved": 226,
+    "pending": 833,
+    "already_saved": 326,
     "restored": 100
   },
   "records": {
@@ -1711,95 +1711,593 @@
     "35290": "deferred_budget",
     "35289": "deferred_budget",
     "35288": "deferred_budget",
-    "36711": "deferred_budget",
-    "36710": "deferred_budget",
-    "36709": "deferred_budget",
-    "36708": "deferred_budget",
-    "36707": "deferred_budget",
-    "36706": "deferred_budget",
-    "36705": "deferred_budget",
-    "36704": "deferred_budget",
-    "36703": "deferred_budget",
-    "36702": "deferred_budget",
-    "36701": "deferred_budget",
+    "36711": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:13.139135+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1485094,
+      "sha256": "238367b208c8468defd8351c912c31e00a17c4925c42cd66ee45e2f2abdfdd04"
+    },
+    "36710": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:14.440648+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 554984,
+      "sha256": "33142272c2622869f6bf44f8cb20cf11e118426ada717abc39659be97baa1981"
+    },
+    "36709": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:15.545743+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 209458,
+      "sha256": "275adb5bee9784c3f96be95c5770159b406cf2a3a82d43f74104c4af2a2ecdf2"
+    },
+    "36708": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:16.648695+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 768323,
+      "sha256": "8e9effa931c9dc9a563612dba9d0a399eeb0be761d1e4b93329d1586bffaa722"
+    },
+    "36707": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:17.743276+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 82981,
+      "sha256": "22917f858ae7a7e9f2d514b0468a05a3acd789b288285284fae7433cb2690fce"
+    },
+    "36706": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:18.924773+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 825620,
+      "sha256": "ff806bd3b976d50c9244b32c5ebbea0bcef9a88b6e91f429496722c35ea9079a"
+    },
+    "36705": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:20.086788+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 663344,
+      "sha256": "12f58ba001a4a2f189e48708e4a681e6ffa3c03931730a43cd83f352a49b485e"
+    },
+    "36704": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:21.206124+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 260998,
+      "sha256": "48457f6c22b68c2ad353311f0317cc91008eebc2c9739a5fd5f725e5b18a1036"
+    },
+    "36703": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:22.337062+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 366445,
+      "sha256": "8e939548465c3557ce2e26676156d72dd7fef8e71c4e9ae4a8388635864e494d"
+    },
+    "36702": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:23.988174+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 712458,
+      "sha256": "e4a99df2890fe0f8a34f1b20045a40f77d8879c399ffc67fea781be380b11156"
+    },
+    "36701": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:25.145341+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 701619,
+      "sha256": "485c527ca7e73ecdbacc28ed986ed9076a8ad7f764ed2b4cd9dacf1cadf662c7"
+    },
     "36700": "deferred_budget",
-    "36699": "deferred_budget",
-    "36698": "deferred_budget",
-    "36697": "deferred_budget",
-    "36696": "deferred_budget",
-    "36695": "deferred_budget",
-    "36694": "deferred_budget",
-    "36693": "deferred_budget",
-    "36692": "deferred_budget",
-    "36691": "deferred_budget",
-    "36690": "deferred_budget",
-    "36689": "deferred_budget",
-    "36688": "deferred_budget",
-    "36687": "deferred_budget",
-    "36686": "deferred_budget",
-    "36685": "deferred_budget",
-    "36684": "deferred_budget",
-    "36683": "deferred_budget",
-    "36682": "deferred_budget",
-    "36681": "deferred_budget",
-    "36680": "deferred_budget",
-    "36679": "deferred_budget",
-    "36678": "deferred_budget",
-    "36677": "deferred_budget",
-    "36676": "deferred_budget",
-    "36675": "deferred_budget",
-    "36674": "deferred_budget",
-    "36673": "deferred_budget",
-    "36671": "deferred_budget",
-    "36670": "deferred_budget",
-    "36669": "deferred_budget",
-    "36668": "deferred_budget",
-    "36667": "deferred_budget",
-    "36666": "deferred_budget",
-    "36665": "deferred_budget",
+    "36699": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:26.676501+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 4354427,
+      "sha256": "ef5c291e2f1b04c4fe26dfc79e191f3193b193208a58689242c89a32d9c87f54"
+    },
+    "36698": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:28.040441+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1141534,
+      "sha256": "c3858814484b449ca5590972775e7882d8e7ef98cd09d9d6a73f658bd60d7358"
+    },
+    "36697": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:29.156892+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 381400,
+      "sha256": "dad9814c3dd86ecd2e57672046d5a0d4b7d548c9486a887c4b34a6bd44bbad5f"
+    },
+    "36696": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:30.289725+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 70798,
+      "sha256": "bf5eaa627ff70cd065a690a513161a6b1e681226414ff693ac71a0096082f765"
+    },
+    "36695": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:31.428920+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 86906,
+      "sha256": "c283831c671b3b36301b296c4fceaf49d92d1532b52d90778a6575b762a2508d"
+    },
+    "36694": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:32.634653+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2264423,
+      "sha256": "6a9f93f6ac098176df595a85fb48c5b14d5527eb8f87b5627ffe300705edb84c"
+    },
+    "36693": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:33.794581+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1110598,
+      "sha256": "ed15e2e201aaf985baea1b1750137e81cd3e0df40d2581a6e4025472803dded3"
+    },
+    "36692": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:35.498061+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1108945,
+      "sha256": "bba9d2f40ac8f247628f982b4c521b75b817e248b7ed6a04fd1b28804549fc87"
+    },
+    "36691": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:36.667892+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1033406,
+      "sha256": "e68f4ad0181ca51e31965f1183a0248e8d44a633c61b75291f5d1a794df7c627"
+    },
+    "36690": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:37.990234+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 201939,
+      "sha256": "75fbcdfd05203c1e55289eb665cffce68a71f6b17853770b1d4dbce64fef932a"
+    },
+    "36689": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:39.168015+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1167626,
+      "sha256": "b554c6d2f6cb201b0b752cc31f523043660f56e94083056f0ff9f049dc1bec84"
+    },
+    "36688": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:40.330260+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 682496,
+      "sha256": "0bf04bed3f80a736396d40fc69ea5b70a152c5cfdedbf47b6e2456bb1e9b3324"
+    },
+    "36687": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:41.497991+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1783746,
+      "sha256": "2ad3418fe64575f609462f292636638a2fa4485a3a8b9b829e953bff6e68aab2"
+    },
+    "36686": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:42.641009+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 562618,
+      "sha256": "3766a54e481f193f1851eaf15f39ac629a8d3944ab4751deec0ad6c2c4ec3d7d"
+    },
+    "36685": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:43.785764+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 701617,
+      "sha256": "4083210723a20fb89dd100b9b3a34cc8f29acf3bd60c57e086411527ecdb39ee"
+    },
+    "36684": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:44.992717+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 700191,
+      "sha256": "7f1673fab77613c8bb16e24801d761aa5b2bfc1c4ea83527f43d266180e2d091"
+    },
+    "36683": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:46.108260+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 694420,
+      "sha256": "86f575b38b81f2b26a7499d1c7e661e84ed11b2bddf57051df154c3037e1dcae"
+    },
+    "36682": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:47.273283+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1743873,
+      "sha256": "b4c046be98c36617a13a936129a2e31fbd87d7b0e726ecdb4a36acfb4f7b8343"
+    },
+    "36681": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:48.422923+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 122004,
+      "sha256": "b35965514398a3f0c5db529b97324016a25fc1cd9398adb786a6021a92f2af02"
+    },
+    "36680": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:49.558163+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 722225,
+      "sha256": "b295028e13a992ed09007bbcae448f0d100ad99b4b9e948935fedf9edc392fae"
+    },
+    "36679": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:50.707071+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 707753,
+      "sha256": "237fc6e743afdbff51b32456348ecea8d206ed388c86e1310a59615bc5c8135b"
+    },
+    "36678": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:51.830255+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 608738,
+      "sha256": "4668288c7809c2de53e317c2924b97b0fe39814f61915bcf13778a5c81bfda58"
+    },
+    "36677": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:52.968084+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 266099,
+      "sha256": "49d747c8c63d7191370d14226b3b79e844d941b9c3dba080534a5cf8c2102dfe"
+    },
+    "36676": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:54.104534+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 228061,
+      "sha256": "db49bbdd4dd64127ddd4e5bc74790743fc06942e65fbf27a3f237d956dca9bd2"
+    },
+    "36675": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:55.220318+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 364671,
+      "sha256": "e159dd3ee9683b64e32b2c98003d916fa8c6b78501d7be655b552ca92a84a86f"
+    },
+    "36674": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:56.350355+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 442318,
+      "sha256": "28521028cc06285716c8d306750d9905ba5291967dd26f5e182f4dd8740a404a"
+    },
+    "36673": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:57.502120+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 783868,
+      "sha256": "e5112f777e35e8fd9aafd3353ade8ab8870d91318affb1573b7cf4f2cbf4d124"
+    },
+    "36671": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:58.634972+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 689200,
+      "sha256": "86f43669645a517b4a87d752c3038b15a04c293f27b755d35ed3713f0ba6797f"
+    },
+    "36670": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:59.757488+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 649827,
+      "sha256": "925ac4581df0caf40f6b9593a91169a1a51f5d7e5f1930fb3fe77e78e205583a"
+    },
+    "36669": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:01.096398+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 4536275,
+      "sha256": "0dc3c03ba6d58098cb1b804ca3a0cc8aa91e1d9ad2874ba3ab8fe04929f58e22"
+    },
+    "36668": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:02.336957+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 51115,
+      "sha256": "ae8325445eaab8e4491932e65dcba16abe83a9f17649afa521ed1beb22486f41"
+    },
+    "36667": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:04.601959+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 186112,
+      "sha256": "d92725313aa101fed6a17d7213439ab34d9b60ba4e9a65942828c2d438e7c559"
+    },
+    "36666": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:06.139328+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2332076,
+      "sha256": "2cb8d6828f8fcb5efb42b40fffe9f4a3bebc14187b6c70a7af5930c6f858f986"
+    },
+    "36665": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:07.329292+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 647334,
+      "sha256": "21a1a0be4aea5107261b75288cfbb7c6c497815dfd406cc5851dce2520e043f8"
+    },
     "36664": "deferred_budget",
     "36663": "deferred_budget",
-    "36662": "deferred_budget",
-    "36661": "deferred_budget",
-    "36660": "deferred_budget",
-    "36659": "deferred_budget",
-    "36658": "deferred_budget",
-    "36657": "deferred_budget",
-    "36656": "deferred_budget",
-    "36655": "deferred_budget",
-    "36654": "deferred_budget",
-    "36653": "deferred_budget",
-    "36652": "deferred_budget",
-    "36651": "deferred_budget",
-    "36650": "deferred_budget",
-    "36649": "deferred_budget",
-    "36648": "deferred_budget",
+    "36662": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:08.517003+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 512859,
+      "sha256": "df128656709c1799bfacc272bd97658101653dd2feaab14fa601d3d95e2a2452"
+    },
+    "36661": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:10.093126+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 320607,
+      "sha256": "6a01cc22a6ac33d1ecb371c1b3def5ee379259c7653f860ce1d453e890fc97a9"
+    },
+    "36660": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:11.801647+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 206120,
+      "sha256": "1ed087aa6caaf5a276c9f81af4389998e921d2a93b25c515bfe0ae2772728c32"
+    },
+    "36659": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:13.421869+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2812451,
+      "sha256": "513388c6a0801098f6eddc5ce8bde489da31562492b1f870fa473ebbe87ad5f0"
+    },
+    "36658": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:15.277518+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 513090,
+      "sha256": "07a6f985d2768261ae689c91aff6445feb0c5a0bcfb08036472cda40d8aaf0d0"
+    },
+    "36657": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:16.784360+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 6997387,
+      "sha256": "23cca5845424937d6b4b1bfdc3a1788fce510f314feee1b8ea2b4629fa02e02a"
+    },
+    "36656": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:18.019912+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 152249,
+      "sha256": "7e9bd0ba8128aeb34a7943e92e04f29f9f4d4c5eb66184b6b57985e991527e5b"
+    },
+    "36655": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:19.931212+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 181425,
+      "sha256": "5341bd43868c347a06feb61eb741ddb53b2affbc05720f83f92d46d3e0f92d9d"
+    },
+    "36654": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:21.550412+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 172368,
+      "sha256": "3708b37589781253285f616f051fc5ad8ab182d266ec1d5836ccc1438afe258c"
+    },
+    "36653": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:23.292145+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 542946,
+      "sha256": "814eca0fd6d98fd455a52266c80060ca49c519fd6fbe935cac58e90a14b78dc8"
+    },
+    "36652": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:24.975437+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2399823,
+      "sha256": "02501fc580fb7241513fbde17c44e1641f0395815e3358a7fce37faa1ffc8c7d"
+    },
+    "36651": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:26.367367+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 561702,
+      "sha256": "efc241c0283dbe2440e9d988633cc27055d2deefb8d83b3a811b53a9e7d56b0c"
+    },
+    "36650": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:28.053046+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 980419,
+      "sha256": "a49539fffc21ae0fafe46f2da9e588140d1aa23f2e96f118de0b114021e2d58f"
+    },
+    "36649": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:30.001953+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 90501,
+      "sha256": "f9307b9da151c4b0955d25b1c587e9fd590e6d798c59c5cb704d5c254687cd26"
+    },
+    "36648": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:31.194611+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 611800,
+      "sha256": "3108b2471ea88a7dee12be32420e93b9f80f438e203da8de56d759c63e1e1eb5"
+    },
     "36647": "deferred_budget",
-    "36646": "deferred_budget",
-    "36645": "deferred_budget",
-    "36644": "deferred_budget",
-    "36643": "deferred_budget",
-    "36642": "deferred_budget",
-    "36641": "deferred_budget",
-    "36640": "deferred_budget",
-    "36639": "deferred_budget",
+    "36646": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:32.919798+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 3422694,
+      "sha256": "132ca2e063d2d58c3e20b9b612ea7969cc02f7dfb0ccf74eb047b5fb95349007"
+    },
+    "36645": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:34.899671+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 169669,
+      "sha256": "8b4022c754b153689daf66a89d39e7fefd1ef89a20e70ad3a1917ef1c1913d3b"
+    },
+    "36644": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:36.126213+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 152633,
+      "sha256": "c9186393a4db81be82a8316ee6a3feaa8395a12661f932a2bf81cf88c2210fac"
+    },
+    "36643": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:37.688748+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 610060,
+      "sha256": "9deb0b8b4e5b665e2776662fa4d75f526114d0eb2e380c9599258a834d1bb0f5"
+    },
+    "36642": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:39.180121+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 174172,
+      "sha256": "1b2c9fb71d81726fcff279ea48242b4065bdb49b04b847bb188b73c7528c0eea"
+    },
+    "36641": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:40.365977+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 195170,
+      "sha256": "4fefbe1e4bd89a9f4f2610a591a1b36f57af62467708df8bffbf3bb1c4330ec8"
+    },
+    "36640": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:41.531380+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 336156,
+      "sha256": "f1a6bf337d571235a76d170eb5ade7d4caf8568d311a56567e8ed62a80b9a8a4"
+    },
+    "36639": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:42.839783+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 334422,
+      "sha256": "ebc412ed83543cda25aed733b23f070c1b504ce19cd712fb44f0fc3ae68eefc6"
+    },
     "36638": "deferred_budget",
-    "36637": "deferred_budget",
+    "36637": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:44.397382+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 246195,
+      "sha256": "1f814a951edfbd1eeba411bb707d62d31a72bda46bc1f5f7b24644457eaa4cf6"
+    },
     "36636": "deferred_budget",
-    "36635": "deferred_budget",
-    "36634": "deferred_budget",
-    "36633": "deferred_budget",
-    "36632": "deferred_budget",
-    "36631": "deferred_budget",
-    "36630": "deferred_budget",
-    "36629": "deferred_budget",
-    "36628": "deferred_budget",
-    "36627": "deferred_budget",
-    "36626": "deferred_budget",
-    "36625": "deferred_budget",
-    "36624": "deferred_budget",
-    "36623": "deferred_budget",
-    "36622": "deferred_budget",
+    "36635": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:45.610410+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 315177,
+      "sha256": "c2a142caf91e73089459537a1b91cee2f42493b16de5127ab28f7d919ac15d92"
+    },
+    "36634": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:46.796513+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 317817,
+      "sha256": "f29dab9878b7550186d2fc31d46b4dda0c399b6caafd5e0e1fc2079940e6f944"
+    },
+    "36633": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:48.342393+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 702072,
+      "sha256": "91ace50dfc9f441fe0940659052203b74505d4ce918198ceafc87e8a7466887b"
+    },
+    "36632": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:49.576762+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1047405,
+      "sha256": "18e538e5193cdd8f8a9935a6bca456d13f7c5509f2d1db598bc45def03ced5ec"
+    },
+    "36631": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:52.030352+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1739545,
+      "sha256": "4b3cd9c6bbbf4d57ebc6edb07c7c29130796f5405c456a7817896647df5df88c"
+    },
+    "36630": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:53.157479+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 367185,
+      "sha256": "5cb9292d90a9592063efeb6072252ad1ac6e3cbdd12cc395d0bef337b1633bca"
+    },
+    "36629": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:54.252813+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 357987,
+      "sha256": "46b5e6d0f38d5bc0cbc91fe9e9e10d6b8f95e960fb837bfcea92e8cc80426b7b"
+    },
+    "36628": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:55.756426+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 696336,
+      "sha256": "1d61cf47a66c14aea689f95a7432177d065fa21ba39b5ab0b4cfef2d6e88264e"
+    },
+    "36627": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:57.256338+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 273358,
+      "sha256": "21b6e5e654fea253d8d51b9ad4e1bd3b8d879ff3e79531627b8aef030bbb75f7"
+    },
+    "36626": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:58.445908+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1326750,
+      "sha256": "74236e3aaee6663867cdfcba7498cb7df8dd98f65ee26ef7fa7bb2c26d4f23f9"
+    },
+    "36625": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:05:59.971935+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 628232,
+      "sha256": "548bae3b95cec922fd04d598c0f871cb893e969eec45173fbf158c71bc0cceed"
+    },
+    "36624": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:06:01.430072+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1914565,
+      "sha256": "d993b4e5f125e711d1d6ec380bd6813cf57de2862767022a2e2db029c8290fb5"
+    },
+    "36623": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:06:02.984058+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 287160,
+      "sha256": "a908481797baee2d0cd9e65837c366a2ddf7ea790b046cb24455181dd73d288d"
+    },
+    "36622": {
+      "status": "restored",
+      "checked_at": "2026-12-20T19:06:04.243935+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 152608,
+      "sha256": "5b31df949bae3c7b9498b2b4d1c98a3e95fcace51eeb291bc80b225440d9083c"
+    },
     "36621": "deferred_budget",
     "36620": "deferred_budget",
     "36619": "deferred_budget",
@@ -1830,758 +2328,826 @@
     "36075": "http_404",
     "31315": "http_404",
     "36829": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:26.927829+09:00",
       "source": "public_pdf_mirror",
       "bytes": 485029,
       "sha256": "176d8418c5f5ddb48adc88192119cde21b3ca500af0f34a5713cbf0d24fef537"
     },
     "36828": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:28.113780+09:00",
       "source": "public_pdf_mirror",
       "bytes": 128175,
       "sha256": "092da39a6769adfd426438f1c0ec4c327fee29be9187d0124bdfee0f48d4998a"
     },
     "36827": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:29.339434+09:00",
       "source": "public_pdf_mirror",
       "bytes": 211806,
       "sha256": "d4765f93574e355a108383ddbc30c0c15fdb5ef237c139f4e013837be66dc7ea"
     },
     "36826": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:30.550898+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1249920,
       "sha256": "fc94fc7109e09f42e0d7c6831e2873442c389bc14f112e80b1f9f273ebe31170"
     },
     "36825": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:31.843530+09:00",
       "source": "public_pdf_mirror",
       "bytes": 660096,
       "sha256": "13b1e9f9b2d52ec118253c9d844e33ac09f430d66e8e66436a3b8032639a4d8c"
     },
     "36824": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:33.064091+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1180241,
       "sha256": "62a22b1ec8800be0d9390be93a946d38c65beede2874e6bac627f78f31417b31"
     },
     "36823": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:34.252396+09:00",
       "source": "public_pdf_mirror",
       "bytes": 83624,
       "sha256": "0a0fb9246ccc40b9ab2135d8dee56d66b910480e8729291386cb13528fade81c"
     },
     "36822": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:35.459997+09:00",
       "source": "public_pdf_mirror",
       "bytes": 198720,
       "sha256": "5da2faedbf39978ac78808acf0fbfef6ad677862efbd57b31895026a206ea81b"
     },
     "36821": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:36.748693+09:00",
       "source": "public_pdf_mirror",
       "bytes": 2716943,
       "sha256": "0f76426e9590f7d98584471bdcfd45cf4f3f99b100a9556295f675e1f757c4ea"
     },
     "36820": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:37.963025+09:00",
       "source": "public_pdf_mirror",
       "bytes": 326744,
       "sha256": "dc758b7e900eaa5a8fcc5ee2f0da4248281a52d23cb149cdfba7aa20043327a3"
     },
     "36819": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:39.186205+09:00",
       "source": "public_pdf_mirror",
       "bytes": 263133,
       "sha256": "772d64e0e50ad96f1fa99260116347feeb7573951acbabb544b052dcb09c964b"
     },
     "36818": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:40.395850+09:00",
       "source": "public_pdf_mirror",
       "bytes": 74565,
       "sha256": "98674cf95ece36d447d2a156a25f277169bcf1f75db99e5c3ccd10a75e983588"
     },
     "36817": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:41.577708+09:00",
       "source": "public_pdf_mirror",
       "bytes": 113526,
       "sha256": "8d825ee0fda187be1556f4a9594e0de0bcbd5d93e1ea1ab63a54300a799f08d1"
     },
     "36816": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:42.762885+09:00",
       "source": "public_pdf_mirror",
       "bytes": 99992,
       "sha256": "84e77a436c65c54f18216240e56fe23b985fbceea297db55110317736fac3ee8"
     },
     "36815": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:43.974558+09:00",
       "source": "public_pdf_mirror",
       "bytes": 795805,
       "sha256": "3e6589e576a232880854cd780bb6e035edfac5c2435954d25f7bf482a86e9ae1"
     },
     "36814": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:45.195593+09:00",
       "source": "public_pdf_mirror",
       "bytes": 163213,
       "sha256": "a8765bf6f8e5eb5db1ee412bb191c7b648112cee849c7290937232fb08ee9e01"
     },
     "36813": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:46.383056+09:00",
       "source": "public_pdf_mirror",
       "bytes": 288574,
       "sha256": "f4dfebfb4eea977f3b2a75193e140686770c7d94eab6efdf2abeb206c58f425c"
     },
     "36812": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:47.749421+09:00",
       "source": "public_pdf_mirror",
       "bytes": 2094705,
       "sha256": "d5f022cb4dd89bf966010301fd6a29db65b1250e846d45de6c3bfe86f98357b3"
     },
     "36811": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:48.940630+09:00",
       "source": "public_pdf_mirror",
       "bytes": 551955,
       "sha256": "81c2c95d1adeca5b7f7e4130d7e0f6f6930d525b5478b724d126866db02150b3"
     },
     "36810": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:50.144094+09:00",
       "source": "public_pdf_mirror",
       "bytes": 905587,
       "sha256": "dd4fe68fc914fa2a7001c4d4cd70e5200843181b50d1d0e6d7339f43e9cb5dd5"
     },
     "36809": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:51.507753+09:00",
       "source": "public_pdf_mirror",
       "bytes": 3917326,
       "sha256": "8f00e68f73d83c2820b5406f0fa6901e8dce6d5c55e0aedaa249de641c6270c2"
     },
     "36808": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:52.724856+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1121475,
       "sha256": "edb574cc18fbc7b3cfa6f1fe7328bd34dd06cf81b67c9b09b7a44bdc0de7f4e9"
     },
     "36807": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:53.931536+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1087131,
       "sha256": "f911c91a08561b9ed1df8f6c14ee59f6ed6d32720ef692d6a83a90c4acbc8f59"
     },
     "36806": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:55.133914+09:00",
       "source": "public_pdf_mirror",
       "bytes": 776557,
       "sha256": "1acd7aff5624e8a5c111adfaee749e983f1bd1d2c7933562c4d24e12100b341e"
     },
     "36805": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:56.308143+09:00",
       "source": "public_pdf_mirror",
       "bytes": 552762,
       "sha256": "6c7cb9caa338ea45629a380eb8b695a586eb3a0e82f84ff1f05ae9a6037a379e"
     },
     "36804": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:57.496737+09:00",
       "source": "public_pdf_mirror",
       "bytes": 202148,
       "sha256": "b049469b8ba3a5bbe7c441ee33ee7e59a33edb84b8cbcd8ba0585f0ca51f0ac5"
     },
     "36803": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:58.699799+09:00",
       "source": "public_pdf_mirror",
       "bytes": 266812,
       "sha256": "d6436edcb40bbecac9e4ba0787b355d732538867989f6e6d0ca960d7e9fa3e71"
     },
     "36802": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:02:59.909408+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1012873,
       "sha256": "4e58657e0d8e7f75551f8ff5caccb11acce181a31c8c5bf0860092ff490b4e32"
     },
     "36801": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:01.122755+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1012642,
       "sha256": "736922a6ec0ee05168ab445fedf03ce3393818ae4565ebf024bad0e0d70f3709"
     },
     "36800": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:02.356127+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1013657,
       "sha256": "90e15e0c02fc074b0cb83105b3552a75bdccb5ee85dc4244046c2b2093cd5c50"
     },
     "36799": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:03.668331+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1015825,
       "sha256": "8be60e8994781d76c21af88e2a7eaf6ac901f0fd7844f4f73e0954a60954df99"
     },
     "36798": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:04.878037+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1018809,
       "sha256": "8de0a77f08940b28ea2a9bdaeabdaaf3364281524fe118b8daee59b878eede45"
     },
     "36797": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:06.107041+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1013179,
       "sha256": "7b913be1798083566746c322e578a58b8e7485bce353d2925d43086709428130"
     },
     "36796": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:07.395802+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1015463,
       "sha256": "40233347644cacbe3663f43a8988573f3b6cd6700ddea34bbb925934aa97033f"
     },
     "36795": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:08.629590+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1020714,
       "sha256": "2e15e2ee087992ecd2a3055ee70ec0e73aa9e722184e00f0101a0e7dddec36bc"
     },
     "36794": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:09.856706+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1010234,
       "sha256": "96055ef46e22f7adc025161653d9a43bdaee62e9f357c6a444843ff0c3fd0a37"
     },
     "36793": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:11.057468+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1018211,
       "sha256": "20c304a0c8167ebe01cc07584d16b6559fd82bc746f14ec14ccd1556fc2c4416"
     },
     "36792": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:12.282134+09:00",
       "source": "public_pdf_mirror",
       "bytes": 920515,
       "sha256": "861df2b67df73672ed4c5536b3944da0a4d26c393b3397f500aef54dc177db73"
     },
     "36791": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:13.454981+09:00",
       "source": "public_pdf_mirror",
       "bytes": 369614,
       "sha256": "f93f061c57eaa6fa24cc961c55e3fe9d4dae84153f711cfed0d2f56e9b6d148f"
     },
     "36790": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:14.661871+09:00",
       "source": "public_pdf_mirror",
       "bytes": 929438,
       "sha256": "c9dd2f984cb68eba4505beed075e27ff73bf9e53d85d40d9d780f0c4b87175d7"
     },
     "36789": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:15.882851+09:00",
       "source": "public_pdf_mirror",
       "bytes": 934233,
       "sha256": "01e78cc99c4bdcf54bf7bd1ebcb09e4418c1fc5b66f92625d13384db0fdd6c17"
     },
     "36788": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:17.064654+09:00",
       "source": "public_pdf_mirror",
       "bytes": 123576,
       "sha256": "1f1b59332980b632ca9f2f76e412a0f380c963324bcd9e931429707298981084"
     },
     "36787": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:18.250855+09:00",
       "source": "public_pdf_mirror",
       "bytes": 148838,
       "sha256": "f76cbec6a54e8d63d89d18891beccb1935de2b2a23cc534db5abb8af3af001b5"
     },
     "36786": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:19.429080+09:00",
       "source": "public_pdf_mirror",
       "bytes": 85412,
       "sha256": "1f71ab2e8cf9273fe5e1faa665296c6cf893c72c9b66ddbcf545bfdacb4c37c0"
     },
     "36785": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:20.628538+09:00",
       "source": "public_pdf_mirror",
       "bytes": 84428,
       "sha256": "4c0852f03061453d312c3523d2558bb1232d7898e9f0d2991b387e51914d665f"
     },
     "36784": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:21.921196+09:00",
       "source": "public_pdf_mirror",
       "bytes": 136371,
       "sha256": "5197e0ceee82754fcb789e9ab85762528df36f3cd4b6168bccabd1e0c6838dd0"
     },
     "36783": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:23.115023+09:00",
       "source": "public_pdf_mirror",
       "bytes": 613049,
       "sha256": "145579865bccae8e521f619a0abac8048bf589a825675b4ce2416e6ab98f1640"
     },
     "36782": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:24.373932+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1322457,
       "sha256": "bc62559ec241fb121530a6558cfd3570f05bfb9ac2dc92fe05ebcd27879e0fef"
     },
     "36781": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:25.537677+09:00",
       "source": "public_pdf_mirror",
       "bytes": 105664,
       "sha256": "76413dd4856e3b28e256b0f82697bbb2e2985532c15b55451b7af6b7446a0576"
     },
     "36780": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:26.741672+09:00",
       "source": "public_pdf_mirror",
       "bytes": 740132,
       "sha256": "f0a5ec6cad859799e75411f33e7a493ab614a59ed831eddc07c04b0895095281"
     },
     "36779": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:28.356297+09:00",
       "source": "public_pdf_mirror",
       "bytes": 2626473,
       "sha256": "2507029a9352a67f48b405b5703a4673e10a79f6189f26723f5d18b23f05a6da"
     },
     "36778": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:29.574184+09:00",
       "source": "public_pdf_mirror",
       "bytes": 523815,
       "sha256": "11ec9626456212d5b82ecf957a0185bed0391a0ae6170a3199d471de5f86f6ed"
     },
     "36777": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:30.838127+09:00",
       "source": "public_pdf_mirror",
       "bytes": 775405,
       "sha256": "f43e8f2416b8674ab1d3bc68182a0342504540a28b2962ac939833d50d8636e0"
     },
     "36776": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:32.153050+09:00",
       "source": "public_pdf_mirror",
       "bytes": 514264,
       "sha256": "6f27a66b396340dea4a381e0e33adc551c1514a5976c6e5599b36387940fdaab"
     },
     "36775": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:33.368903+09:00",
       "source": "public_pdf_mirror",
       "bytes": 291646,
       "sha256": "ae672f933492ba5ba2dfafe4f1a4d4a32857b5c38a8740522da5f335ca62277d"
     },
     "36774": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:34.564529+09:00",
       "source": "public_pdf_mirror",
       "bytes": 190062,
       "sha256": "c32a8a30f94ec67758a3c611c79be85874cc66528914267f23fe85be7dfc628e"
     },
     "36773": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:35.754176+09:00",
       "source": "public_pdf_mirror",
       "bytes": 162002,
       "sha256": "eaeac8c18a4a9d940778a5034c5468dd1b6d0b217587119993aae6d8dc0c3632"
     },
     "36772": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:36.943227+09:00",
       "source": "public_pdf_mirror",
       "bytes": 178390,
       "sha256": "56dc1063c47ef7f0b80cafc7c1466bbc9363d4f09bb635265c88b343615df190"
     },
     "36771": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:38.120592+09:00",
       "source": "public_pdf_mirror",
       "bytes": 181278,
       "sha256": "1c5b025162439900f213014e12b6b3663dec85c9a21ca34987c48f7d763ace19"
     },
     "36770": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:39.863464+09:00",
       "source": "public_pdf_mirror",
       "bytes": 10253614,
       "sha256": "10720ae534e0421a37d2ef36f031ef6640994bcd5adf52854d857bb0694bb448"
     },
     "36769": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:41.632754+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1554076,
       "sha256": "62efff87295eb3f5cf25b650f9b1dacbdaf1d9536dc4b49bb92dab334eebaa7f"
     },
     "36768": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:42.841671+09:00",
       "source": "public_pdf_mirror",
       "bytes": 349279,
       "sha256": "710f4f7ed7dba1b54aa010d6086cfa6e967afa9330d523528f3a4c69fb0868df"
     },
     "36767": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:44.034864+09:00",
       "source": "public_pdf_mirror",
       "bytes": 181520,
       "sha256": "a44d3690c19662c70cebc2c4b41898c976b1117d3dcf11c9bcc7295093bd9723"
     },
     "36766": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:45.231434+09:00",
       "source": "public_pdf_mirror",
       "bytes": 97544,
       "sha256": "aa3aab91bb46cbac5deef47587588263d2f94aee1db54db6c847c7763c73da4c"
     },
     "36765": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:46.496537+09:00",
       "source": "public_pdf_mirror",
       "bytes": 666496,
       "sha256": "3c46a086249bfda9bfd7999eafad5a528843ff0a505cf32ea0d41a2603e2bb0e"
     },
     "36764": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:47.960323+09:00",
       "source": "public_pdf_mirror",
       "bytes": 10783219,
       "sha256": "90319b49946fa39cb7bc7f26cbb6fc0de3971262220b8e2b631afae821d360ac"
     },
     "36763": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:49.152980+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1127262,
       "sha256": "b987ec2a95718095335ac1181c259a0bb6a9a3faafbea478ff51186646178036"
     },
     "36762": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:50.332206+09:00",
       "source": "public_pdf_mirror",
       "bytes": 78822,
       "sha256": "7cb28caeb527c0d20a4a600d61590f19b8b19abb907f24afc444c2afee8dc500"
     },
     "36761": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:51.540079+09:00",
       "source": "public_pdf_mirror",
       "bytes": 640597,
       "sha256": "0ab72c65775db5e7ebc9097378eec5db819f635552bac19c93aa4945d51b4f4e"
     },
     "36760": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:52.746235+09:00",
       "source": "public_pdf_mirror",
       "bytes": 557956,
       "sha256": "5997cd60e4eaa92c8b6bec58c6c4bc9a06d1b260bb95470883056d1eb5badaa1"
     },
     "36759": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:53.999154+09:00",
       "source": "public_pdf_mirror",
       "bytes": 554831,
       "sha256": "8f138a9baf129453c17d71f62609c800e8185a05ac42f92139e60f5097330189"
     },
     "36758": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:55.167731+09:00",
       "source": "public_pdf_mirror",
       "bytes": 95246,
       "sha256": "4ca3f79625352ec1d9b256322bbe598ee693ddd27779b9b858bec8feb1926d17"
     },
     "36757": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:56.378659+09:00",
       "source": "public_pdf_mirror",
       "bytes": 210036,
       "sha256": "db276389aaff82c49c0e700e8e45cd8dd60bb3cda1654650e461d9d5cf82ae21"
     },
     "36756": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:57.580936+09:00",
       "source": "public_pdf_mirror",
       "bytes": 753765,
       "sha256": "aac144c2bc3b39d2ebaab5322e15bd46f5480a4c076b2aad7a2fe3e97046d12d"
     },
     "36755": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:03:58.848849+09:00",
       "source": "public_pdf_mirror",
       "bytes": 753046,
       "sha256": "791407a66d9b6367d785a1978665822c1d85bc50dc1304eb256777a7692d9918"
     },
     "36754": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:00.044965+09:00",
       "source": "public_pdf_mirror",
       "bytes": 754346,
       "sha256": "4145b21133dc6695d0bbdc5149afbe713fedaf3345cea5b9c4c8c9404b7207e4"
     },
     "36753": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:01.248006+09:00",
       "source": "public_pdf_mirror",
       "bytes": 755322,
       "sha256": "37abb3dc582370e610dbd0b2ba40210ee2651dfa2391e332a24b84b3e0aad4b2"
     },
     "36752": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:02.479054+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1233757,
       "sha256": "7aa996f38292d00e00f7378edc2f29330e50a5c8eb875df59b54366e544aecc4"
     },
     "36751": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:03.648159+09:00",
       "source": "public_pdf_mirror",
       "bytes": 115237,
       "sha256": "daf0261a448d40c7fe8913d5145a3f278025b7e60e38d0fb2a596d24993c5951"
     },
     "36750": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:04.828135+09:00",
       "source": "public_pdf_mirror",
       "bytes": 117021,
       "sha256": "561f9de6e0209471c0892df9978d4da0fdf74fcc7b7744a0349c651e92ea55d5"
     },
     "36749": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:06.030347+09:00",
       "source": "public_pdf_mirror",
       "bytes": 366714,
       "sha256": "d1e9458a09b1d9894325039add92f4e10c5478b5b3b42c4a21ea90f48262a201"
     },
     "36748": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:07.227084+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1721164,
       "sha256": "c43d41feea3e83b15e6dc2cfcc99e13abf9d68a7edbdd71bb8cbfe077dd1f80e"
     },
     "36747": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:08.410765+09:00",
       "source": "public_pdf_mirror",
       "bytes": 162499,
       "sha256": "c187845f6a28573684e0228806a78954d5b7300f41bb71a18c56e1afd8d735bf"
     },
     "36746": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:09.609380+09:00",
       "source": "public_pdf_mirror",
       "bytes": 141540,
       "sha256": "ef4bd2fabfeb6af44a6743c4bf05efb7f8ba04f72e203c0b8b316e27599966b1"
     },
     "36745": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:11.018944+09:00",
       "source": "public_pdf_mirror",
       "bytes": 4416555,
       "sha256": "07299781a39bacb3be420d9e9aaea174fe308ab7b3ed596c1cfc2bee040932d1"
     },
     "36744": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:12.211577+09:00",
       "source": "public_pdf_mirror",
       "bytes": 209864,
       "sha256": "ec0ddb75c98354ca5565f8fec44954d068c6c8d2616aa2fa462387cc9fe69e9c"
     },
     "36743": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:13.390963+09:00",
       "source": "public_pdf_mirror",
       "bytes": 92021,
       "sha256": "80ffaa3baa6c1b0d443cb702c01368b32c5ce55e082f32ebbc183ee40b2740c1"
     },
     "36742": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:14.625341+09:00",
       "source": "public_pdf_mirror",
       "bytes": 2116189,
       "sha256": "fda42b1293170ca176a6880b4c49540ac5445701002228c2ecad58fed5685994"
     },
     "36741": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:15.873339+09:00",
       "source": "public_pdf_mirror",
       "bytes": 676366,
       "sha256": "61a4a5698703d7b64436124a2dbc91dad4b1a99928c87ae972c28e82a31e5781"
     },
     "36740": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:17.079816+09:00",
       "source": "public_pdf_mirror",
       "bytes": 156203,
       "sha256": "2964141f63a32361b3c5ac5103bd2521598833d3df1f60424080ef0bc64e754a"
     },
     "36739": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:18.503050+09:00",
       "source": "public_pdf_mirror",
       "bytes": 158683,
       "sha256": "d97dd1eaf2d15c48eb3adc3b5a5eedc2eb579b596ab61993a97c69636d4187e6"
     },
     "36738": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:19.851952+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1390727,
       "sha256": "1ec2d4ae7b0dcec3eb65b1682cccd0e7105866290f7e4a73fc6060267824c2c4"
     },
     "36737": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:21.092052+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1158642,
       "sha256": "7c9fbb9758cb87a0d45f741e18177a9659b4723a066be74c51d62ab92cd8feeb"
     },
     "36736": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:22.339450+09:00",
       "source": "public_pdf_mirror",
       "bytes": 842892,
       "sha256": "6224afa245f064062177fb7b54088f73f2f78a304a0b3e59160edb5ce07132a4"
     },
     "36735": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:23.556721+09:00",
       "source": "public_pdf_mirror",
       "bytes": 978016,
       "sha256": "3b6d44abb3035a886c1de71356912b690cc044bd5fa0822df16a478e294050dd"
     },
     "36734": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:24.781663+09:00",
       "source": "public_pdf_mirror",
       "bytes": 975257,
       "sha256": "02d077af7d2552098396c9781cbfbdba923ec5f6c49c5013a422419c4df189d9"
     },
     "36733": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:26.018825+09:00",
       "source": "public_pdf_mirror",
       "bytes": 978730,
       "sha256": "fb8e2aa5b64952d4f12ab4a3f77d71569d95d3db88338670e4857803aac40377"
     },
     "36732": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:27.230635+09:00",
       "source": "public_pdf_mirror",
       "bytes": 330769,
       "sha256": "460bb91829ae247d6d49110534bbe18c870085fe4c31b62f585c4765a6402bb2"
     },
     "36731": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:28.437610+09:00",
       "source": "public_pdf_mirror",
       "bytes": 1031831,
       "sha256": "6d573d613c834bdef74d3820d9a2dff4dcead74dbb4e481a5f00dc3938eb1d78"
     },
     "36730": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-20T13:04:29.851634+09:00",
       "source": "public_pdf_mirror",
       "bytes": 8054828,
       "sha256": "586fb656bdc9443b49c26bbcdf8d93e54c7bddf026b9833c789754eadd4e8f4e"
     },
     "36716": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:07.295367+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1095474,
+      "sha256": "47720b5e2679096019a7a3b9a098d2796405ce354f754f51072e02a9f0d53b9b"
     },
     "36726": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:03:56.540882+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 118141,
+      "sha256": "9b4b3b93184338c3df6d8f4824bc8e9f4d0eae544e981b119d1733de4d34b3f5"
     },
     "36724": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:03:58.808711+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 384316,
+      "sha256": "ccd0094bef726aede54f3d5a096483159886671531fd18ce6bd0bb3d2007ae26"
     },
     "36721": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:02.731184+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1516641,
+      "sha256": "e604a8b4be2506f69d85727ed89d0008dd7eea1f7255784c55816035f181f35b"
     },
     "36729": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:03:53.028865+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1147936,
+      "sha256": "42a16e2eff04ccaa5d44d69a0aab7c7d016332a8254d5ab742e24537ec472756"
     },
     "36713": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:10.812428+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1590117,
+      "sha256": "97ddd7d8c73c4a4bde7d70b7bcc0199fa48ab8df958953a2d30b7aaaf815e0b5"
     },
     "36718": {
       "status": "pending"
     },
     "36727": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:03:55.443707+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 3806348,
+      "sha256": "55152783ce6c484519d08f9d3ea347186b0e82a37862b1cbed428e75ec907122"
     },
     "36723": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:00.182058+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 948647,
+      "sha256": "29600be74def4c54faa19edf93996257a46d23ee59182b7da9d768eb47122225"
     },
     "36717": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:06.164664+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 738464,
+      "sha256": "fae88b3a9e6abfd415a8963f8ae65955ef3e3dc031f0a7d2ce0adec7e9253393"
     },
     "36725": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:03:57.687810+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 372829,
+      "sha256": "7ca97e775ced1e4dbe4f98d4e2034c6c31a53fccf94588ba139e3ac53b233376"
     },
     "36715": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:08.454685+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1220906,
+      "sha256": "122c831c9be5026ae21b0a9e4bb66cbd20826febfe89c1ac22c76bafc190aca0"
     },
     "36722": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:01.526979+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 7924122,
+      "sha256": "1e86f74d16dfda03ab2397b88e22711fecebf020cfd777cad239fdf2a97e3ad1"
     },
     "36714": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:09.631528+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2162375,
+      "sha256": "40ed10241ac15bec8509ae11bc7d5845a11aad81e7603be10dc3cc098cccb1bb"
     },
     "36712": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:11.954777+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1723952,
+      "sha256": "d67b0da0c2300eef8bdd2c0cddf9712da11a8f1261a5a7aa3d6b80075b7e2db7"
     },
     "36720": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:03.886965+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 640597,
+      "sha256": "509f536d195717bad67103ae7c489311d71fa09ad7707cd52704d752d815a158"
     },
     "36728": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:03:54.168538+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 966289,
+      "sha256": "77e03ade3ca49ffbeffe1664a293b177476a6b5c00af0c663c7aaf7f1b7dff72"
     },
     "36719": {
-      "status": "pending"
+      "status": "restored",
+      "checked_at": "2026-12-20T19:04:05.012579+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 368377,
+      "sha256": "e3631df28f081da0254c41e9dde2d0c24d78c988a3bc629804c3f8822dc4828f"
     }
   }
 }
