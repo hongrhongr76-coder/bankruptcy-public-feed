@@ -1,853 +1,10 @@
 {
   "schema": 1,
   "checked_at": "2026-12-21T07:05:34.420121+09:00",
-  "total_notices": 361,
-  "saved_notices": 304,
-  "active_notices": 119,
+  "total_notices": 362,
+  "saved_notices": 305,
+  "active_notices": 120,
   "records": {
-    "918868": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:06:39.762088+09:00",
-      "sha256": "29600be74def4c54faa19edf93996257a46d23ee59182b7da9d768eb47122225",
-      "bytes": 948647
-    },
-    "917187": {
-      "status": "failed",
-      "bid": "10126626",
-      "checked_at": "2026-12-21T06:44:01.854300+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "916979": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:06:57.085180+09:00",
-      "sha256": "e36fdff51b2815dcc4a6c4a6f0adf775cdcb93884e6929e2194162cb5d7eb069",
-      "bytes": 79906
-    },
-    "915987": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:07:08.484806+09:00",
-      "sha256": "e98c9823b70d36dfe0f963c8bba9d929eb7eeb33ba60bee978c74ec23bd127a9",
-      "bytes": 2352169
-    },
-    "916934": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:07:18.913221+09:00",
-      "sha256": "f80f42359c79aaff3d2d6c863f9f19759c35edf0cb9d02f148a86fcf238ae85b",
-      "bytes": 86189
-    },
-    "917493": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:07:31.214687+09:00",
-      "sha256": "ccb5f7406d114504fb2fea1a05b979716a9ef76bf8ca0d692ec50d1e0f0f0c10",
-      "bytes": 1896192
-    },
-    "918314": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:07:42.118838+09:00",
-      "sha256": "3708b37589781253285f616f051fc5ad8ab182d266ec1d5836ccc1438afe258c",
-      "bytes": 172368
-    },
-    "918332": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:07:53.445720+09:00",
-      "sha256": "5341bd43868c347a06feb61eb741ddb53b2affbc05720f83f92d46d3e0f92d9d",
-      "bytes": 181425
-    },
-    "918559": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:08:04.250300+09:00",
-      "sha256": "9036b6426280a48cc9ce2538dccfaf56147bf1705f28b8c6892188aa1e979979",
-      "bytes": 580170
-    },
-    "916092": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:08:15.499159+09:00",
-      "sha256": "99a843ec4b68ffe8bd5fdbec46547a4f9133ca8b9ae79f2143b1163553def9e2",
-      "bytes": 1988797
-    },
-    "917874": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:08:26.159861+09:00",
-      "sha256": "3cf4e01a628acd45a26fb6f4a85defb5da5867758ed8c7b1afec9efff578a82e",
-      "bytes": 417420
-    },
-    "917876": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:08:36.897736+09:00",
-      "sha256": "533d9fc827b9259710c8338acaa6c0157f33cc6c6f28e7683ecc50e1e5bc801c",
-      "bytes": 1202605
-    },
-    "918271": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:14:21.180684+09:00",
-      "sha256": "23cca5845424937d6b4b1bfdc3a1788fce510f314feee1b8ea2b4629fa02e02a",
-      "bytes": 6997387
-    },
-    "918258": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:14:31.467039+09:00",
-      "sha256": "07a6f985d2768261ae689c91aff6445feb0c5a0bcfb08036472cda40d8aaf0d0",
-      "bytes": 513090
-    },
-    "918498": {
-      "status": "failed",
-      "bid": "10129495",
-      "checked_at": "2026-12-21T06:46:50.060290+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "916999": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:14:49.994371+09:00",
-      "sha256": "f24a37cb250bfaa3695ccd3a75a7dfcc411c5cf94c3854d46c37c1a7ae681a59",
-      "bytes": 87339
-    },
-    "916358": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:15:01.192748+09:00",
-      "sha256": "f7092a8cee2fc65a5f935953fd6886fc28559dfe1419ac02b52f968437d13621",
-      "bytes": 284750
-    },
-    "916381": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:15:10.851448+09:00",
-      "sha256": "07c09ac1944121f3ae18a942a1e90ad8e7099f60ea5d5e5e04aa26c2ccff5d7c",
-      "bytes": 247875
-    },
-    "916384": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:15:21.361784+09:00",
-      "sha256": "d40966531936178d3b7f37f9a722c117da47859ef24f3bae5c31df0d5248fbda",
-      "bytes": 611639
-    },
-    "918425": {
-      "status": "failed",
-      "bid": "10129318",
-      "checked_at": "2026-12-21T06:41:41.675874+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "918442": {
-      "status": "failed",
-      "bid": "10129340",
-      "checked_at": "2026-12-21T06:42:09.709781+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "916855": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:15:44.798892+09:00",
-      "sha256": "d6b130347773555de0e17234ddd0e7883a6d6e893e67b9ec4c3f2b6746ed15fc",
-      "bytes": 139202
-    },
-    "918594": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:15:56.554366+09:00",
-      "sha256": "8cfc75722423b06690d94726db3fcecdabeacca6e9b42b28c948f885e477ba3d",
-      "bytes": 1906010
-    },
-    "918601": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:16:08.487083+09:00",
-      "sha256": "ad46db75da05f67e37d10219e7049bb8eb196326ba478c1d8ff95c734d8071a2",
-      "bytes": 1109475
-    },
-    "918519": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:16:20.491839+09:00",
-      "sha256": "6996d8184d506f16f6ab98b73e3fbd93d79b2d2ef015177c8fe161ef62ae629f",
-      "bytes": 3686129
-    },
-    "916447": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:16:31.480768+09:00",
-      "sha256": "decd74a118f6cfe6fb6616d9750a047b93a2994438e62861a91e747e4eedafe1",
-      "bytes": 146913
-    },
-    "917022": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:16:43.089583+09:00",
-      "sha256": "a61f0e131f26e3aeb277f9ea2cdcf8b62863b099aa33ecfe8c6a9920eec25675",
-      "bytes": 849564
-    },
-    "917259": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:16:54.501681+09:00",
-      "sha256": "429cf78a9d3dc3d5e0895a431d1692c91ffa1cf1e38169b76792c5a54d3c3ed7",
-      "bytes": 1811033
-    },
-    "917337": {
-      "status": "failed",
-      "bid": "10126980",
-      "checked_at": "2026-12-21T06:45:53.994472+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "918373": {
-      "status": "failed",
-      "bid": "10129170",
-      "checked_at": "2026-12-21T06:42:37.744155+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "919012": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:17:18.733042+09:00",
-      "sha256": "98b03f5b72e9238ee130497ceaf16c91f7e193da946924228cb17849bf84ad59",
-      "bytes": 155454
-    },
-    "916326": {
-      "status": "failed",
-      "bid": "10124875",
-      "checked_at": "2026-12-21T06:44:57.920007+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "918674": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:17:35.912894+09:00",
-      "sha256": "6a9f93f6ac098176df595a85fb48c5b14d5527eb8f87b5627ffe300705edb84c",
-      "bytes": 2264423
-    },
-    "910687": {
-      "status": "failed",
-      "bid": "10112438",
-      "checked_at": "2026-12-21T06:50:06.292935+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "918628": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:17:53.468351+09:00",
-      "sha256": "e68f4ad0181ca51e31965f1183a0248e8d44a633c61b75291f5d1a794df7c627",
-      "bytes": 1033406
-    },
-    "918595": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:18:04.244207+09:00",
-      "sha256": "75fbcdfd05203c1e55289eb665cffce68a71f6b17853770b1d4dbce64fef932a",
-      "bytes": 201939
-    },
-    "916677": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:18:14.310812+09:00",
-      "sha256": "a60479dfe3e5aa3071a2c23931861098355dfbf75fa27d1d6bc2bccf63014138",
-      "bytes": 142482
-    },
-    "918288": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:18:25.177194+09:00",
-      "sha256": "6a01cc22a6ac33d1ecb371c1b3def5ee379259c7653f860ce1d453e890fc97a9",
-      "bytes": 320607
-    },
-    "918289": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:18:35.969423+09:00",
-      "sha256": "1ed087aa6caaf5a276c9f81af4389998e921d2a93b25c515bfe0ae2772728c32",
-      "bytes": 206120
-    },
-    "918853": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:18:47.982985+09:00",
-      "sha256": "1e86f74d16dfda03ab2397b88e22711fecebf020cfd777cad239fdf2a97e3ad1",
-      "bytes": 7924122
-    },
-    "919023": {
-      "status": "failed",
-      "bid": "10130593",
-      "checked_at": "2026-12-21T06:43:05.780897+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "916719": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:19:06.640734+09:00",
-      "sha256": "c6d66b60bed2e7f7e285e1191ae9920ebbd7de792a5a47039ea1216b1fb77437",
-      "bytes": 68191
-    },
-    "917139": {
-      "status": "failed",
-      "bid": "10126527",
-      "checked_at": "2026-12-21T06:48:42.192926+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917116": {
-      "status": "failed",
-      "bid": "10126521",
-      "checked_at": "2026-12-21T06:49:10.226672+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917113": {
-      "status": "failed",
-      "bid": "10126503",
-      "checked_at": "2026-12-21T06:49:38.259880+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "916716": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:19:38.382796+09:00",
-      "sha256": "25ab06a3f76345836a3fd3cfc62d2a34f75307241188f8c83752ce127478a655",
-      "bytes": 3354555
-    },
-    "917392": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:19:48.719291+09:00",
-      "sha256": "126929c858dc513de26aa154e8d9c94c22497a5e326b276a4a3cc029ffcc2708",
-      "bytes": 100457
-    },
-    "917821": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:19:59.764621+09:00",
-      "sha256": "ac59b5af50181fc6a85bb2db60afcf159a365243cb10acc9289f9ef8356d0c2d",
-      "bytes": 174851
-    },
-    "917813": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:20:10.072857+09:00",
-      "sha256": "08c8d4f822ee65355ffdf11d77cb3b7e71948a8773c3ad5b1dfe68907f43938c",
-      "bytes": 406271
-    },
-    "917688": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:20:20.532535+09:00",
-      "sha256": "d3200074c291fe479acec91973a82fcd9f316e0ca7e3490e4e057a3a62f00700",
-      "bytes": 1258917
-    },
-    "918730": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:20:29.971863+09:00",
-      "sha256": "dad9814c3dd86ecd2e57672046d5a0d4b7d548c9486a887c4b34a6bd44bbad5f",
-      "bytes": 381400
-    },
-    "917615": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:20:41.201542+09:00",
-      "sha256": "b02e573a22cff6d6e060b7680b087cc14194b0531ea88647f3bd882c0cc589bf",
-      "bytes": 4790035
-    },
-    "917727": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:20:52.665774+09:00",
-      "sha256": "3f843c2770c376efca1cb26ce8e063bbcc2ca2d5495434ca46eed20c84718387",
-      "bytes": 266961
-    },
-    "917732": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:21:03.928639+09:00",
-      "sha256": "73f15d8596c5031782ca35f625e836a5690bbce23cf226c993f08496188a070d",
-      "bytes": 222173
-    },
-    "917897": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:21:14.884203+09:00",
-      "sha256": "9deb0b8b4e5b665e2776662fa4d75f526114d0eb2e380c9599258a834d1bb0f5",
-      "bytes": 610060
-    },
-    "917784": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:21:27.787059+09:00",
-      "sha256": "20bf6e29dd4259b7eceef2c72e2aed132f77a394cdfc5d9d04dc12dab26dd370",
-      "bytes": 3183044
-    },
-    "917748": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:21:38.791599+09:00",
-      "sha256": "0a1ec814573f261ecc6d45901ecc5f32eb0cf915809375bb11a5ccdda4cc82ae",
-      "bytes": 1123843
-    },
-    "917782": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:21:50.240364+09:00",
-      "sha256": "81d3c3b342a69a2a2a699effe7472dc06d01b172f5e61492679fbfb378ed4eb3",
-      "bytes": 1260701
-    },
-    "917469": {
-      "status": "failed",
-      "bid": "10127220",
-      "checked_at": "2026-12-21T06:41:13.643020+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917395": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:22:08.704489+09:00",
-      "sha256": "17fa28f26cf2ce9de5cce077a6049f9dff4b31ba21674f34ff28f6e8bf041966",
-      "bytes": 973278
-    },
-    "917321": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:48:27.592616+09:00",
-      "sha256": "5aeea74bcdd5d5588fa1529f906292080868cfea8253d185d240a69647fa6b7b",
-      "bytes": 181243
-    },
-    "916537": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:48:38.068547+09:00",
-      "sha256": "488f0619ce9f24944806247dce7d4c4e68f46744bde66a815d33b498afe3cc39",
-      "bytes": 162047
-    },
-    "916894": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:48:49.384886+09:00",
-      "sha256": "1166c5eb4e5ac635ffd47822000c3f6b941ac7a5b4aa1204b1f0ad54139b0283",
-      "bytes": 106766
-    },
-    "917185": {
-      "status": "failed",
-      "bid": "10126620",
-      "checked_at": "2026-12-21T06:52:26.453671+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917194": {
-      "status": "failed",
-      "bid": "10126692",
-      "checked_at": "2026-12-21T07:03:11.223462+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "910783": {
-      "status": "failed",
-      "bid": "10112574",
-      "checked_at": "2026-12-21T07:03:39.257960+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "914383": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:49:20.477246+09:00",
-      "sha256": "a596c1595fbc291c88f810d01a0b7a0d6313ac6564496b49b0159a3057619213",
-      "bytes": 908923
-    },
-    "914174": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:49:31.940771+09:00",
-      "sha256": "11cf8e1f4f838102ac0fb1360ab0714fbdc1c6a3ea1373bcf0221f9391a637bb",
-      "bytes": 2747021
-    },
-    "915758": {
-      "status": "failed",
-      "bid": "10123797",
-      "checked_at": "2026-12-21T06:51:58.424274+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917147": {
-      "status": "failed",
-      "bid": "10126556",
-      "checked_at": "2026-12-21T06:43:33.819248+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "915323": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:49:55.040383+09:00",
-      "sha256": "d95b25c85e1dd70d6ad4c0ae4a2286bbac4e9ca9f79c96a2a15f62e87626dcbe",
-      "bytes": 119278
-    },
-    "913964": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:50:05.808061+09:00",
-      "sha256": "b772551e6a02cb4a4b02928e84351b93dccfc3c27398d46eac91569013b6ee08",
-      "bytes": 137334
-    },
-    "913946": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:50:16.596606+09:00",
-      "sha256": "ec007bf9fc5f76dde9fc5c1983bc3cc0c1141777f2c88925c1acf3b39ef12d6d",
-      "bytes": 135483
-    },
-    "914137": {
-      "status": "failed",
-      "bid": "10120582",
-      "checked_at": "2026-12-21T06:51:30.389018+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "911078": {
-      "status": "failed",
-      "bid": "10113207",
-      "checked_at": "2026-12-21T06:51:02.357728+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "915715": {
-      "status": "failed",
-      "bid": "10123730",
-      "checked_at": "2026-12-21T06:47:46.128717+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "916880": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:50:46.986384+09:00",
-      "sha256": "6af7dae31304cc006aa9955dffd8e37272b9ba9e3c14ed53ead4bf573de02ee3",
-      "bytes": 124579
-    },
-    "916888": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:50:57.448769+09:00",
-      "sha256": "dea2a3e4fc27f730eb014bd5b002289a3fb35c89634a312f622f8d2c8c8b5a47",
-      "bytes": 122440
-    },
-    "916893": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:51:07.909911+09:00",
-      "sha256": "444efb974c2b43b6c067d8b58927aeadc6bbb71dc2f2951e20f5b0ac791fe979",
-      "bytes": 127619
-    },
-    "916897": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:51:18.587135+09:00",
-      "sha256": "fe648512f9c0ebb1dec649114915948f4ba5d311dc48357f97ee9a0c4260be8f",
-      "bytes": 129395
-    },
-    "914104": {
-      "status": "failed",
-      "bid": "10120540",
-      "checked_at": "2026-12-21T06:44:29.886371+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "915917": {
-      "status": "failed",
-      "bid": "10124105",
-      "checked_at": "2026-12-21T06:50:34.325895+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "914734": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:51:42.522609+09:00",
-      "sha256": "2e9c7fa55185fc8e5dd450be3dcb0abfd9c4261dc29232c4ae1044da9b3a406d",
-      "bytes": 71784
-    },
-    "913541": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:51:52.778180+09:00",
-      "sha256": "aea46b65df18b85466417887f28aafa15c552768ece53738d47a1a09caa1d216",
-      "bytes": 122442
-    },
-    "913544": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:52:03.519260+09:00",
-      "sha256": "4eae8605bcbb4c530974dbd5f7dc88be20278cbac3f88cc8bc0c0307f68aa0da",
-      "bytes": 125895
-    },
-    "914200": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:52:14.579487+09:00",
-      "sha256": "10c002e62690c660e6816723cd53fe683cb169abc656d3c945c2b73160e4c685",
-      "bytes": 100113
-    },
-    "914212": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:52:25.120167+09:00",
-      "sha256": "5c3b9a8b0b9e47e45d012979d26800767c2a6da8f2e8310983bd79d5938192a1",
-      "bytes": 100283
-    },
-    "914003": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:52:34.976405+09:00",
-      "sha256": "2f803df3a86b8b9d9048cd827892ba7a002e6ced86948a6dcb4b935192696a6c",
-      "bytes": 100110
-    },
-    "914002": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:52:45.300539+09:00",
-      "sha256": "e29f155b715491b790b614fa2230c452c5ff4310cddc0ff97b28aaf3b6118ee1",
-      "bytes": 100091
-    },
-    "914417": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:52:55.553356+09:00",
-      "sha256": "c0f9ac2427456bfce16a0b6fcd791b7b15b60e5036566fcca663d69c44007632",
-      "bytes": 104001
-    },
-    "914430": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:53:05.631975+09:00",
-      "sha256": "4c4b1118da604785a80137c9ab15944db1f79d7ea8611c4945771a098b537b29",
-      "bytes": 105269
-    },
-    "917350": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:53:16.283884+09:00",
-      "sha256": "cc2da84c727a9228f04827127c5fa444b3c124558c186919997b6e50736fd92f",
-      "bytes": 123077
-    },
-    "917246": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:53:27.529984+09:00",
-      "sha256": "3d06bc574dff3a75daf3b13851c0bac67475d69eb1710932ca614186bbb604a8",
-      "bytes": 124651
-    },
-    "916701": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:53:38.221840+09:00",
-      "sha256": "4fb51a9837964fe0fde48a5ed58537b244c15fd9605a5783693b6004aec7971b",
-      "bytes": 97229
-    },
-    "916569": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:53:48.437317+09:00",
-      "sha256": "311167213f730036c279d283a36f24b94c364f79bf8a21b9a019673ab0c9b9bd",
-      "bytes": 92657
-    },
-    "917942": {
-      "status": "failed",
-      "bid": "10128261",
-      "checked_at": "2026-12-21T06:47:18.094411+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917855": {
-      "status": "failed",
-      "bid": "10128149",
-      "checked_at": "2026-12-21T06:45:25.958121+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917380": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:54:11.907692+09:00",
-      "sha256": "352bf7f3b3e8bf3a94f6e2f2bd80278ecdadb6ff9555d301720d3fd8443603f0",
-      "bytes": 99382
-    },
-    "916115": {
-      "status": "failed",
-      "bid": "10124479",
-      "checked_at": "2026-12-21T06:46:22.026542+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "918715": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:54:29.269210+09:00",
-      "sha256": "ff806bd3b976d50c9244b32c5ebbea0bcef9a88b6e91f429496722c35ea9079a",
-      "bytes": 825620
-    },
-    "917544": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:54:39.507491+09:00",
-      "sha256": "6a72e750d1b4f095d7ffca8502ebadb04c0263770193c7c71cb8368de357f169",
-      "bytes": 70439
-    },
-    "917362": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:54:50.007413+09:00",
-      "sha256": "93251342bb387dd9693d886005f7c03564a26799d90aefd59ba0d00583570358",
-      "bytes": 302423
-    },
-    "917283": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:55:00.376804+09:00",
-      "sha256": "f6dadfce58b68c89b4b9fbc75e52878b778104f4e837d1c456ca57d0e7570715",
-      "bytes": 158441
-    },
-    "918201": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:55:09.959766+09:00",
-      "sha256": "5b31df949bae3c7b9498b2b4d1c98a3e95fcace51eeb291bc80b225440d9083c",
-      "bytes": 152608
-    },
-    "918223": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:55:20.799292+09:00",
-      "sha256": "7e9bd0ba8128aeb34a7943e92e04f29f9f4d4c5eb66184b6b57985e991527e5b",
-      "bytes": 152249
-    },
-    "917724": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:55:31.592659+09:00",
-      "sha256": "6eb174138328f90ae3021999fedf2bd61bf1e10bfe22519826df08f75539d2e8",
-      "bytes": 3784981
-    },
-    "917702": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:55:42.442297+09:00",
-      "sha256": "e8b6040d0a53812fe529d8514ba2cadcb3972a99efcbe09b5a3f5a2b3af26c65",
-      "bytes": 97960
-    },
-    "914131": {
-      "status": "failed",
-      "bid": "10120562",
-      "checked_at": "2026-12-21T06:48:14.160687+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "917389": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:55:58.778522+09:00",
-      "sha256": "417e1a07344913ec0dc27311740a2b69bc28b7fe985956ac6ed9f184a7a4febe",
-      "bytes": 91164
-    },
-    "918449": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:56:08.958973+09:00",
-      "sha256": "c40c8544ab30fc6b8aa29ee035729bd367d5f1f54dba666fb00005b713af4b95",
-      "bytes": 228807
-    },
-    "918739": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:56:19.710177+09:00",
-      "sha256": "275adb5bee9784c3f96be95c5770159b406cf2a3a82d43f74104c4af2a2ecdf2",
-      "bytes": 209458
-    },
-    "918642": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:56:30.380783+09:00",
-      "sha256": "bf5eaa627ff70cd065a690a513161a6b1e681226414ff693ac71a0096082f765",
-      "bytes": 70798
-    },
-    "918414": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:56:41.578205+09:00",
-      "sha256": "513388c6a0801098f6eddc5ce8bde489da31562492b1f870fa473ebbe87ad5f0",
-      "bytes": 2812451
-    },
-    "917393": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:56:53.408631+09:00",
-      "sha256": "225ec3f30b973518be21ad42a9447eaf7cbdb865ce43838d8a2d5e065415e716",
-      "bytes": 1290352
-    },
-    "918036": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:57:03.907649+09:00",
-      "sha256": "132ca2e063d2d58c3e20b9b612ea7969cc02f7dfb0ccf74eb047b5fb95349007",
-      "bytes": 3422694
-    },
-    "910432": {
-      "status": "failed",
-      "bid": "10111929",
-      "checked_at": "2026-12-21T07:04:07.291704+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "910819": {
-      "status": "failed",
-      "bid": "10112666",
-      "checked_at": "2026-12-21T07:04:35.323676+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "907309": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:58:54.066577+09:00",
-      "sha256": "1ed729000e72985144f1c5346c95d2630d04150d3e669cd23d67e5360590d618",
-      "bytes": 2906848
-    },
-    "911549": {
-      "status": "failed",
-      "bid": "10114366",
-      "checked_at": "2026-12-21T07:05:03.355802+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "911919": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:59:11.571119+09:00",
-      "sha256": "b675cc3cdf9e93d3de3ed2787f6c532b0b5530a1383ff01ab228b6a6bff554e1",
-      "bytes": 2100352
-    },
-    "911931": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:59:22.264290+09:00",
-      "sha256": "b11f009f651a373f8bc3045305bfb2de514f6d7e8a5e640d8a99ecc33a023823",
-      "bytes": 632720
-    },
-    "908328": {
-      "status": "failed",
-      "bid": "10107449",
-      "checked_at": "2026-12-21T07:05:31.389202+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "912875": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:59:38.765222+09:00",
-      "sha256": "3d6e8851702f849de0e29664a55a2fa40b1434e644821edf5ac136734dcf08fa",
-      "bytes": 102404
-    },
-    "912378": {
-      "status": "failed",
-      "bid": "10116299",
-      "checked_at": "2026-12-21T06:52:54.487122+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "909891": {
-      "status": "saved",
-      "checked_at": "2026-12-13T14:59:56.034634+09:00",
-      "sha256": "1152a36b31bf4e2c28403393566b16a207e4df564c122d1d3790dc3b455ecb66",
-      "bytes": 97888
-    },
-    "911546": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:00:06.157280+09:00",
-      "sha256": "1ae264f52dec612129d1c5b8ccd12b882cb8953b09ab69ecbf90f2217234462e",
-      "bytes": 180531
-    },
-    "911553": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:00:17.168218+09:00",
-      "sha256": "08d2acab2d56fcafade477505c9006c23453f51f238ff218e0116deeb99cc5d8",
-      "bytes": 148555
-    },
-    "911021": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:31:56.751472+09:00",
-      "sha256": "794341c34ba5ea5e5766e9d7e67beb866980479018e26d3d4ba7f998a880db7c",
-      "bytes": 146162
-    },
-    "912269": {
-      "status": "saved",
-      "bid": "10116080",
-      "checked_at": "2026-12-14T15:13:23.542631+09:00",
-      "sha256": "8055661002ad1648f67a4a6136a8be055f73c63a5bb9946a8428bca384508a68",
-      "bytes": 643175
-    },
-    "912277": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:32:39.902357+09:00",
-      "sha256": "b82df364f233ce8f93cbb684cca14e5064de35649ef3cbb54bf44f0602afc9f9",
-      "bytes": 105828
-    },
-    "913248": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:32:56.663662+09:00",
-      "sha256": "42be8771b3b5190c8c2f0b630555641417b37c6118ef079519c4256c9e77630f",
-      "bytes": 9326157
-    },
-    "911569": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:33:12.152600+09:00",
-      "sha256": "1c44b4c8ad8ea738810c9410803557c1e4a26a4b5a6c9ce698c696b83c7e7500",
-      "bytes": 564952
-    },
-    "909569": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:33:28.809042+09:00",
-      "sha256": "e18b5a037b6cada5d72efd0d2f92dc3a2f61a9f4b64a07bb1df0edfc153e5d79",
-      "bytes": 9776970
-    },
-    "912570": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:33:44.043701+09:00",
-      "sha256": "dff1b442725e27a2285a625b83eb32f492dd0fc3a06cf1aafd58a768f553edb7",
-      "bytes": 137112
-    },
-    "912639": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:33:58.241042+09:00",
-      "sha256": "6826341382707b76c05f0e049a02d99effa4ecd1da5af7f9b4ce84b009bc87f6",
-      "bytes": 127862
-    },
-    "913468": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:34:15.241876+09:00",
-      "sha256": "3daa7a900c68174ed63d61d94d93d1ae844e9fec1db9e9b520c92da45d329e81",
-      "bytes": 1527833
-    },
-    "907553": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:34:28.847523+09:00",
-      "sha256": "52db9c71c9c88ce9cbfc8d09340720efd9024d12f9f4c3ee0bd30146ed405c74",
-      "bytes": 610267
-    },
-    "909652": {
-      "status": "saved",
-      "bid": "10110202",
-      "checked_at": "2026-12-14T15:13:33.988163+09:00",
-      "sha256": "9290f33bac96697b53de5e6c76922dbabd68b776f879038ca6b19be6e8280285",
-      "bytes": 92203
-    },
-    "912767": {
-      "status": "saved",
-      "bid": "10117237",
-      "checked_at": "2026-12-14T15:13:45.628570+09:00",
-      "sha256": "ca6852fc91e22565fb1ae2da85d61ef23160a25f9beab1dcd4ef82724913c653",
-      "bytes": 199860
-    },
-    "914433": {
-      "status": "failed",
-      "bid": "10121189",
-      "checked_at": "2026-12-21T06:53:22.520250+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
     "905424": {
       "status": "saved",
       "bid": "10100575",
@@ -855,157 +12,23 @@
       "sha256": "d343778a998e188eb841f563a206cb38aa7a418d5661b90d2e8a6e872dd8ffa8",
       "bytes": 84245
     },
-    "909033": {
+    "907309": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:58:54.066577+09:00",
+      "sha256": "1ed729000e72985144f1c5346c95d2630d04150d3e669cd23d67e5360590d618",
+      "bytes": 2906848
+    },
+    "907553": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:34:28.847523+09:00",
+      "sha256": "52db9c71c9c88ce9cbfc8d09340720efd9024d12f9f4c3ee0bd30146ed405c74",
+      "bytes": 610267
+    },
+    "908328": {
       "status": "failed",
-      "bid": "10108894",
-      "checked_at": "2026-12-21T06:53:50.561204+09:00",
+      "bid": "10107449",
+      "checked_at": "2026-12-21T07:05:31.389202+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "912649": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:37:01.930757+09:00",
-      "sha256": "e33eabefc688d5ddf39c638c08f07a64762604ad3076cd1c94f1dd813402f3f5",
-      "bytes": 89873
-    },
-    "913064": {
-      "status": "saved",
-      "bid": "10118013",
-      "checked_at": "2026-12-14T15:14:33.093697+09:00",
-      "sha256": "7a5037bd875aa61d72a3cc953230175a16f6ba8dfd981dd0f7b5f52b5a6799bf",
-      "bytes": 116569
-    },
-    "912221": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:37:46.181277+09:00",
-      "sha256": "b48fd0df52352d63b5dd3869b95de5fb13c6bfb6f5145e4609a7c16adf5301ff",
-      "bytes": 442050
-    },
-    "910415": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:37:58.250934+09:00",
-      "sha256": "9816a568c987224bf32fdcde225112193665bb27d62cfa5dbdd98c77e0b6e915",
-      "bytes": 141195
-    },
-    "913853": {
-      "status": "failed",
-      "bid": "10119804",
-      "checked_at": "2026-12-21T06:54:18.592839+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "912060": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:38:33.911708+09:00",
-      "sha256": "3f0f13e503d93e4f1e992282fd365a9f32774c2b09165e0cd5bd11fd3d4a7638",
-      "bytes": 128818
-    },
-    "911559": {
-      "status": "saved",
-      "bid": "10114401",
-      "checked_at": "2026-12-14T15:14:56.130380+09:00",
-      "sha256": "6137be503013d8041c6d9445e47f3af708a914915fdc107246fc56c3ab0e425b",
-      "bytes": 144216
-    },
-    "912765": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:39:17.942428+09:00",
-      "sha256": "c801f157a0b4ba6f4c95ffee9903a8db12b7d12a01ca821a1c6d0ba1c1f19c2b",
-      "bytes": 653735
-    },
-    "912231": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:39:31.422882+09:00",
-      "sha256": "527a28baafc3d0438888f4e08e855bd0f86412e80658372fea3cf83a95e49a75",
-      "bytes": 190631
-    },
-    "912232": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:39:48.853221+09:00",
-      "sha256": "8a48a74ac044b5635332a9fdad2eb14b5c6c50f55041aa8512b813b613fff27a",
-      "bytes": 479192
-    },
-    "912264": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:40:02.619316+09:00",
-      "sha256": "52af6d1deff37324bb66f8c545c36c75cb62f3d4b7b63b63d2a8d77b86bfec45",
-      "bytes": 479866
-    },
-    "912861": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:40:27.320059+09:00",
-      "sha256": "72daadbfb33123f78693651240484b06433290d278cd181949bd66d4eaaa1d91",
-      "bytes": 155208
-    },
-    "912886": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:40:39.576117+09:00",
-      "sha256": "8630e2689256d4b9819b7adb3f37defeba5d24aaa147cbb0367c22ff61b2de5e",
-      "bytes": 1861854
-    },
-    "913190": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:41:04.460229+09:00",
-      "sha256": "5573d021c701eb62636f541f1e9d6729c12ec9b86cd51d8ce0340abee2219503",
-      "bytes": 240942
-    },
-    "911509": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:41:17.402319+09:00",
-      "sha256": "753008db99a6d7044a0146c4dd800dc756ceae50fd3c2585a47f1c7ae47044f2",
-      "bytes": 1712845
-    },
-    "912897": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:41:41.744590+09:00",
-      "sha256": "7fe93229c41dcc2f37f5187e1bdc442d9cbaad3ab4e06dd00d74a855e280b820",
-      "bytes": 109881
-    },
-    "912636": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:41:55.149339+09:00",
-      "sha256": "4880b88adbe59dc863c6a06235bdc9cace4af1945bf05f5fb7c0d1c01d3001f0",
-      "bytes": 1924571
-    },
-    "911753": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:42:19.363854+09:00",
-      "sha256": "d0fc761049e187d4f881c6777ed8e2db28d832f814acd3e94747f3d42c3149fc",
-      "bytes": 3572266
-    },
-    "912169": {
-      "status": "failed",
-      "bid": "10115782",
-      "checked_at": "2026-12-21T06:54:46.624623+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "909942": {
-      "status": "failed",
-      "bid": "10110855",
-      "checked_at": "2026-12-21T06:55:14.656054+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "911637": {
-      "status": "failed",
-      "bid": "10114715",
-      "checked_at": "2026-12-21T06:55:42.691927+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "912326": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:43:30.320604+09:00",
-      "sha256": "e5f63ca902f552b436a9741d8085889f7e31624884ba210accf43b191e7864a6",
-      "bytes": 1371796
-    },
-    "908396": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:43:46.287747+09:00",
-      "sha256": "fd110ad1a789e922f9391ee575afe14d7a91af6832e4adba721199b7cf20ec2e",
-      "bytes": 129392
-    },
-    "908405": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:44:01.245066+09:00",
-      "sha256": "ea0f564b4f6c4aa57e9afaf8cf269a64c053fe19817b8f4b6c5b5a973256a306",
-      "bytes": 124570
     },
     "908361": {
       "status": "saved",
@@ -1020,60 +43,17 @@
       "sha256": "92f94d6c82436be4c74a3adec8a85ecf180b70adf243c2fa6730ba83f75ebf65",
       "bytes": 127623
     },
-    "912729": {
+    "908396": {
       "status": "saved",
-      "bid": "10117099",
-      "checked_at": "2026-12-14T15:15:56.721169+09:00",
-      "sha256": "7bb6d9cdc6581148d64cb23bf001f01461909f1f97aea200c779001466d3353a",
-      "bytes": 118358
+      "checked_at": "2026-12-13T15:43:46.287747+09:00",
+      "sha256": "fd110ad1a789e922f9391ee575afe14d7a91af6832e4adba721199b7cf20ec2e",
+      "bytes": 129392
     },
-    "912967": {
+    "908405": {
       "status": "saved",
-      "checked_at": "2026-12-13T15:45:28.711534+09:00",
-      "sha256": "415b0270ab10200d8e5454ff278540d5145a578eed3a5d0229710eaf3ec7d2aa",
-      "bytes": 441299
-    },
-    "910615": {
-      "status": "failed",
-      "bid": "10120647",
-      "checked_at": "2026-12-21T06:56:10.725101+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "910620": {
-      "status": "failed",
-      "bid": "10120649",
-      "checked_at": "2026-12-21T06:56:38.759958+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "910623": {
-      "status": "failed",
-      "bid": "10120650",
-      "checked_at": "2026-12-21T06:57:06.793519+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "913037": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:46:35.020487+09:00",
-      "sha256": "e93f1b1f5224f78f31ee6aa6b12c751a53e0d648ef6a61114169bb2b3624933f",
-      "bytes": 1898655
-    },
-    "912193": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:46:49.055384+09:00",
-      "sha256": "93ac2e9f35ed795d1c0fc8a5be675c8aced4b5768fa7354b2b9f8b4e7e88a8ba",
-      "bytes": 121558
-    },
-    "912203": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:47:05.979850+09:00",
-      "sha256": "7efb7a62c0807713bb556934e2a0d46a89de9c0e9f8b8d060f1d7aa58570f248",
-      "bytes": 121849
-    },
-    "911427": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:47:21.870172+09:00",
-      "sha256": "89c601a1260cfcfc9213398d28eeeafa7d605c535b512c2d9f02012362be2600",
-      "bytes": 2020883
+      "checked_at": "2026-12-13T15:44:01.245066+09:00",
+      "sha256": "ea0f564b4f6c4aa57e9afaf8cf269a64c053fe19817b8f4b6c5b5a973256a306",
+      "bytes": 124570
     },
     "909026": {
       "status": "failed",
@@ -1081,35 +61,30 @@
       "checked_at": "2026-12-21T06:57:34.824878+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "913649": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:48:06.009589+09:00",
-      "sha256": "967fbef3bd7480ab5f790c6663cfa32f6d6580511697565f3cb4d2a27641a01d",
-      "bytes": 187098
+    "909033": {
+      "status": "failed",
+      "bid": "10108894",
+      "checked_at": "2026-12-21T06:53:50.561204+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "914721": {
-      "status": "saved",
-      "checked_at": "2026-12-13T15:48:21.894079+09:00",
-      "sha256": "6b69899ba52cb26c5949482cc31e5e189441f4235d72a47576835e04def6c502",
-      "bytes": 528692
+    "909205": {
+      "status": "failed",
+      "bid": "10109232",
+      "checked_at": "2026-12-21T06:58:58.924974+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "914694": {
+    "909569": {
       "status": "saved",
-      "checked_at": "2026-12-14T00:08:42.961536+09:00",
-      "sha256": "485c36f31e25315fee545e7d61407974fba0a9b7e30d07fc0abc5fb10c796c94",
-      "bytes": 8791044
+      "checked_at": "2026-12-13T15:33:28.809042+09:00",
+      "sha256": "e18b5a037b6cada5d72efd0d2f92dc3a2f61a9f4b64a07bb1df0edfc153e5d79",
+      "bytes": 9776970
     },
-    "914152": {
+    "909652": {
       "status": "saved",
-      "checked_at": "2026-12-14T00:08:54.733943+09:00",
-      "sha256": "f847a5d2a0a89e2e768a51da9245b2c60b798e27dbec16f1246082d996c0407d",
-      "bytes": 173093
-    },
-    "914127": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:09:06.852008+09:00",
-      "sha256": "7aa61580acf79c98594272f2d989ce5784a74bd640446ad5414622d89af9cafe",
-      "bytes": 263488
+      "bid": "10110202",
+      "checked_at": "2026-12-14T15:13:33.988163+09:00",
+      "sha256": "9290f33bac96697b53de5e6c76922dbabd68b776f879038ca6b19be6e8280285",
+      "bytes": 92203
     },
     "909713": {
       "status": "saved",
@@ -1117,77 +92,35 @@
       "sha256": "e6d1899363af67419406a89b8f78eaff484f705eddd244719bb128ee0a792288",
       "bytes": 58537
     },
-    "913563": {
+    "909891": {
       "status": "saved",
-      "checked_at": "2026-12-14T00:09:31.092633+09:00",
-      "sha256": "7771d77989a83c42610862b0507221f4e5e1b6c929b3047e63db362fd1cba22c",
-      "bytes": 203687
+      "checked_at": "2026-12-13T14:59:56.034634+09:00",
+      "sha256": "1152a36b31bf4e2c28403393566b16a207e4df564c122d1d3790dc3b455ecb66",
+      "bytes": 97888
     },
-    "913565": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:09:43.046776+09:00",
-      "sha256": "854c7393f8fd16163e5bdb570db811db08f5b19e366b2297d04fb9b93287fbba",
-      "bytes": 147932
-    },
-    "913179": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:09:55.375440+09:00",
-      "sha256": "7b3b826b2fd3c5a1ffe6a5411069908f95fb6d76883856611c473a6eef280fbf",
-      "bytes": 797773
-    },
-    "913175": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:10:06.917938+09:00",
-      "sha256": "621f440b3837c9f9259df47b8362ca0b4608ca22cf7419ad53373b3fb50137e9",
-      "bytes": 249345
-    },
-    "914027": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:10:18.690367+09:00",
-      "sha256": "bce757254746b40355e7c2f387443338de5a60838dfb008cc8a50d4288f0485e",
-      "bytes": 994221
-    },
-    "914345": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:10:30.477273+09:00",
-      "sha256": "3ed3b33719e668b91e37c97a21187d5611ad9948e508620f3491a6d5dceec899",
-      "bytes": 247143
-    },
-    "914436": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:10:42.159467+09:00",
-      "sha256": "84e0917a5bdc4e258ce0102797374de2881703b9ae5f9dfcd8619e0d1fc6d7ed",
-      "bytes": 131147
-    },
-    "914672": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:10:54.719563+09:00",
-      "sha256": "6bf8d4152c6690c2b2d6b599501611a2e5d79c4b57013215b98c00a46361336b",
-      "bytes": 269950
-    },
-    "913574": {
+    "909942": {
       "status": "failed",
-      "bid": "10119070",
-      "checked_at": "2026-12-21T06:58:02.857482+09:00",
+      "bid": "10110855",
+      "checked_at": "2026-12-21T06:55:14.656054+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "912828": {
+    "910412": {
       "status": "saved",
-      "checked_at": "2026-12-14T00:11:22.204098+09:00",
-      "sha256": "d1ec13c97b537dc46df76d8d67b84aa3ee6e0ee44ec874323a6dda5006e02024",
-      "bytes": 304799
+      "checked_at": "2026-12-14T06:48:13.762931+09:00",
+      "sha256": "dc18a99517c0fd13388e9ed636903cc9226791afa1d3e60677512c958322e6d2",
+      "bytes": 113406
     },
-    "913851": {
+    "910415": {
       "status": "saved",
-      "checked_at": "2026-12-14T00:11:33.896683+09:00",
-      "sha256": "b3f7dd2bb8d6c85a6bd1887bcaf2663c1904dfd63f024693dc55938ae125881a",
-      "bytes": 264024
+      "checked_at": "2026-12-13T15:37:58.250934+09:00",
+      "sha256": "9816a568c987224bf32fdcde225112193665bb27d62cfa5dbdd98c77e0b6e915",
+      "bytes": 141195
     },
-    "913723": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:11:45.858054+09:00",
-      "sha256": "a2d14224a680c8376048ee8e2255e98ca0588e4906812851541657c47d7a214e",
-      "bytes": 85814
+    "910432": {
+      "status": "failed",
+      "bid": "10111929",
+      "checked_at": "2026-12-21T07:04:07.291704+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "910433": {
       "status": "saved",
@@ -1213,228 +146,6 @@
       "sha256": "c3cea89ae5ad72362869348a6d7e265868c89c99750bc83cfa02777e0086d317",
       "bytes": 100533
     },
-    "912532": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:12:44.175509+09:00",
-      "sha256": "923db5019a9a8f52efad51f910fc3d324dbd097cbfb08bb7c9f842a92a40976b",
-      "bytes": 98588
-    },
-    "914824": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:12:56.891649+09:00",
-      "sha256": "3bd4e1f768649a82d93ac11f4674fa5b6a48c5301d07ec57e7d2e6f96a5efdfd",
-      "bytes": 125910
-    },
-    "912680": {
-      "status": "failed",
-      "bid": "10117063",
-      "checked_at": "2026-12-21T06:58:30.890678+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "912068": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:13:22.032370+09:00",
-      "sha256": "b69c5b704f4811b6f77a760a7bda25ce7ee04efdc02efb0079ece0608b289e45",
-      "bytes": 311894
-    },
-    "909205": {
-      "status": "failed",
-      "bid": "10109232",
-      "checked_at": "2026-12-21T06:58:58.924974+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "914741": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:13:47.184299+09:00",
-      "sha256": "172957a61d329e8b5418e5184b97b25ba010dfc34e09cad3fc996c3e4e3d6a7a",
-      "bytes": 582906
-    },
-    "914767": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:13:59.388350+09:00",
-      "sha256": "172957a61d329e8b5418e5184b97b25ba010dfc34e09cad3fc996c3e4e3d6a7a",
-      "bytes": 582906
-    },
-    "914733": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:14:11.773139+09:00",
-      "sha256": "21f6c1dada453a0a8f89a6d11b913feab27886f531cc4a97f0cb59094e1701f4",
-      "bytes": 2443450
-    },
-    "914757": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:14:24.456590+09:00",
-      "sha256": "4804a05e12f0dc382c3bc8447eb12be6ff27ca62cce04b153ba1e626358917a9",
-      "bytes": 244580
-    },
-    "912697": {
-      "status": "failed",
-      "bid": "10117041",
-      "checked_at": "2026-12-21T06:59:26.957690+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "913691": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:14:49.790754+09:00",
-      "sha256": "c192daefba007241a8017545f4f772d0fefe144df1b207bfe24207fa3a8b8f31",
-      "bytes": 915905
-    },
-    "915636": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:15:04.876730+09:00",
-      "sha256": "6f1c6d7b240e0baa49589a6a28296383db727cac612ca486a0624242294ff5a7",
-      "bytes": 562198
-    },
-    "915387": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:15:16.550510+09:00",
-      "sha256": "4077d6aae4f141f16156e204d93d58c965fc96d7352876bbabbcece90c927a1d",
-      "bytes": 123579
-    },
-    "915534": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:15:29.716832+09:00",
-      "sha256": "690a9f5de9c440b32faacd98d069bac58ac9f60fc48b52c9772e29a7b562c3c6",
-      "bytes": 2287489
-    },
-    "914827": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:15:41.725487+09:00",
-      "sha256": "4188d25b77587e3abd4e53b0b10da643b496a24c69db9a5ae6bca217c45e1257",
-      "bytes": 129529
-    },
-    "911449": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:15:55.242720+09:00",
-      "sha256": "faf5e7e3b400e35229df65b04ccb7f76362d0559510352141530d4fab4274dd9",
-      "bytes": 1786109
-    },
-    "914130": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:16:08.047091+09:00",
-      "sha256": "961b0114c5dc65825606a820402ff2d5342762f2a51d2a7858a6330e4176ca1b",
-      "bytes": 1141273
-    },
-    "911620": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:16:20.414394+09:00",
-      "sha256": "3c1c725d2d38716afb04a639296bf7ee9a720511a534a2287d69a98e69a212ed",
-      "bytes": 1290159
-    },
-    "914801": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:16:33.084416+09:00",
-      "sha256": "071b9f0f89339fc6fe4755ebfd4d331d0fb0ff47e818cfb563d3aae31f770e66",
-      "bytes": 4062624
-    },
-    "912492": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:16:45.499923+09:00",
-      "sha256": "703437359017a42f7473376b5b52477d5eaa3305b215094fddc6c2b77236b603",
-      "bytes": 353951
-    },
-    "913153": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:16:57.204834+09:00",
-      "sha256": "348334ae53ea0a48cc2231caf40482c2f19cd4a56b4090ee3044742c2d16fc9b",
-      "bytes": 70447
-    },
-    "915646": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:17:10.988613+09:00",
-      "sha256": "2528bee038e48844f7ce4cf2b8f5dd3633c526b0b978d002c1c5263ba5980abd",
-      "bytes": 2189389
-    },
-    "915038": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:17:23.482248+09:00",
-      "sha256": "89cdf93a82130bbf255d2ae4186029ec0aa800f582bd4d0b1b643dcc2b3f4706",
-      "bytes": 830821
-    },
-    "913951": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:17:35.243655+09:00",
-      "sha256": "78ee99814d412302f840568adc9e3c7f8c647560db96c2025def81357b39c77e",
-      "bytes": 181774
-    },
-    "910875": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:17:47.997368+09:00",
-      "sha256": "0ac6756fabce02887fee200e60ed25646888733966e4ee3c2a8e10688b1c139e",
-      "bytes": 137813
-    },
-    "913032": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:17:59.450828+09:00",
-      "sha256": "456ccc7d99bb40992d11552fbbe6ff23717b22df9845cb13c26ccb234ac60888",
-      "bytes": 243267
-    },
-    "914744": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:18:12.130235+09:00",
-      "sha256": "d774c7a083b61506b79004e9998f629694dac15a6ba4116930b16666feeaf80a",
-      "bytes": 245911
-    },
-    "914505": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:18:24.565227+09:00",
-      "sha256": "e6fa2084d23d9fe80f666e5e2343d00f9259166106b87014a64b43258bba765d",
-      "bytes": 7137214
-    },
-    "913952": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:18:36.290813+09:00",
-      "sha256": "3fc56e237ad9565d3a0165343a9c7a4d871eae28db962eabf7a4e6d0b01abaab",
-      "bytes": 238476
-    },
-    "914413": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:18:48.194572+09:00",
-      "sha256": "8afc04584cc2950efcf997ea8966d36edee259e91a3c65a4e476c6b9671d8509",
-      "bytes": 384867
-    },
-    "914425": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:19:00.530064+09:00",
-      "sha256": "4e2b0774abf8cd500a9c16c333c4b32cf20fa60f079d68f0130f903311918304",
-      "bytes": 123541
-    },
-    "916433": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:19:12.476871+09:00",
-      "sha256": "228185b0e478c0aa3d0aa24ca29de3cc0df01752069dc90116440c0de80e86d6",
-      "bytes": 112472
-    },
-    "913948": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:19:24.417691+09:00",
-      "sha256": "32c527cfa6a7bdd0243ebfa76f0a7d48a5121a738a341528d92f54d0b3feb8c1",
-      "bytes": 191617
-    },
-    "914487": {
-      "status": "failed",
-      "bid": "10121319",
-      "checked_at": "2026-12-21T06:59:54.989300+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "915504": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:19:50.340418+09:00",
-      "sha256": "2d3dcea5eafdb382a8d7b2b16c306c80982101533f1c0e0425fe6862bf38cc1c",
-      "bytes": 175143
-    },
-    "915889": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:20:01.958177+09:00",
-      "sha256": "7bd3946b2c6fb8af49c0a3b85f1e5b396feba767fce9f9ea3a3b696077226e93",
-      "bytes": 212920
-    },
-    "915764": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:20:14.007328+09:00",
-      "sha256": "762eb7c1e6411eccbaca2b2d1d8752a5fe55da2d8c6e8d2317607a3183594755",
-      "bytes": 834479
-    },
     "910465": {
       "status": "saved",
       "checked_at": "2026-12-14T00:20:25.989367+09:00",
@@ -1453,161 +164,35 @@
       "sha256": "c106b9be3607218f3743bd9e7704a28d0eb483a6240208a712608825e21d6d25",
       "bytes": 104191
     },
-    "912195": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:21:01.511511+09:00",
-      "sha256": "d949619d40947021f0323b38f73f8f7044489c283fa814e6e6aa22883e6747e7",
-      "bytes": 143819
-    },
-    "915281": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:21:13.857838+09:00",
-      "sha256": "efd621cf952db2c67fd019549f71f7b316097557e8b8f873fd9bdb8f7b5b30b9",
-      "bytes": 85575
-    },
-    "915302": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:21:25.746659+09:00",
-      "sha256": "306b7cc6df59a0ff79f6b5acb081a8877505c75f02641c4d690f970b25597ba8",
-      "bytes": 804741
-    },
-    "915063": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:21:38.408857+09:00",
-      "sha256": "4b86572cb3a568f2082e4e62551143686acae74ccb1303e07b5d5dd1d0736307",
-      "bytes": 2400989
-    },
-    "911625": {
+    "910615": {
       "status": "failed",
-      "bid": "10114634",
-      "checked_at": "2026-12-21T07:00:23.021885+09:00",
+      "bid": "10120647",
+      "checked_at": "2026-12-21T06:56:10.725101+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "914992": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:22:04.296258+09:00",
-      "sha256": "14a464a894121b0833da9155dc8b06c8d4eeeca9d820ae99e4e234c5ad437a2e",
-      "bytes": 223372
-    },
-    "914986": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:22:16.052305+09:00",
-      "sha256": "f9b48aa93cae4b8a9b5314be31b7a4fd9c73543e327eff410149a88710db75bd",
-      "bytes": 289771
-    },
-    "915653": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:22:27.763534+09:00",
-      "sha256": "a77c58069e38ed2b1f1c0526fcf0dec0b4ed7d7978b3419a8104116afc5580bb",
-      "bytes": 162952
-    },
-    "916014": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:22:39.437550+09:00",
-      "sha256": "483dc61dac8b2f058c1ce156c7549f59c7489b859569b5f76f6926f986c1d28e",
-      "bytes": 209191
-    },
-    "912194": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:22:51.018471+09:00",
-      "sha256": "accd40dc9432d507707922851d72ec79485e1effdf7c67dd84d716f37c127006",
-      "bytes": 121262
-    },
-    "916250": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:23:03.320031+09:00",
-      "sha256": "ecdb014f117c1eb9c72e6e827d27947c103f73c1a5321e2f9fe8f0a4d4377a08",
-      "bytes": 2508477
-    },
-    "916207": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:23:16.909354+09:00",
-      "sha256": "1177b61495fdf75cd73928fa16be5007d92c5812cf10227deea5aca35c9c248a",
-      "bytes": 7876156
-    },
-    "915037": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:23:28.495778+09:00",
-      "sha256": "316642258261cd3727023f14afd15d2e51693824a0f7c383fdd8e0df0482014b",
-      "bytes": 65743
-    },
-    "915881": {
+    "910620": {
       "status": "failed",
-      "bid": "10124043",
-      "checked_at": "2026-12-21T07:00:51.052960+09:00",
+      "bid": "10120649",
+      "checked_at": "2026-12-21T06:56:38.759958+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "915129": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:23:53.812940+09:00",
-      "sha256": "47d73c4051835030708419c460d30977bcc9671c6d036091d63df95e7af9ce36",
-      "bytes": 303156
+    "910623": {
+      "status": "failed",
+      "bid": "10120650",
+      "checked_at": "2026-12-21T06:57:06.793519+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "913679": {
+    "910686": {
       "status": "saved",
-      "checked_at": "2026-12-14T00:24:05.344506+09:00",
-      "sha256": "de065bcb46a77d5ecfd995e54a3e1d5e4c28baba3d18ec1891315e16e03e6f95",
-      "bytes": 74327
+      "checked_at": "2026-12-14T06:46:14.460922+09:00",
+      "sha256": "0f2e26a4bb164f0ee53e0988dbef8ad41eb1e861819efe99ef85beaf8cb3ecdd",
+      "bytes": 685469
     },
-    "913442": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:24:17.212241+09:00",
-      "sha256": "cad6c48c9d1c1b82ddf2eef81ad8fd6973543f694561c53c80d6523cc6a58c9e",
-      "bytes": 85413
-    },
-    "913278": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:24:28.816100+09:00",
-      "sha256": "5761953d9f7b048ec96dd3df53ec60fa0c23d754a35512367ad0b32eceb1dd23",
-      "bytes": 937227
-    },
-    "916737": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:24:45.028955+09:00",
-      "sha256": "2baab0de59fb78ebeb9b843361ebfd0c78f42f3be91b7306bb8cad87ee53caef",
-      "bytes": 390863
-    },
-    "916702": {
-      "status": "saved",
-      "checked_at": "2026-12-14T00:24:56.595491+09:00",
-      "sha256": "52292a6487575acc65cdb4079231fdf49a9b8d397bd1f2a76556329fbfcccdbd",
-      "bytes": 116869
-    },
-    "916521": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:40:35.159798+09:00",
-      "sha256": "0ea386002a5e7c3b63e5a945d6057e89358e3cf289e531b2cded9eb94e895477",
-      "bytes": 106733
-    },
-    "916536": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:40:46.826608+09:00",
-      "sha256": "2089a49c31176a0f039f76d792ceba942e7ecb29732ab952154b9155bc9331f6",
-      "bytes": 240155
-    },
-    "915921": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:40:59.035645+09:00",
-      "sha256": "3dd98eb47e6c5cccce33ecbac9f4af73e54bf60aabed13980c4811d5ec57db0e",
-      "bytes": 3442942
-    },
-    "916272": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:41:10.836089+09:00",
-      "sha256": "7b89c049a9f25c1a369e30df004ec86fc73b44c3c65688a4f9e6ec5562226fa1",
-      "bytes": 2083195
-    },
-    "915589": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:41:23.448417+09:00",
-      "sha256": "2cf0af1a769503786e0c3a6d47b53761c0750f1f770cfbe903755f9458541240",
-      "bytes": 136092
-    },
-    "916563": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:41:35.789747+09:00",
-      "sha256": "1ff9bb78cef777748beab898d896999ff1d44acabd4ac4c338de370692c48cc6",
-      "bytes": 260709
+    "910687": {
+      "status": "failed",
+      "bid": "10112438",
+      "checked_at": "2026-12-21T06:50:06.292935+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "910763": {
       "status": "failed",
@@ -1615,23 +200,41 @@
       "checked_at": "2026-12-21T07:01:19.088827+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "915540": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:42:00.676046+09:00",
-      "sha256": "f1b98c23f4bbe1c539fcd2bcc97150085d00cf7ad9987a01867557e30f6430e8",
-      "bytes": 191452
+    "910783": {
+      "status": "failed",
+      "bid": "10112574",
+      "checked_at": "2026-12-21T07:03:39.257960+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "915004": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:42:13.563315+09:00",
-      "sha256": "f8affc4c6ced12aa380b14be612e08707f8b69382bf3e250057c04fc20532ba6",
-      "bytes": 7990818
+    "910819": {
+      "status": "failed",
+      "bid": "10112666",
+      "checked_at": "2026-12-21T07:04:35.323676+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "915777": {
+    "910875": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:42:26.119270+09:00",
-      "sha256": "0a57de7826aa2da8428600dc842374cabf29d36004d40c55d328621f5aa48a87",
-      "bytes": 148660
+      "checked_at": "2026-12-14T00:17:47.997368+09:00",
+      "sha256": "0ac6756fabce02887fee200e60ed25646888733966e4ee3c2a8e10688b1c139e",
+      "bytes": 137813
+    },
+    "910877": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:00.936731+09:00",
+      "sha256": "fa5d1c7c6b58288696ecf1eeb7801372786987026f3d4e4188d6e631e820be81",
+      "bytes": 131044
+    },
+    "911021": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:31:56.751472+09:00",
+      "sha256": "794341c34ba5ea5e5766e9d7e67beb866980479018e26d3d4ba7f998a880db7c",
+      "bytes": 146162
+    },
+    "911078": {
+      "status": "failed",
+      "bid": "10113207",
+      "checked_at": "2026-12-21T06:51:02.357728+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "911150": {
       "status": "saved",
@@ -1645,47 +248,78 @@
       "sha256": "98a560c4be18da69a5a3289f20921e0da2fde434050a8b3faadca84abe0d2444",
       "bytes": 139936
     },
-    "910877": {
+    "911427": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:43:00.936731+09:00",
-      "sha256": "fa5d1c7c6b58288696ecf1eeb7801372786987026f3d4e4188d6e631e820be81",
-      "bytes": 131044
+      "checked_at": "2026-12-13T15:47:21.870172+09:00",
+      "sha256": "89c601a1260cfcfc9213398d28eeeafa7d605c535b512c2d9f02012362be2600",
+      "bytes": 2020883
     },
-    "916962": {
+    "911449": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:43:13.272688+09:00",
-      "sha256": "26ca99213f8123771e6a8521e05625148a414cbb3701d8392a95a8a9e1317791",
-      "bytes": 164848
+      "checked_at": "2026-12-14T00:15:55.242720+09:00",
+      "sha256": "faf5e7e3b400e35229df65b04ccb7f76362d0559510352141530d4fab4274dd9",
+      "bytes": 1786109
     },
-    "915435": {
+    "911456": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:43:25.291359+09:00",
-      "sha256": "2c3800e4558d39a4e8a6002597b879ea5a9efd7227b8a2e53c7fc3a3e1dfd255",
-      "bytes": 107323
+      "checked_at": "2026-12-14T06:47:49.544767+09:00",
+      "sha256": "079a5d54ccc333f33dbafd3b5963c5fbf59bcdd97980d13bba005915a8b8991e",
+      "bytes": 103010
     },
-    "916978": {
+    "911509": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:43:36.904224+09:00",
-      "sha256": "64d99bc24bbd33ee77dd305c8869e29ff589aa74481c0f031d83ba300ab840a2",
-      "bytes": 260225
+      "checked_at": "2026-12-13T15:41:17.402319+09:00",
+      "sha256": "753008db99a6d7044a0146c4dd800dc756ceae50fd3c2585a47f1c7ae47044f2",
+      "bytes": 1712845
     },
-    "917171": {
+    "911546": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:43:48.421697+09:00",
-      "sha256": "03a6cdb859ec1dca86be3719fb0545f550dcced0a0b477397fa8891d50474a32",
-      "bytes": 178994
+      "checked_at": "2026-12-13T15:00:06.157280+09:00",
+      "sha256": "1ae264f52dec612129d1c5b8ccd12b882cb8953b09ab69ecbf90f2217234462e",
+      "bytes": 180531
     },
-    "915942": {
-      "status": "saved",
-      "checked_at": "2026-12-14T06:44:00.531934+09:00",
-      "sha256": "bad74472964eec9693d29ec26ce0e8d882306dfa92c47caf37a375f8c0a9c71d",
-      "bytes": 1725120
+    "911549": {
+      "status": "failed",
+      "bid": "10114366",
+      "checked_at": "2026-12-21T07:05:03.355802+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "916043": {
+    "911553": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:44:13.665759+09:00",
-      "sha256": "1208fa052b1a9de9e69a4261295c9faa8a74e75f07d871b94a237320f7552a6b",
-      "bytes": 2552415
+      "checked_at": "2026-12-13T15:00:17.168218+09:00",
+      "sha256": "08d2acab2d56fcafade477505c9006c23453f51f238ff218e0116deeb99cc5d8",
+      "bytes": 148555
+    },
+    "911559": {
+      "status": "saved",
+      "bid": "10114401",
+      "checked_at": "2026-12-14T15:14:56.130380+09:00",
+      "sha256": "6137be503013d8041c6d9445e47f3af708a914915fdc107246fc56c3ab0e425b",
+      "bytes": 144216
+    },
+    "911569": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:33:12.152600+09:00",
+      "sha256": "1c44b4c8ad8ea738810c9410803557c1e4a26a4b5a6c9ce698c696b83c7e7500",
+      "bytes": 564952
+    },
+    "911620": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:16:20.414394+09:00",
+      "sha256": "3c1c725d2d38716afb04a639296bf7ee9a720511a534a2287d69a98e69a212ed",
+      "bytes": 1290159
+    },
+    "911625": {
+      "status": "failed",
+      "bid": "10114634",
+      "checked_at": "2026-12-21T07:00:23.021885+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "911637": {
+      "status": "failed",
+      "bid": "10114715",
+      "checked_at": "2026-12-21T06:55:42.691927+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "911649": {
       "status": "failed",
@@ -1693,11 +327,230 @@
       "checked_at": "2026-12-21T07:01:47.121062+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "916082": {
+    "911753": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:44:38.656953+09:00",
-      "sha256": "198d6d49f2677c722022288396d7a8077b02331878178097c0606505d86e525f",
-      "bytes": 136638
+      "checked_at": "2026-12-13T15:42:19.363854+09:00",
+      "sha256": "d0fc761049e187d4f881c6777ed8e2db28d832f814acd3e94747f3d42c3149fc",
+      "bytes": 3572266
+    },
+    "911919": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:59:11.571119+09:00",
+      "sha256": "b675cc3cdf9e93d3de3ed2787f6c532b0b5530a1383ff01ab228b6a6bff554e1",
+      "bytes": 2100352
+    },
+    "911931": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:59:22.264290+09:00",
+      "sha256": "b11f009f651a373f8bc3045305bfb2de514f6d7e8a5e640d8a99ecc33a023823",
+      "bytes": 632720
+    },
+    "912060": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:38:33.911708+09:00",
+      "sha256": "3f0f13e503d93e4f1e992282fd365a9f32774c2b09165e0cd5bd11fd3d4a7638",
+      "bytes": 128818
+    },
+    "912068": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:13:22.032370+09:00",
+      "sha256": "b69c5b704f4811b6f77a760a7bda25ce7ee04efdc02efb0079ece0608b289e45",
+      "bytes": 311894
+    },
+    "912169": {
+      "status": "failed",
+      "bid": "10115782",
+      "checked_at": "2026-12-21T06:54:46.624623+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "912193": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:46:49.055384+09:00",
+      "sha256": "93ac2e9f35ed795d1c0fc8a5be675c8aced4b5768fa7354b2b9f8b4e7e88a8ba",
+      "bytes": 121558
+    },
+    "912194": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:22:51.018471+09:00",
+      "sha256": "accd40dc9432d507707922851d72ec79485e1effdf7c67dd84d716f37c127006",
+      "bytes": 121262
+    },
+    "912195": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:21:01.511511+09:00",
+      "sha256": "d949619d40947021f0323b38f73f8f7044489c283fa814e6e6aa22883e6747e7",
+      "bytes": 143819
+    },
+    "912203": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:47:05.979850+09:00",
+      "sha256": "7efb7a62c0807713bb556934e2a0d46a89de9c0e9f8b8d060f1d7aa58570f248",
+      "bytes": 121849
+    },
+    "912221": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:37:46.181277+09:00",
+      "sha256": "b48fd0df52352d63b5dd3869b95de5fb13c6bfb6f5145e4609a7c16adf5301ff",
+      "bytes": 442050
+    },
+    "912231": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:39:31.422882+09:00",
+      "sha256": "527a28baafc3d0438888f4e08e855bd0f86412e80658372fea3cf83a95e49a75",
+      "bytes": 190631
+    },
+    "912232": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:39:48.853221+09:00",
+      "sha256": "8a48a74ac044b5635332a9fdad2eb14b5c6c50f55041aa8512b813b613fff27a",
+      "bytes": 479192
+    },
+    "912264": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:40:02.619316+09:00",
+      "sha256": "52af6d1deff37324bb66f8c545c36c75cb62f3d4b7b63b63d2a8d77b86bfec45",
+      "bytes": 479866
+    },
+    "912269": {
+      "status": "saved",
+      "bid": "10116080",
+      "checked_at": "2026-12-14T15:13:23.542631+09:00",
+      "sha256": "8055661002ad1648f67a4a6136a8be055f73c63a5bb9946a8428bca384508a68",
+      "bytes": 643175
+    },
+    "912277": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:32:39.902357+09:00",
+      "sha256": "b82df364f233ce8f93cbb684cca14e5064de35649ef3cbb54bf44f0602afc9f9",
+      "bytes": 105828
+    },
+    "912284": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:46:38.053745+09:00",
+      "sha256": "a4c6451ea37750d35af623afa300d9107668df63afcc32367b15b3eae16567f9",
+      "bytes": 545435
+    },
+    "912308": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:46:26.137586+09:00",
+      "sha256": "0a70f41b5005970ac0c55b85552dfdf5e679ecb1506cc7be41e0a8e4caa0d81f",
+      "bytes": 87753
+    },
+    "912326": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:43:30.320604+09:00",
+      "sha256": "e5f63ca902f552b436a9741d8085889f7e31624884ba210accf43b191e7864a6",
+      "bytes": 1371796
+    },
+    "912378": {
+      "status": "failed",
+      "bid": "10116299",
+      "checked_at": "2026-12-21T06:52:54.487122+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "912492": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:16:45.499923+09:00",
+      "sha256": "703437359017a42f7473376b5b52477d5eaa3305b215094fddc6c2b77236b603",
+      "bytes": 353951
+    },
+    "912532": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:12:44.175509+09:00",
+      "sha256": "923db5019a9a8f52efad51f910fc3d324dbd097cbfb08bb7c9f842a92a40976b",
+      "bytes": 98588
+    },
+    "912570": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:33:44.043701+09:00",
+      "sha256": "dff1b442725e27a2285a625b83eb32f492dd0fc3a06cf1aafd58a768f553edb7",
+      "bytes": 137112
+    },
+    "912636": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:41:55.149339+09:00",
+      "sha256": "4880b88adbe59dc863c6a06235bdc9cace4af1945bf05f5fb7c0d1c01d3001f0",
+      "bytes": 1924571
+    },
+    "912639": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:33:58.241042+09:00",
+      "sha256": "6826341382707b76c05f0e049a02d99effa4ecd1da5af7f9b4ce84b009bc87f6",
+      "bytes": 127862
+    },
+    "912649": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:37:01.930757+09:00",
+      "sha256": "e33eabefc688d5ddf39c638c08f07a64762604ad3076cd1c94f1dd813402f3f5",
+      "bytes": 89873
+    },
+    "912680": {
+      "status": "failed",
+      "bid": "10117063",
+      "checked_at": "2026-12-21T06:58:30.890678+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "912697": {
+      "status": "failed",
+      "bid": "10117041",
+      "checked_at": "2026-12-21T06:59:26.957690+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "912729": {
+      "status": "saved",
+      "bid": "10117099",
+      "checked_at": "2026-12-14T15:15:56.721169+09:00",
+      "sha256": "7bb6d9cdc6581148d64cb23bf001f01461909f1f97aea200c779001466d3353a",
+      "bytes": 118358
+    },
+    "912765": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:39:17.942428+09:00",
+      "sha256": "c801f157a0b4ba6f4c95ffee9903a8db12b7d12a01ca821a1c6d0ba1c1f19c2b",
+      "bytes": 653735
+    },
+    "912767": {
+      "status": "saved",
+      "bid": "10117237",
+      "checked_at": "2026-12-14T15:13:45.628570+09:00",
+      "sha256": "ca6852fc91e22565fb1ae2da85d61ef23160a25f9beab1dcd4ef82724913c653",
+      "bytes": 199860
+    },
+    "912828": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:11:22.204098+09:00",
+      "sha256": "d1ec13c97b537dc46df76d8d67b84aa3ee6e0ee44ec874323a6dda5006e02024",
+      "bytes": 304799
+    },
+    "912861": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:40:27.320059+09:00",
+      "sha256": "72daadbfb33123f78693651240484b06433290d278cd181949bd66d4eaaa1d91",
+      "bytes": 155208
+    },
+    "912875": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:59:38.765222+09:00",
+      "sha256": "3d6e8851702f849de0e29664a55a2fa40b1434e644821edf5ac136734dcf08fa",
+      "bytes": 102404
+    },
+    "912886": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:40:39.576117+09:00",
+      "sha256": "8630e2689256d4b9819b7adb3f37defeba5d24aaa147cbb0367c22ff61b2de5e",
+      "bytes": 1861854
+    },
+    "912897": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:41:41.744590+09:00",
+      "sha256": "7fe93229c41dcc2f37f5187e1bdc442d9cbaad3ab4e06dd00d74a855e280b820",
+      "bytes": 109881
+    },
+    "912967": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:45:28.711534+09:00",
+      "sha256": "415b0270ab10200d8e5454ff278540d5145a578eed3a5d0229710eaf3ec7d2aa",
+      "bytes": 441299
     },
     "913030": {
       "status": "saved",
@@ -1705,11 +558,108 @@
       "sha256": "f26dcde753ee04bd46de9adecb9fed13c6df84127494144f1d71d6e17f3db7cf",
       "bytes": 872774
     },
-    "917002": {
+    "913032": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:45:02.551029+09:00",
-      "sha256": "ba729b06589c4977aea431ff9d0777f44ee18a73c2f611110f24c7865435001b",
-      "bytes": 135892
+      "checked_at": "2026-12-14T00:17:59.450828+09:00",
+      "sha256": "456ccc7d99bb40992d11552fbbe6ff23717b22df9845cb13c26ccb234ac60888",
+      "bytes": 243267
+    },
+    "913037": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:46:35.020487+09:00",
+      "sha256": "e93f1b1f5224f78f31ee6aa6b12c751a53e0d648ef6a61114169bb2b3624933f",
+      "bytes": 1898655
+    },
+    "913064": {
+      "status": "saved",
+      "bid": "10118013",
+      "checked_at": "2026-12-14T15:14:33.093697+09:00",
+      "sha256": "7a5037bd875aa61d72a3cc953230175a16f6ba8dfd981dd0f7b5f52b5a6799bf",
+      "bytes": 116569
+    },
+    "913153": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:16:57.204834+09:00",
+      "sha256": "348334ae53ea0a48cc2231caf40482c2f19cd4a56b4090ee3044742c2d16fc9b",
+      "bytes": 70447
+    },
+    "913175": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:10:06.917938+09:00",
+      "sha256": "621f440b3837c9f9259df47b8362ca0b4608ca22cf7419ad53373b3fb50137e9",
+      "bytes": 249345
+    },
+    "913179": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:09:55.375440+09:00",
+      "sha256": "7b3b826b2fd3c5a1ffe6a5411069908f95fb6d76883856611c473a6eef280fbf",
+      "bytes": 797773
+    },
+    "913190": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:41:04.460229+09:00",
+      "sha256": "5573d021c701eb62636f541f1e9d6729c12ec9b86cd51d8ce0340abee2219503",
+      "bytes": 240942
+    },
+    "913248": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:32:56.663662+09:00",
+      "sha256": "42be8771b3b5190c8c2f0b630555641417b37c6118ef079519c4256c9e77630f",
+      "bytes": 9326157
+    },
+    "913278": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:24:28.816100+09:00",
+      "sha256": "5761953d9f7b048ec96dd3df53ec60fa0c23d754a35512367ad0b32eceb1dd23",
+      "bytes": 937227
+    },
+    "913442": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:24:17.212241+09:00",
+      "sha256": "cad6c48c9d1c1b82ddf2eef81ad8fd6973543f694561c53c80d6523cc6a58c9e",
+      "bytes": 85413
+    },
+    "913468": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:34:15.241876+09:00",
+      "sha256": "3daa7a900c68174ed63d61d94d93d1ae844e9fec1db9e9b520c92da45d329e81",
+      "bytes": 1527833
+    },
+    "913541": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:51:52.778180+09:00",
+      "sha256": "aea46b65df18b85466417887f28aafa15c552768ece53738d47a1a09caa1d216",
+      "bytes": 122442
+    },
+    "913544": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:52:03.519260+09:00",
+      "sha256": "4eae8605bcbb4c530974dbd5f7dc88be20278cbac3f88cc8bc0c0307f68aa0da",
+      "bytes": 125895
+    },
+    "913563": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:09:31.092633+09:00",
+      "sha256": "7771d77989a83c42610862b0507221f4e5e1b6c929b3047e63db362fd1cba22c",
+      "bytes": 203687
+    },
+    "913565": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:09:43.046776+09:00",
+      "sha256": "854c7393f8fd16163e5bdb570db811db08f5b19e366b2297d04fb9b93287fbba",
+      "bytes": 147932
+    },
+    "913574": {
+      "status": "failed",
+      "bid": "10119070",
+      "checked_at": "2026-12-21T06:58:02.857482+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "913649": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:48:06.009589+09:00",
+      "sha256": "967fbef3bd7480ab5f790c6663cfa32f6d6580511697565f3cb4d2a27641a01d",
+      "bytes": 187098
     },
     "913659": {
       "status": "saved",
@@ -1717,17 +667,384 @@
       "sha256": "c9c1d6d4089aff8fd7f6c62a464b4cfea134dde8b34142551d9ce50d769cd88d",
       "bytes": 657145
     },
+    "913679": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:24:05.344506+09:00",
+      "sha256": "de065bcb46a77d5ecfd995e54a3e1d5e4c28baba3d18ec1891315e16e03e6f95",
+      "bytes": 74327
+    },
+    "913691": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:14:49.790754+09:00",
+      "sha256": "c192daefba007241a8017545f4f772d0fefe144df1b207bfe24207fa3a8b8f31",
+      "bytes": 915905
+    },
+    "913723": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:11:45.858054+09:00",
+      "sha256": "a2d14224a680c8376048ee8e2255e98ca0588e4906812851541657c47d7a214e",
+      "bytes": 85814
+    },
+    "913851": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:11:33.896683+09:00",
+      "sha256": "b3f7dd2bb8d6c85a6bd1887bcaf2663c1904dfd63f024693dc55938ae125881a",
+      "bytes": 264024
+    },
+    "913853": {
+      "status": "failed",
+      "bid": "10119804",
+      "checked_at": "2026-12-21T06:54:18.592839+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "913945": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:27.080037+09:00",
+      "sha256": "15811d828ef16da3b5bbcf32983125ed0f47388ea18821eac80dc10b2a4ff1bf",
+      "bytes": 1025835
+    },
+    "913946": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:50:16.596606+09:00",
+      "sha256": "ec007bf9fc5f76dde9fc5c1983bc3cc0c1141777f2c88925c1acf3b39ef12d6d",
+      "bytes": 135483
+    },
+    "913948": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:19:24.417691+09:00",
+      "sha256": "32c527cfa6a7bdd0243ebfa76f0a7d48a5121a738a341528d92f54d0b3feb8c1",
+      "bytes": 191617
+    },
+    "913951": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:17:35.243655+09:00",
+      "sha256": "78ee99814d412302f840568adc9e3c7f8c647560db96c2025def81357b39c77e",
+      "bytes": 181774
+    },
+    "913952": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:18:36.290813+09:00",
+      "sha256": "3fc56e237ad9565d3a0165343a9c7a4d871eae28db962eabf7a4e6d0b01abaab",
+      "bytes": 238476
+    },
+    "913964": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:50:05.808061+09:00",
+      "sha256": "b772551e6a02cb4a4b02928e84351b93dccfc3c27398d46eac91569013b6ee08",
+      "bytes": 137334
+    },
+    "914002": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:52:45.300539+09:00",
+      "sha256": "e29f155b715491b790b614fa2230c452c5ff4310cddc0ff97b28aaf3b6118ee1",
+      "bytes": 100091
+    },
+    "914003": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:52:34.976405+09:00",
+      "sha256": "2f803df3a86b8b9d9048cd827892ba7a002e6ced86948a6dcb4b935192696a6c",
+      "bytes": 100110
+    },
+    "914027": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:10:18.690367+09:00",
+      "sha256": "bce757254746b40355e7c2f387443338de5a60838dfb008cc8a50d4288f0485e",
+      "bytes": 994221
+    },
+    "914104": {
+      "status": "failed",
+      "bid": "10120540",
+      "checked_at": "2026-12-21T06:44:29.886371+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "914127": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:09:06.852008+09:00",
+      "sha256": "7aa61580acf79c98594272f2d989ce5784a74bd640446ad5414622d89af9cafe",
+      "bytes": 263488
+    },
+    "914130": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:16:08.047091+09:00",
+      "sha256": "961b0114c5dc65825606a820402ff2d5342762f2a51d2a7858a6330e4176ca1b",
+      "bytes": 1141273
+    },
+    "914131": {
+      "status": "failed",
+      "bid": "10120562",
+      "checked_at": "2026-12-21T06:48:14.160687+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "914137": {
+      "status": "failed",
+      "bid": "10120582",
+      "checked_at": "2026-12-21T06:51:30.389018+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "914152": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:08:54.733943+09:00",
+      "sha256": "f847a5d2a0a89e2e768a51da9245b2c60b798e27dbec16f1246082d996c0407d",
+      "bytes": 173093
+    },
+    "914174": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:49:31.940771+09:00",
+      "sha256": "11cf8e1f4f838102ac0fb1360ab0714fbdc1c6a3ea1373bcf0221f9391a637bb",
+      "bytes": 2747021
+    },
+    "914200": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:52:14.579487+09:00",
+      "sha256": "10c002e62690c660e6816723cd53fe683cb169abc656d3c945c2b73160e4c685",
+      "bytes": 100113
+    },
+    "914212": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:52:25.120167+09:00",
+      "sha256": "5c3b9a8b0b9e47e45d012979d26800767c2a6da8f2e8310983bd79d5938192a1",
+      "bytes": 100283
+    },
+    "914345": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:10:30.477273+09:00",
+      "sha256": "3ed3b33719e668b91e37c97a21187d5611ad9948e508620f3491a6d5dceec899",
+      "bytes": 247143
+    },
+    "914383": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:49:20.477246+09:00",
+      "sha256": "a596c1595fbc291c88f810d01a0b7a0d6313ac6564496b49b0159a3057619213",
+      "bytes": 908923
+    },
+    "914413": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:18:48.194572+09:00",
+      "sha256": "8afc04584cc2950efcf997ea8966d36edee259e91a3c65a4e476c6b9671d8509",
+      "bytes": 384867
+    },
+    "914417": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:52:55.553356+09:00",
+      "sha256": "c0f9ac2427456bfce16a0b6fcd791b7b15b60e5036566fcca663d69c44007632",
+      "bytes": 104001
+    },
+    "914425": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:19:00.530064+09:00",
+      "sha256": "4e2b0774abf8cd500a9c16c333c4b32cf20fa60f079d68f0130f903311918304",
+      "bytes": 123541
+    },
+    "914430": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:53:05.631975+09:00",
+      "sha256": "4c4b1118da604785a80137c9ab15944db1f79d7ea8611c4945771a098b537b29",
+      "bytes": 105269
+    },
+    "914433": {
+      "status": "failed",
+      "bid": "10121189",
+      "checked_at": "2026-12-21T06:53:22.520250+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "914436": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:10:42.159467+09:00",
+      "sha256": "84e0917a5bdc4e258ce0102797374de2881703b9ae5f9dfcd8619e0d1fc6d7ed",
+      "bytes": 131147
+    },
+    "914487": {
+      "status": "failed",
+      "bid": "10121319",
+      "checked_at": "2026-12-21T06:59:54.989300+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "914505": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:18:24.565227+09:00",
+      "sha256": "e6fa2084d23d9fe80f666e5e2343d00f9259166106b87014a64b43258bba765d",
+      "bytes": 7137214
+    },
+    "914672": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:10:54.719563+09:00",
+      "sha256": "6bf8d4152c6690c2b2d6b599501611a2e5d79c4b57013215b98c00a46361336b",
+      "bytes": 269950
+    },
+    "914676": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:00.954757+09:00",
+      "sha256": "1405b7e25573e6d91ab8eb00962d8f4dfaedfcf707a9df6926c792e8fff53a89",
+      "bytes": 97695
+    },
+    "914694": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:08:42.961536+09:00",
+      "sha256": "485c36f31e25315fee545e7d61407974fba0a9b7e30d07fc0abc5fb10c796c94",
+      "bytes": 8791044
+    },
+    "914721": {
+      "status": "saved",
+      "checked_at": "2026-12-13T15:48:21.894079+09:00",
+      "sha256": "6b69899ba52cb26c5949482cc31e5e189441f4235d72a47576835e04def6c502",
+      "bytes": 528692
+    },
+    "914733": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:14:11.773139+09:00",
+      "sha256": "21f6c1dada453a0a8f89a6d11b913feab27886f531cc4a97f0cb59094e1701f4",
+      "bytes": 2443450
+    },
+    "914734": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:51:42.522609+09:00",
+      "sha256": "2e9c7fa55185fc8e5dd450be3dcb0abfd9c4261dc29232c4ae1044da9b3a406d",
+      "bytes": 71784
+    },
+    "914741": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:13:47.184299+09:00",
+      "sha256": "172957a61d329e8b5418e5184b97b25ba010dfc34e09cad3fc996c3e4e3d6a7a",
+      "bytes": 582906
+    },
+    "914744": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:18:12.130235+09:00",
+      "sha256": "d774c7a083b61506b79004e9998f629694dac15a6ba4116930b16666feeaf80a",
+      "bytes": 245911
+    },
+    "914757": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:14:24.456590+09:00",
+      "sha256": "4804a05e12f0dc382c3bc8447eb12be6ff27ca62cce04b153ba1e626358917a9",
+      "bytes": 244580
+    },
+    "914767": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:13:59.388350+09:00",
+      "sha256": "172957a61d329e8b5418e5184b97b25ba010dfc34e09cad3fc996c3e4e3d6a7a",
+      "bytes": 582906
+    },
+    "914801": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:16:33.084416+09:00",
+      "sha256": "071b9f0f89339fc6fe4755ebfd4d331d0fb0ff47e818cfb563d3aae31f770e66",
+      "bytes": 4062624
+    },
+    "914824": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:12:56.891649+09:00",
+      "sha256": "3bd4e1f768649a82d93ac11f4674fa5b6a48c5301d07ec57e7d2e6f96a5efdfd",
+      "bytes": 125910
+    },
+    "914827": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:15:41.725487+09:00",
+      "sha256": "4188d25b77587e3abd4e53b0b10da643b496a24c69db9a5ae6bca217c45e1257",
+      "bytes": 129529
+    },
+    "914986": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:22:16.052305+09:00",
+      "sha256": "f9b48aa93cae4b8a9b5314be31b7a4fd9c73543e327eff410149a88710db75bd",
+      "bytes": 289771
+    },
+    "914992": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:22:04.296258+09:00",
+      "sha256": "14a464a894121b0833da9155dc8b06c8d4eeeca9d820ae99e4e234c5ad437a2e",
+      "bytes": 223372
+    },
+    "915004": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:13.563315+09:00",
+      "sha256": "f8affc4c6ced12aa380b14be612e08707f8b69382bf3e250057c04fc20532ba6",
+      "bytes": 7990818
+    },
+    "915037": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:23:28.495778+09:00",
+      "sha256": "316642258261cd3727023f14afd15d2e51693824a0f7c383fdd8e0df0482014b",
+      "bytes": 65743
+    },
+    "915038": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:17:23.482248+09:00",
+      "sha256": "89cdf93a82130bbf255d2ae4186029ec0aa800f582bd4d0b1b643dcc2b3f4706",
+      "bytes": 830821
+    },
+    "915063": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:21:38.408857+09:00",
+      "sha256": "4b86572cb3a568f2082e4e62551143686acae74ccb1303e07b5d5dd1d0736307",
+      "bytes": 2400989
+    },
+    "915129": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:23:53.812940+09:00",
+      "sha256": "47d73c4051835030708419c460d30977bcc9671c6d036091d63df95e7af9ce36",
+      "bytes": 303156
+    },
+    "915179": {
+      "status": "saved",
+      "bid": "10122787",
+      "checked_at": "2026-12-14T23:12:43.617246+09:00",
+      "sha256": "d3096c0776d6cd8a6775335d7f04e7eab1f7f13f23887b42195fcf5d61c2a8e8",
+      "bytes": 100753
+    },
+    "915281": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:21:13.857838+09:00",
+      "sha256": "efd621cf952db2c67fd019549f71f7b316097557e8b8f873fd9bdb8f7b5b30b9",
+      "bytes": 85575
+    },
+    "915302": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:21:25.746659+09:00",
+      "sha256": "306b7cc6df59a0ff79f6b5acb081a8877505c75f02641c4d690f970b25597ba8",
+      "bytes": 804741
+    },
+    "915323": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:49:55.040383+09:00",
+      "sha256": "d95b25c85e1dd70d6ad4c0ae4a2286bbac4e9ca9f79c96a2a15f62e87626dcbe",
+      "bytes": 119278
+    },
+    "915387": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:15:16.550510+09:00",
+      "sha256": "4077d6aae4f141f16156e204d93d58c965fc96d7352876bbabbcece90c927a1d",
+      "bytes": 123579
+    },
+    "915435": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:25.291359+09:00",
+      "sha256": "2c3800e4558d39a4e8a6002597b879ea5a9efd7227b8a2e53c7fc3a3e1dfd255",
+      "bytes": 107323
+    },
+    "915504": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:19:50.340418+09:00",
+      "sha256": "2d3dcea5eafdb382a8d7b2b16c306c80982101533f1c0e0425fe6862bf38cc1c",
+      "bytes": 175143
+    },
+    "915534": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:15:29.716832+09:00",
+      "sha256": "690a9f5de9c440b32faacd98d069bac58ac9f60fc48b52c9772e29a7b562c3c6",
+      "bytes": 2287489
+    },
     "915539": {
       "status": "saved",
       "checked_at": "2026-12-14T06:45:26.084898+09:00",
       "sha256": "cc6bb3ee84ec7f56ac510d8686138626ebb4667a24ea6946eb74724aa2241794",
       "bytes": 126019
     },
-    "916428": {
+    "915540": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:45:37.369733+09:00",
-      "sha256": "da8237fba29c00c6dac380ead0c8399f5e7d37f4ed5d82f2e450074359e6b2f3",
-      "bytes": 127699
+      "checked_at": "2026-12-14T06:42:00.676046+09:00",
+      "sha256": "f1b98c23f4bbe1c539fcd2bcc97150085d00cf7ad9987a01867557e30f6430e8",
+      "bytes": 191452
     },
     "915547": {
       "status": "saved",
@@ -1741,23 +1058,197 @@
       "checked_at": "2026-12-21T07:02:15.155792+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "910686": {
+    "915589": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:46:14.460922+09:00",
-      "sha256": "0f2e26a4bb164f0ee53e0988dbef8ad41eb1e861819efe99ef85beaf8cb3ecdd",
-      "bytes": 685469
+      "checked_at": "2026-12-14T06:41:23.448417+09:00",
+      "sha256": "2cf0af1a769503786e0c3a6d47b53761c0750f1f770cfbe903755f9458541240",
+      "bytes": 136092
     },
-    "912308": {
+    "915636": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:46:26.137586+09:00",
-      "sha256": "0a70f41b5005970ac0c55b85552dfdf5e679ecb1506cc7be41e0a8e4caa0d81f",
-      "bytes": 87753
+      "checked_at": "2026-12-14T00:15:04.876730+09:00",
+      "sha256": "6f1c6d7b240e0baa49589a6a28296383db727cac612ca486a0624242294ff5a7",
+      "bytes": 562198
     },
-    "912284": {
+    "915646": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:46:38.053745+09:00",
-      "sha256": "a4c6451ea37750d35af623afa300d9107668df63afcc32367b15b3eae16567f9",
-      "bytes": 545435
+      "checked_at": "2026-12-14T00:17:10.988613+09:00",
+      "sha256": "2528bee038e48844f7ce4cf2b8f5dd3633c526b0b978d002c1c5263ba5980abd",
+      "bytes": 2189389
+    },
+    "915653": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:22:27.763534+09:00",
+      "sha256": "a77c58069e38ed2b1f1c0526fcf0dec0b4ed7d7978b3419a8104116afc5580bb",
+      "bytes": 162952
+    },
+    "915715": {
+      "status": "failed",
+      "bid": "10123730",
+      "checked_at": "2026-12-21T06:47:46.128717+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "915758": {
+      "status": "failed",
+      "bid": "10123797",
+      "checked_at": "2026-12-21T06:51:58.424274+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "915764": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:20:14.007328+09:00",
+      "sha256": "762eb7c1e6411eccbaca2b2d1d8752a5fe55da2d8c6e8d2317607a3183594755",
+      "bytes": 834479
+    },
+    "915777": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:42:26.119270+09:00",
+      "sha256": "0a57de7826aa2da8428600dc842374cabf29d36004d40c55d328621f5aa48a87",
+      "bytes": 148660
+    },
+    "915872": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:50:13.328199+09:00",
+      "sha256": "0d67d5dec8242a5eb26b75cb0c0e13ef525a4def76f10435dd4554c1d727903c",
+      "bytes": 163807
+    },
+    "915881": {
+      "status": "failed",
+      "bid": "10124043",
+      "checked_at": "2026-12-21T07:00:51.052960+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "915889": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:20:01.958177+09:00",
+      "sha256": "7bd3946b2c6fb8af49c0a3b85f1e5b396feba767fce9f9ea3a3b696077226e93",
+      "bytes": 212920
+    },
+    "915911": {
+      "status": "failed",
+      "bid": "10124084",
+      "checked_at": "2026-12-21T07:02:43.188511+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "915917": {
+      "status": "failed",
+      "bid": "10124105",
+      "checked_at": "2026-12-21T06:50:34.325895+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "915921": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:40:59.035645+09:00",
+      "sha256": "3dd98eb47e6c5cccce33ecbac9f4af73e54bf60aabed13980c4811d5ec57db0e",
+      "bytes": 3442942
+    },
+    "915942": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:00.531934+09:00",
+      "sha256": "bad74472964eec9693d29ec26ce0e8d882306dfa92c47caf37a375f8c0a9c71d",
+      "bytes": 1725120
+    },
+    "915987": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:08.484806+09:00",
+      "sha256": "e98c9823b70d36dfe0f963c8bba9d929eb7eeb33ba60bee978c74ec23bd127a9",
+      "bytes": 2352169
+    },
+    "916014": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:22:39.437550+09:00",
+      "sha256": "483dc61dac8b2f058c1ce156c7549f59c7489b859569b5f76f6926f986c1d28e",
+      "bytes": 209191
+    },
+    "916043": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:13.665759+09:00",
+      "sha256": "1208fa052b1a9de9e69a4261295c9faa8a74e75f07d871b94a237320f7552a6b",
+      "bytes": 2552415
+    },
+    "916082": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:44:38.656953+09:00",
+      "sha256": "198d6d49f2677c722022288396d7a8077b02331878178097c0606505d86e525f",
+      "bytes": 136638
+    },
+    "916092": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:15.499159+09:00",
+      "sha256": "99a843ec4b68ffe8bd5fdbec46547a4f9133ca8b9ae79f2143b1163553def9e2",
+      "bytes": 1988797
+    },
+    "916095": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:14.432611+09:00",
+      "sha256": "a97e8d63cde0c2b9a59859853f98e3f5506adbdd5f1687b2f13eb1048e845b5b",
+      "bytes": 838388
+    },
+    "916115": {
+      "status": "failed",
+      "bid": "10124479",
+      "checked_at": "2026-12-21T06:46:22.026542+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "916207": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:23:16.909354+09:00",
+      "sha256": "1177b61495fdf75cd73928fa16be5007d92c5812cf10227deea5aca35c9c248a",
+      "bytes": 7876156
+    },
+    "916250": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:23:03.320031+09:00",
+      "sha256": "ecdb014f117c1eb9c72e6e827d27947c103f73c1a5321e2f9fe8f0a4d4377a08",
+      "bytes": 2508477
+    },
+    "916272": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:41:10.836089+09:00",
+      "sha256": "7b89c049a9f25c1a369e30df004ec86fc73b44c3c65688a4f9e6ec5562226fa1",
+      "bytes": 2083195
+    },
+    "916326": {
+      "status": "failed",
+      "bid": "10124875",
+      "checked_at": "2026-12-21T06:44:57.920007+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "916358": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:15:01.192748+09:00",
+      "sha256": "f7092a8cee2fc65a5f935953fd6886fc28559dfe1419ac02b52f968437d13621",
+      "bytes": 284750
+    },
+    "916381": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:15:10.851448+09:00",
+      "sha256": "07c09ac1944121f3ae18a942a1e90ad8e7099f60ea5d5e5e04aa26c2ccff5d7c",
+      "bytes": 247875
+    },
+    "916384": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:15:21.361784+09:00",
+      "sha256": "d40966531936178d3b7f37f9a722c117da47859ef24f3bae5c31df0d5248fbda",
+      "bytes": 611639
+    },
+    "916428": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:37.369733+09:00",
+      "sha256": "da8237fba29c00c6dac380ead0c8399f5e7d37f4ed5d82f2e450074359e6b2f3",
+      "bytes": 127699
+    },
+    "916433": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:19:12.476871+09:00",
+      "sha256": "228185b0e478c0aa3d0aa24ca29de3cc0df01752069dc90116440c0de80e86d6",
+      "bytes": 112472
+    },
+    "916447": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:16:31.480768+09:00",
+      "sha256": "decd74a118f6cfe6fb6616d9750a047b93a2994438e62861a91e747e4eedafe1",
+      "bytes": 146913
     },
     "916499": {
       "status": "saved",
@@ -1771,17 +1262,41 @@
       "sha256": "175feca95e7fcf95b4ed08c75ca3fbb7eb8c2c5dbf4ea6208de811655311e81a",
       "bytes": 135124
     },
-    "916095": {
+    "916521": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:47:14.432611+09:00",
-      "sha256": "a97e8d63cde0c2b9a59859853f98e3f5506adbdd5f1687b2f13eb1048e845b5b",
-      "bytes": 838388
+      "checked_at": "2026-12-14T06:40:35.159798+09:00",
+      "sha256": "0ea386002a5e7c3b63e5a945d6057e89358e3cf289e531b2cded9eb94e895477",
+      "bytes": 106733
     },
-    "917432": {
+    "916536": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:47:26.139953+09:00",
-      "sha256": "70f76b786bc72ddf7c320b50086e966d05b8aad603211731bfb6e9b9468fb2fa",
-      "bytes": 222394
+      "checked_at": "2026-12-14T06:40:46.826608+09:00",
+      "sha256": "2089a49c31176a0f039f76d792ceba942e7ecb29732ab952154b9155bc9331f6",
+      "bytes": 240155
+    },
+    "916537": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:48:38.068547+09:00",
+      "sha256": "488f0619ce9f24944806247dce7d4c4e68f46744bde66a815d33b498afe3cc39",
+      "bytes": 162047
+    },
+    "916563": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:41:35.789747+09:00",
+      "sha256": "1ff9bb78cef777748beab898d896999ff1d44acabd4ac4c338de370692c48cc6",
+      "bytes": 260709
+    },
+    "916568": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:01.581249+09:00",
+      "sha256": "b6a12c31d76b29f1338bf2986b805daee571a5fd658bbda03f1f80172bb1d50b",
+      "bytes": 117896
+    },
+    "916569": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:53:48.437317+09:00",
+      "sha256": "311167213f730036c279d283a36f24b94c364f79bf8a21b9a019673ab0c9b9bd",
+      "bytes": 92657
     },
     "916656": {
       "status": "saved",
@@ -1789,29 +1304,41 @@
       "sha256": "7c342fc0cd09cbbd35990b1e83c0b2d36cad1b7ab3cf0b7cdeda404d954a4764",
       "bytes": 177302
     },
-    "911456": {
+    "916677": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:47:49.544767+09:00",
-      "sha256": "079a5d54ccc333f33dbafd3b5963c5fbf59bcdd97980d13bba005915a8b8991e",
-      "bytes": 103010
+      "checked_at": "2026-12-13T14:18:14.310812+09:00",
+      "sha256": "a60479dfe3e5aa3071a2c23931861098355dfbf75fa27d1d6bc2bccf63014138",
+      "bytes": 142482
     },
-    "914676": {
+    "916701": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:48:00.954757+09:00",
-      "sha256": "1405b7e25573e6d91ab8eb00962d8f4dfaedfcf707a9df6926c792e8fff53a89",
-      "bytes": 97695
+      "checked_at": "2026-12-13T14:53:38.221840+09:00",
+      "sha256": "4fb51a9837964fe0fde48a5ed58537b244c15fd9605a5783693b6004aec7971b",
+      "bytes": 97229
     },
-    "910412": {
+    "916702": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:48:13.762931+09:00",
-      "sha256": "dc18a99517c0fd13388e9ed636903cc9226791afa1d3e60677512c958322e6d2",
-      "bytes": 113406
+      "checked_at": "2026-12-14T00:24:56.595491+09:00",
+      "sha256": "52292a6487575acc65cdb4079231fdf49a9b8d397bd1f2a76556329fbfcccdbd",
+      "bytes": 116869
     },
-    "917284": {
+    "916716": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:48:26.576034+09:00",
-      "sha256": "7c79cb61060ac916070fa22f5a83b32f172dea367993abcadfadde870e6d04f6",
-      "bytes": 2210574
+      "checked_at": "2026-12-13T14:19:38.382796+09:00",
+      "sha256": "25ab06a3f76345836a3fd3cfc62d2a34f75307241188f8c83752ce127478a655",
+      "bytes": 3354555
+    },
+    "916719": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:19:06.640734+09:00",
+      "sha256": "c6d66b60bed2e7f7e285e1191ae9920ebbd7de792a5a47039ea1216b1fb77437",
+      "bytes": 68191
+    },
+    "916737": {
+      "status": "saved",
+      "checked_at": "2026-12-14T00:24:45.028955+09:00",
+      "sha256": "2baab0de59fb78ebeb9b843361ebfd0c78f42f3be91b7306bb8cad87ee53caef",
+      "bytes": 390863
     },
     "916752": {
       "status": "saved",
@@ -1825,29 +1352,41 @@
       "sha256": "385a21c5950fc613d3fb1a0e3fa73b21976e4ab020db635c8a717ff6a3863d53",
       "bytes": 628773
     },
-    "916568": {
+    "916855": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:49:01.581249+09:00",
-      "sha256": "b6a12c31d76b29f1338bf2986b805daee571a5fd658bbda03f1f80172bb1d50b",
-      "bytes": 117896
+      "checked_at": "2026-12-13T14:15:44.798892+09:00",
+      "sha256": "d6b130347773555de0e17234ddd0e7883a6d6e893e67b9ec4c3f2b6746ed15fc",
+      "bytes": 139202
     },
-    "915911": {
-      "status": "failed",
-      "bid": "10124084",
-      "checked_at": "2026-12-21T07:02:43.188511+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "913945": {
+    "916880": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:49:27.080037+09:00",
-      "sha256": "15811d828ef16da3b5bbcf32983125ed0f47388ea18821eac80dc10b2a4ff1bf",
-      "bytes": 1025835
+      "checked_at": "2026-12-13T14:50:46.986384+09:00",
+      "sha256": "6af7dae31304cc006aa9955dffd8e37272b9ba9e3c14ed53ead4bf573de02ee3",
+      "bytes": 124579
     },
-    "917040": {
+    "916888": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:49:38.539807+09:00",
-      "sha256": "28f652fe26f3fea75153f8e527a4c622dce277737691d5406fdccbf2f4a7bad3",
-      "bytes": 86457
+      "checked_at": "2026-12-13T14:50:57.448769+09:00",
+      "sha256": "dea2a3e4fc27f730eb014bd5b002289a3fb35c89634a312f622f8d2c8c8b5a47",
+      "bytes": 122440
+    },
+    "916893": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:51:07.909911+09:00",
+      "sha256": "444efb974c2b43b6c067d8b58927aeadc6bbb71dc2f2951e20f5b0ac791fe979",
+      "bytes": 127619
+    },
+    "916894": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:48:49.384886+09:00",
+      "sha256": "1166c5eb4e5ac635ffd47822000c3f6b941ac7a5b4aa1204b1f0ad54139b0283",
+      "bytes": 106766
+    },
+    "916897": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:51:18.587135+09:00",
+      "sha256": "fe648512f9c0ebb1dec649114915948f4ba5d311dc48357f97ee9a0c4260be8f",
+      "bytes": 129395
     },
     "916928": {
       "status": "saved",
@@ -1855,17 +1394,299 @@
       "sha256": "c158165bbe706a6d91c918aec69c8479fb775ec91f081f79b18864ac58b7fcdc",
       "bytes": 779236
     },
+    "916934": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:18.913221+09:00",
+      "sha256": "f80f42359c79aaff3d2d6c863f9f19759c35edf0cb9d02f148a86fcf238ae85b",
+      "bytes": 86189
+    },
+    "916962": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:13.272688+09:00",
+      "sha256": "26ca99213f8123771e6a8521e05625148a414cbb3701d8392a95a8a9e1317791",
+      "bytes": 164848
+    },
+    "916978": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:36.904224+09:00",
+      "sha256": "64d99bc24bbd33ee77dd305c8869e29ff589aa74481c0f031d83ba300ab840a2",
+      "bytes": 260225
+    },
+    "916979": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:06:57.085180+09:00",
+      "sha256": "e36fdff51b2815dcc4a6c4a6f0adf775cdcb93884e6929e2194162cb5d7eb069",
+      "bytes": 79906
+    },
+    "916999": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:14:49.994371+09:00",
+      "sha256": "f24a37cb250bfaa3695ccd3a75a7dfcc411c5cf94c3854d46c37c1a7ae681a59",
+      "bytes": 87339
+    },
+    "917002": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:45:02.551029+09:00",
+      "sha256": "ba729b06589c4977aea431ff9d0777f44ee18a73c2f611110f24c7865435001b",
+      "bytes": 135892
+    },
+    "917022": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:16:43.089583+09:00",
+      "sha256": "a61f0e131f26e3aeb277f9ea2cdcf8b62863b099aa33ecfe8c6a9920eec25675",
+      "bytes": 849564
+    },
+    "917040": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:49:38.539807+09:00",
+      "sha256": "28f652fe26f3fea75153f8e527a4c622dce277737691d5406fdccbf2f4a7bad3",
+      "bytes": 86457
+    },
+    "917113": {
+      "status": "failed",
+      "bid": "10126503",
+      "checked_at": "2026-12-21T06:49:38.259880+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917116": {
+      "status": "failed",
+      "bid": "10126521",
+      "checked_at": "2026-12-21T06:49:10.226672+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917139": {
+      "status": "failed",
+      "bid": "10126527",
+      "checked_at": "2026-12-21T06:48:42.192926+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917147": {
+      "status": "failed",
+      "bid": "10126556",
+      "checked_at": "2026-12-21T06:43:33.819248+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917171": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:43:48.421697+09:00",
+      "sha256": "03a6cdb859ec1dca86be3719fb0545f550dcced0a0b477397fa8891d50474a32",
+      "bytes": 178994
+    },
+    "917185": {
+      "status": "failed",
+      "bid": "10126620",
+      "checked_at": "2026-12-21T06:52:26.453671+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917187": {
+      "status": "failed",
+      "bid": "10126626",
+      "checked_at": "2026-12-21T06:44:01.854300+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917194": {
+      "status": "failed",
+      "bid": "10126692",
+      "checked_at": "2026-12-21T07:03:11.223462+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917246": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:53:27.529984+09:00",
+      "sha256": "3d06bc574dff3a75daf3b13851c0bac67475d69eb1710932ca614186bbb604a8",
+      "bytes": 124651
+    },
+    "917259": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:16:54.501681+09:00",
+      "sha256": "429cf78a9d3dc3d5e0895a431d1692c91ffa1cf1e38169b76792c5a54d3c3ed7",
+      "bytes": 1811033
+    },
+    "917283": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:55:00.376804+09:00",
+      "sha256": "f6dadfce58b68c89b4b9fbc75e52878b778104f4e837d1c456ca57d0e7570715",
+      "bytes": 158441
+    },
+    "917284": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:48:26.576034+09:00",
+      "sha256": "7c79cb61060ac916070fa22f5a83b32f172dea367993abcadfadde870e6d04f6",
+      "bytes": 2210574
+    },
     "917303": {
       "status": "saved",
       "checked_at": "2026-12-14T06:50:01.753881+09:00",
       "sha256": "36fdb107dc5cc2f8b3a2e772139893530f3be44ecbd36912d4bdcd1fb9c6646f",
       "bytes": 120623
     },
-    "915872": {
+    "917321": {
       "status": "saved",
-      "checked_at": "2026-12-14T06:50:13.328199+09:00",
-      "sha256": "0d67d5dec8242a5eb26b75cb0c0e13ef525a4def76f10435dd4554c1d727903c",
-      "bytes": 163807
+      "checked_at": "2026-12-13T14:48:27.592616+09:00",
+      "sha256": "5aeea74bcdd5d5588fa1529f906292080868cfea8253d185d240a69647fa6b7b",
+      "bytes": 181243
+    },
+    "917337": {
+      "status": "failed",
+      "bid": "10126980",
+      "checked_at": "2026-12-21T06:45:53.994472+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917350": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:53:16.283884+09:00",
+      "sha256": "cc2da84c727a9228f04827127c5fa444b3c124558c186919997b6e50736fd92f",
+      "bytes": 123077
+    },
+    "917362": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:54:50.007413+09:00",
+      "sha256": "93251342bb387dd9693d886005f7c03564a26799d90aefd59ba0d00583570358",
+      "bytes": 302423
+    },
+    "917380": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:54:11.907692+09:00",
+      "sha256": "352bf7f3b3e8bf3a94f6e2f2bd80278ecdadb6ff9555d301720d3fd8443603f0",
+      "bytes": 99382
+    },
+    "917389": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:55:58.778522+09:00",
+      "sha256": "417e1a07344913ec0dc27311740a2b69bc28b7fe985956ac6ed9f184a7a4febe",
+      "bytes": 91164
+    },
+    "917392": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:19:48.719291+09:00",
+      "sha256": "126929c858dc513de26aa154e8d9c94c22497a5e326b276a4a3cc029ffcc2708",
+      "bytes": 100457
+    },
+    "917393": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:56:53.408631+09:00",
+      "sha256": "225ec3f30b973518be21ad42a9447eaf7cbdb865ce43838d8a2d5e065415e716",
+      "bytes": 1290352
+    },
+    "917395": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:22:08.704489+09:00",
+      "sha256": "17fa28f26cf2ce9de5cce077a6049f9dff4b31ba21674f34ff28f6e8bf041966",
+      "bytes": 973278
+    },
+    "917432": {
+      "status": "saved",
+      "checked_at": "2026-12-14T06:47:26.139953+09:00",
+      "sha256": "70f76b786bc72ddf7c320b50086e966d05b8aad603211731bfb6e9b9468fb2fa",
+      "bytes": 222394
+    },
+    "917469": {
+      "status": "failed",
+      "bid": "10127220",
+      "checked_at": "2026-12-21T06:41:13.643020+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917493": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:31.214687+09:00",
+      "sha256": "ccb5f7406d114504fb2fea1a05b979716a9ef76bf8ca0d692ec50d1e0f0f0c10",
+      "bytes": 1896192
+    },
+    "917544": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:54:39.507491+09:00",
+      "sha256": "6a72e750d1b4f095d7ffca8502ebadb04c0263770193c7c71cb8368de357f169",
+      "bytes": 70439
+    },
+    "917615": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:20:41.201542+09:00",
+      "sha256": "b02e573a22cff6d6e060b7680b087cc14194b0531ea88647f3bd882c0cc589bf",
+      "bytes": 4790035
+    },
+    "917688": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:20:20.532535+09:00",
+      "sha256": "d3200074c291fe479acec91973a82fcd9f316e0ca7e3490e4e057a3a62f00700",
+      "bytes": 1258917
+    },
+    "917702": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:55:42.442297+09:00",
+      "sha256": "e8b6040d0a53812fe529d8514ba2cadcb3972a99efcbe09b5a3f5a2b3af26c65",
+      "bytes": 97960
+    },
+    "917724": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:55:31.592659+09:00",
+      "sha256": "6eb174138328f90ae3021999fedf2bd61bf1e10bfe22519826df08f75539d2e8",
+      "bytes": 3784981
+    },
+    "917727": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:20:52.665774+09:00",
+      "sha256": "3f843c2770c376efca1cb26ce8e063bbcc2ca2d5495434ca46eed20c84718387",
+      "bytes": 266961
+    },
+    "917732": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:21:03.928639+09:00",
+      "sha256": "73f15d8596c5031782ca35f625e836a5690bbce23cf226c993f08496188a070d",
+      "bytes": 222173
+    },
+    "917748": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:21:38.791599+09:00",
+      "sha256": "0a1ec814573f261ecc6d45901ecc5f32eb0cf915809375bb11a5ccdda4cc82ae",
+      "bytes": 1123843
+    },
+    "917782": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:21:50.240364+09:00",
+      "sha256": "81d3c3b342a69a2a2a699effe7472dc06d01b172f5e61492679fbfb378ed4eb3",
+      "bytes": 1260701
+    },
+    "917784": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:21:27.787059+09:00",
+      "sha256": "20bf6e29dd4259b7eceef2c72e2aed132f77a394cdfc5d9d04dc12dab26dd370",
+      "bytes": 3183044
+    },
+    "917813": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:20:10.072857+09:00",
+      "sha256": "08c8d4f822ee65355ffdf11d77cb3b7e71948a8773c3ad5b1dfe68907f43938c",
+      "bytes": 406271
+    },
+    "917821": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:19:59.764621+09:00",
+      "sha256": "ac59b5af50181fc6a85bb2db60afcf159a365243cb10acc9289f9ef8356d0c2d",
+      "bytes": 174851
+    },
+    "917855": {
+      "status": "failed",
+      "bid": "10128149",
+      "checked_at": "2026-12-21T06:45:25.958121+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "917874": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:26.159861+09:00",
+      "sha256": "3cf4e01a628acd45a26fb6f4a85defb5da5867758ed8c7b1afec9efff578a82e",
+      "bytes": 417420
+    },
+    "917876": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:36.897736+09:00",
+      "sha256": "533d9fc827b9259710c8338acaa6c0157f33cc6c6f28e7683ecc50e1e5bc801c",
+      "bytes": 1202605
+    },
+    "917897": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:21:14.884203+09:00",
+      "sha256": "9deb0b8b4e5b665e2776662fa4d75f526114d0eb2e380c9599258a834d1bb0f5",
+      "bytes": 610060
     },
     "917935": {
       "status": "saved",
@@ -1873,6 +1694,12 @@
       "checked_at": "2026-12-14T23:10:30.053261+09:00",
       "sha256": "7d7be6f49e2fd75ed06635d201cd8c24b1d18d3c056aea18df1fd5c34c945dbf",
       "bytes": 137924
+    },
+    "917942": {
+      "status": "failed",
+      "bid": "10128261",
+      "checked_at": "2026-12-21T06:47:18.094411+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917987": {
       "status": "saved",
@@ -1888,12 +1715,185 @@
       "sha256": "b15294e3a3d1e2f99718af3d0af6008642934c106080a985bc74309c5b3d9f67",
       "bytes": 110268
     },
-    "919270": {
+    "918036": {
       "status": "saved",
-      "bid": "10131072",
-      "checked_at": "2026-12-14T23:11:06.263103+09:00",
-      "sha256": "1ab75ecc84d6533fe9c2b433b053b76d1d87715dc8965186898348e35b009eeb",
-      "bytes": 2539772
+      "checked_at": "2026-12-13T14:57:03.907649+09:00",
+      "sha256": "132ca2e063d2d58c3e20b9b612ea7969cc02f7dfb0ccf74eb047b5fb95349007",
+      "bytes": 3422694
+    },
+    "918201": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:55:09.959766+09:00",
+      "sha256": "5b31df949bae3c7b9498b2b4d1c98a3e95fcace51eeb291bc80b225440d9083c",
+      "bytes": 152608
+    },
+    "918223": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:55:20.799292+09:00",
+      "sha256": "7e9bd0ba8128aeb34a7943e92e04f29f9f4d4c5eb66184b6b57985e991527e5b",
+      "bytes": 152249
+    },
+    "918258": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:14:31.467039+09:00",
+      "sha256": "07a6f985d2768261ae689c91aff6445feb0c5a0bcfb08036472cda40d8aaf0d0",
+      "bytes": 513090
+    },
+    "918271": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:14:21.180684+09:00",
+      "sha256": "23cca5845424937d6b4b1bfdc3a1788fce510f314feee1b8ea2b4629fa02e02a",
+      "bytes": 6997387
+    },
+    "918288": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:18:25.177194+09:00",
+      "sha256": "6a01cc22a6ac33d1ecb371c1b3def5ee379259c7653f860ce1d453e890fc97a9",
+      "bytes": 320607
+    },
+    "918289": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:18:35.969423+09:00",
+      "sha256": "1ed087aa6caaf5a276c9f81af4389998e921d2a93b25c515bfe0ae2772728c32",
+      "bytes": 206120
+    },
+    "918314": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:42.118838+09:00",
+      "sha256": "3708b37589781253285f616f051fc5ad8ab182d266ec1d5836ccc1438afe258c",
+      "bytes": 172368
+    },
+    "918332": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:07:53.445720+09:00",
+      "sha256": "5341bd43868c347a06feb61eb741ddb53b2affbc05720f83f92d46d3e0f92d9d",
+      "bytes": 181425
+    },
+    "918373": {
+      "status": "failed",
+      "bid": "10129170",
+      "checked_at": "2026-12-21T06:42:37.744155+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "918414": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:56:41.578205+09:00",
+      "sha256": "513388c6a0801098f6eddc5ce8bde489da31562492b1f870fa473ebbe87ad5f0",
+      "bytes": 2812451
+    },
+    "918425": {
+      "status": "failed",
+      "bid": "10129318",
+      "checked_at": "2026-12-21T06:41:41.675874+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "918442": {
+      "status": "failed",
+      "bid": "10129340",
+      "checked_at": "2026-12-21T06:42:09.709781+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "918449": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:56:08.958973+09:00",
+      "sha256": "c40c8544ab30fc6b8aa29ee035729bd367d5f1f54dba666fb00005b713af4b95",
+      "bytes": 228807
+    },
+    "918498": {
+      "status": "failed",
+      "bid": "10129495",
+      "checked_at": "2026-12-21T06:46:50.060290+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "918519": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:16:20.491839+09:00",
+      "sha256": "6996d8184d506f16f6ab98b73e3fbd93d79b2d2ef015177c8fe161ef62ae629f",
+      "bytes": 3686129
+    },
+    "918559": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:08:04.250300+09:00",
+      "sha256": "9036b6426280a48cc9ce2538dccfaf56147bf1705f28b8c6892188aa1e979979",
+      "bytes": 580170
+    },
+    "918594": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:15:56.554366+09:00",
+      "sha256": "8cfc75722423b06690d94726db3fcecdabeacca6e9b42b28c948f885e477ba3d",
+      "bytes": 1906010
+    },
+    "918595": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:18:04.244207+09:00",
+      "sha256": "75fbcdfd05203c1e55289eb665cffce68a71f6b17853770b1d4dbce64fef932a",
+      "bytes": 201939
+    },
+    "918601": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:16:08.487083+09:00",
+      "sha256": "ad46db75da05f67e37d10219e7049bb8eb196326ba478c1d8ff95c734d8071a2",
+      "bytes": 1109475
+    },
+    "918628": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:17:53.468351+09:00",
+      "sha256": "e68f4ad0181ca51e31965f1183a0248e8d44a633c61b75291f5d1a794df7c627",
+      "bytes": 1033406
+    },
+    "918642": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:56:30.380783+09:00",
+      "sha256": "bf5eaa627ff70cd065a690a513161a6b1e681226414ff693ac71a0096082f765",
+      "bytes": 70798
+    },
+    "918674": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:17:35.912894+09:00",
+      "sha256": "6a9f93f6ac098176df595a85fb48c5b14d5527eb8f87b5627ffe300705edb84c",
+      "bytes": 2264423
+    },
+    "918715": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:54:29.269210+09:00",
+      "sha256": "ff806bd3b976d50c9244b32c5ebbea0bcef9a88b6e91f429496722c35ea9079a",
+      "bytes": 825620
+    },
+    "918730": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:20:29.971863+09:00",
+      "sha256": "dad9814c3dd86ecd2e57672046d5a0d4b7d548c9486a887c4b34a6bd44bbad5f",
+      "bytes": 381400
+    },
+    "918739": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:56:19.710177+09:00",
+      "sha256": "275adb5bee9784c3f96be95c5770159b406cf2a3a82d43f74104c4af2a2ecdf2",
+      "bytes": 209458
+    },
+    "918853": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:18:47.982985+09:00",
+      "sha256": "1e86f74d16dfda03ab2397b88e22711fecebf020cfd777cad239fdf2a97e3ad1",
+      "bytes": 7924122
+    },
+    "918868": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:06:39.762088+09:00",
+      "sha256": "29600be74def4c54faa19edf93996257a46d23ee59182b7da9d768eb47122225",
+      "bytes": 948647
+    },
+    "919012": {
+      "status": "saved",
+      "checked_at": "2026-12-13T14:17:18.733042+09:00",
+      "sha256": "98b03f5b72e9238ee130497ceaf16c91f7e193da946924228cb17849bf84ad59",
+      "bytes": 155454
+    },
+    "919023": {
+      "status": "failed",
+      "bid": "10130593",
+      "checked_at": "2026-12-21T06:43:05.780897+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "919102": {
       "status": "saved",
@@ -1944,12 +1944,12 @@
       "sha256": "2964141f63a32361b3c5ac5103bd2521598833d3df1f60424080ef0bc64e754a",
       "bytes": 156203
     },
-    "915179": {
+    "919270": {
       "status": "saved",
-      "bid": "10122787",
-      "checked_at": "2026-12-14T23:12:43.617246+09:00",
-      "sha256": "d3096c0776d6cd8a6775335d7f04e7eab1f7f13f23887b42195fcf5d61c2a8e8",
-      "bytes": 100753
+      "bid": "10131072",
+      "checked_at": "2026-12-14T23:11:06.263103+09:00",
+      "sha256": "1ab75ecc84d6533fe9c2b433b053b76d1d87715dc8965186898348e35b009eeb",
+      "bytes": 2539772
     },
     "919279": {
       "status": "saved",
@@ -1958,11 +1958,19 @@
       "sha256": "de065bcb46a77d5ecfd995e54a3e1d5e4c28baba3d18ec1891315e16e03e6f95",
       "bytes": 74327
     },
-    "919524": {
-      "status": "failed",
-      "bid": "10131596",
-      "checked_at": "2026-12-21T06:40:45.606376+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    "919282": {
+      "status": "saved",
+      "bid": "10131047",
+      "checked_at": "2026-12-16T09:10:00.786440+09:00",
+      "sha256": "38d08beeba646e9ca72c5e011255e614cdf94574c02124bbe8873f37cc27aba2",
+      "bytes": 436896
+    },
+    "919313": {
+      "status": "saved",
+      "bid": "10131265",
+      "checked_at": "2026-12-19T11:36:56.394029+09:00",
+      "sha256": "c187845f6a28573684e0228806a78954d5b7300f41bb71a18c56e1afd8d735bf",
+      "bytes": 162499
     },
     "919343": {
       "status": "saved",
@@ -1978,19 +1986,19 @@
       "sha256": "7ca97e775ced1e4dbe4f98d4e2034c6c31a53fccf94588ba139e3ac53b233376",
       "bytes": 372829
     },
-    "919282": {
+    "919366": {
       "status": "saved",
-      "bid": "10131047",
-      "checked_at": "2026-12-16T09:10:00.786440+09:00",
-      "sha256": "38d08beeba646e9ca72c5e011255e614cdf94574c02124bbe8873f37cc27aba2",
-      "bytes": 436896
+      "bid": "10131353",
+      "checked_at": "2026-12-19T11:36:44.725221+09:00",
+      "sha256": "1c5b025162439900f213014e12b6b3663dec85c9a21ca34987c48f7d763ace19",
+      "bytes": 181278
     },
-    "919592": {
+    "919411": {
       "status": "saved",
-      "bid": "10131774",
-      "checked_at": "2026-12-16T09:10:11.602105+09:00",
-      "sha256": "aa3aab91bb46cbac5deef47587588263d2f94aee1db54db6c847c7763c73da4c",
-      "bytes": 97544
+      "bid": "10131400",
+      "checked_at": "2026-12-17T02:17:22.661876+09:00",
+      "sha256": "80ffaa3baa6c1b0d443cb702c01368b32c5ce55e082f32ebbc183ee40b2740c1",
+      "bytes": 92021
     },
     "919492": {
       "status": "saved",
@@ -1998,6 +2006,19 @@
       "checked_at": "2026-12-16T09:10:22.124579+09:00",
       "sha256": "62efff87295eb3f5cf25b650f9b1dacbdaf1d9536dc4b49bb92dab334eebaa7f",
       "bytes": 1554076
+    },
+    "919524": {
+      "status": "failed",
+      "bid": "10131596",
+      "checked_at": "2026-12-21T06:40:45.606376+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "919592": {
+      "status": "saved",
+      "bid": "10131774",
+      "checked_at": "2026-12-16T09:10:11.602105+09:00",
+      "sha256": "aa3aab91bb46cbac5deef47587588263d2f94aee1db54db6c847c7763c73da4c",
+      "bytes": 97544
     },
     "919601": {
       "status": "saved",
@@ -2013,6 +2034,27 @@
       "sha256": "99f6c35f8b591f437bb8ee39c49cd3f859b5c9c05220adb11b4741d198288702",
       "bytes": 836415
     },
+    "919613": {
+      "status": "saved",
+      "bid": "10131873",
+      "checked_at": "2026-12-17T02:17:34.211416+09:00",
+      "sha256": "38e17511ad5cefb454793196b6ea12ce47755b8cf89cc0df08223e46e06ceb8b",
+      "bytes": 197944
+    },
+    "919687": {
+      "status": "saved",
+      "bid": "10131973",
+      "checked_at": "2026-12-17T02:17:46.644119+09:00",
+      "sha256": "378a45e6900b43181fcc1ea97b3d78a9e1b46e50424cbb9dbf548832bc39e454",
+      "bytes": 1711469
+    },
+    "919715": {
+      "status": "saved",
+      "bid": "10132036",
+      "checked_at": "2026-12-16T19:37:11.351317+09:00",
+      "sha256": "98674cf95ece36d447d2a156a25f277169bcf1f75db99e5c3ccd10a75e983588",
+      "bytes": 74565
+    },
     "919773": {
       "status": "saved",
       "bid": "10132101",
@@ -2026,109 +2068,12 @@
       "checked_at": "2026-12-21T06:40:17.571930+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
-    "919411": {
-      "status": "saved",
-      "bid": "10131400",
-      "checked_at": "2026-12-17T02:17:22.661876+09:00",
-      "sha256": "80ffaa3baa6c1b0d443cb702c01368b32c5ce55e082f32ebbc183ee40b2740c1",
-      "bytes": 92021
-    },
-    "919804": {
-      "status": "saved",
-      "bid": "10132146",
-      "checked_at": "2026-12-16T19:36:23.542027+09:00",
-      "sha256": "76413dd4856e3b28e256b0f82697bbb2e2985532c15b55451b7af6b7446a0576",
-      "bytes": 105664
-    },
-    "919613": {
-      "status": "saved",
-      "bid": "10131873",
-      "checked_at": "2026-12-17T02:17:34.211416+09:00",
-      "sha256": "38e17511ad5cefb454793196b6ea12ce47755b8cf89cc0df08223e46e06ceb8b",
-      "bytes": 197944
-    },
-    "919715": {
-      "status": "saved",
-      "bid": "10132036",
-      "checked_at": "2026-12-16T19:37:11.351317+09:00",
-      "sha256": "98674cf95ece36d447d2a156a25f277169bcf1f75db99e5c3ccd10a75e983588",
-      "bytes": 74565
-    },
-    "919687": {
-      "status": "saved",
-      "bid": "10131973",
-      "checked_at": "2026-12-17T02:17:46.644119+09:00",
-      "sha256": "378a45e6900b43181fcc1ea97b3d78a9e1b46e50424cbb9dbf548832bc39e454",
-      "bytes": 1711469
-    },
     "919801": {
       "status": "saved",
       "bid": "10132156",
       "checked_at": "2026-12-17T02:16:46.311040+09:00",
       "sha256": "5197e0ceee82754fcb789e9ab85762528df36f3cd4b6168bccabd1e0c6838dd0",
       "bytes": 136371
-    },
-    "919880": {
-      "status": "saved",
-      "bid": "10132309",
-      "checked_at": "2026-12-17T14:55:01.639360+09:00",
-      "sha256": "6925619637da6550e88105f8ebcb71b23c208600b19805b3af3c0c05fa2218db",
-      "bytes": 150954
-    },
-    "919878": {
-      "status": "saved",
-      "bid": "10132303",
-      "checked_at": "2026-12-17T22:09:13.081105+09:00",
-      "sha256": "bc62559ec241fb121530a6558cfd3570f05bfb9ac2dc92fe05ebcd27879e0fef",
-      "bytes": 1322457
-    },
-    "919889": {
-      "status": "saved",
-      "bid": "10132286",
-      "checked_at": "2026-12-17T22:09:25.172343+09:00",
-      "sha256": "145579865bccae8e521f619a0abac8048bf589a825675b4ce2416e6ab98f1640",
-      "bytes": 613049
-    },
-    "919895": {
-      "status": "saved",
-      "bid": "10132459",
-      "checked_at": "2026-12-19T11:35:04.902131+09:00",
-      "sha256": "31e936f3c698dc8b83a4609933fab6de68d1556d003db42d7d5d047a456d90e4",
-      "bytes": 175418
-    },
-    "919948": {
-      "status": "saved",
-      "bid": "10132442",
-      "checked_at": "2026-12-19T11:35:16.118423+09:00",
-      "sha256": "72ef0f9b709a8ce379abbb3f766e82b55e73ea1ed587ddf7b4bc147ce73c435e",
-      "bytes": 1453888
-    },
-    "919893": {
-      "status": "saved",
-      "bid": "10132296",
-      "checked_at": "2026-12-19T11:35:26.748903+09:00",
-      "sha256": "87db496ae09aad950404e5491fc1feca1a62d2627db0019f00d5fd3f9d380923",
-      "bytes": 158213
-    },
-    "919961": {
-      "status": "saved",
-      "bid": "10132501",
-      "checked_at": "2026-12-19T11:35:37.535656+09:00",
-      "sha256": "96d28eb695920a45e606498b478538eff750a10d7322779b66ef5d5e243c8748",
-      "bytes": 54458
-    },
-    "920059": {
-      "status": "failed",
-      "bid": "10132693",
-      "checked_at": "2026-12-21T06:39:21.498512+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
-    "919916": {
-      "status": "saved",
-      "bid": "10132403",
-      "checked_at": "2026-12-19T11:36:01.561075+09:00",
-      "sha256": "8d825ee0fda187be1556f4a9594e0de0bcbd5d93e1ea1ab63a54300a799f08d1",
-      "bytes": 113526
     },
     "919802": {
       "status": "saved",
@@ -2137,47 +2082,68 @@
       "sha256": "35fcf9023f3aa317c1eb3e89819d38349c627748232697b4c67c84b0e506ba1b",
       "bytes": 194679
     },
-    "920191": {
+    "919804": {
       "status": "saved",
-      "bid": "10133028",
-      "checked_at": "2026-12-19T11:36:22.067509+09:00",
-      "sha256": "37dc0d485d915b26d63ba76294f90abe73093c88d9ceb29c6bcfe97d06e75f79",
-      "bytes": 141371
+      "bid": "10132146",
+      "checked_at": "2026-12-16T19:36:23.542027+09:00",
+      "sha256": "76413dd4856e3b28e256b0f82697bbb2e2985532c15b55451b7af6b7446a0576",
+      "bytes": 105664
     },
-    "920090": {
+    "919878": {
       "status": "saved",
-      "bid": "10132743",
-      "checked_at": "2026-12-19T11:36:34.554288+09:00",
-      "sha256": "62a22b1ec8800be0d9390be93a946d38c65beede2874e6bac627f78f31417b31",
-      "bytes": 1180241
+      "bid": "10132303",
+      "checked_at": "2026-12-17T22:09:13.081105+09:00",
+      "sha256": "bc62559ec241fb121530a6558cfd3570f05bfb9ac2dc92fe05ebcd27879e0fef",
+      "bytes": 1322457
     },
-    "919366": {
+    "919880": {
       "status": "saved",
-      "bid": "10131353",
-      "checked_at": "2026-12-19T11:36:44.725221+09:00",
-      "sha256": "1c5b025162439900f213014e12b6b3663dec85c9a21ca34987c48f7d763ace19",
-      "bytes": 181278
+      "bid": "10132309",
+      "checked_at": "2026-12-17T14:55:01.639360+09:00",
+      "sha256": "6925619637da6550e88105f8ebcb71b23c208600b19805b3af3c0c05fa2218db",
+      "bytes": 150954
     },
-    "919313": {
+    "919889": {
       "status": "saved",
-      "bid": "10131265",
-      "checked_at": "2026-12-19T11:36:56.394029+09:00",
-      "sha256": "c187845f6a28573684e0228806a78954d5b7300f41bb71a18c56e1afd8d735bf",
-      "bytes": 162499
+      "bid": "10132286",
+      "checked_at": "2026-12-17T22:09:25.172343+09:00",
+      "sha256": "145579865bccae8e521f619a0abac8048bf589a825675b4ce2416e6ab98f1640",
+      "bytes": 613049
     },
-    "920121": {
+    "919893": {
       "status": "saved",
-      "bid": "10132837",
-      "checked_at": "2026-12-19T11:37:08.463018+09:00",
-      "sha256": "13b1e9f9b2d52ec118253c9d844e33ac09f430d66e8e66436a3b8032639a4d8c",
-      "bytes": 660096
+      "bid": "10132296",
+      "checked_at": "2026-12-19T11:35:26.748903+09:00",
+      "sha256": "87db496ae09aad950404e5491fc1feca1a62d2627db0019f00d5fd3f9d380923",
+      "bytes": 158213
     },
-    "920103": {
+    "919895": {
       "status": "saved",
-      "bid": "10132725",
-      "checked_at": "2026-12-19T11:37:20.103586+09:00",
-      "sha256": "0a0fb9246ccc40b9ab2135d8dee56d66b910480e8729291386cb13528fade81c",
-      "bytes": 83624
+      "bid": "10132459",
+      "checked_at": "2026-12-19T11:35:04.902131+09:00",
+      "sha256": "31e936f3c698dc8b83a4609933fab6de68d1556d003db42d7d5d047a456d90e4",
+      "bytes": 175418
+    },
+    "919916": {
+      "status": "saved",
+      "bid": "10132403",
+      "checked_at": "2026-12-19T11:36:01.561075+09:00",
+      "sha256": "8d825ee0fda187be1556f4a9594e0de0bcbd5d93e1ea1ab63a54300a799f08d1",
+      "bytes": 113526
+    },
+    "919948": {
+      "status": "saved",
+      "bid": "10132442",
+      "checked_at": "2026-12-19T11:35:16.118423+09:00",
+      "sha256": "72ef0f9b709a8ce379abbb3f766e82b55e73ea1ed587ddf7b4bc147ce73c435e",
+      "bytes": 1453888
+    },
+    "919961": {
+      "status": "saved",
+      "bid": "10132501",
+      "checked_at": "2026-12-19T11:35:37.535656+09:00",
+      "sha256": "96d28eb695920a45e606498b478538eff750a10d7322779b66ef5d5e243c8748",
+      "bytes": 54458
     },
     "919986": {
       "status": "saved",
@@ -2186,32 +2152,38 @@
       "sha256": "84e77a436c65c54f18216240e56fe23b985fbceea297db55110317736fac3ee8",
       "bytes": 99992
     },
-    "920190": {
-      "status": "saved",
-      "bid": "10133025",
-      "checked_at": "2026-12-19T11:37:43.508828+09:00",
-      "sha256": "092da39a6769adfd426438f1c0ec4c327fee29be9187d0124bdfee0f48d4998a",
-      "bytes": 128175
-    },
-    "920174": {
-      "status": "saved",
-      "bid": "10133046",
-      "checked_at": "2026-12-19T11:37:54.268713+09:00",
-      "sha256": "ded05a28bdfd415e140bad7081b763c8fded80b04b42a328f952358de4b1e8d7",
-      "bytes": 2045372
-    },
-    "920173": {
-      "status": "saved",
-      "bid": "10133032",
-      "checked_at": "2026-12-19T11:38:07.045166+09:00",
-      "sha256": "a32dfb3c96667e953d4b4914cfed616dd0b33815eae46d4f808223b9177b2c39",
-      "bytes": 1912156
-    },
     "919992": {
       "status": "failed",
       "bid": "10132577",
       "checked_at": "2026-12-21T06:39:49.536522+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "920059": {
+      "status": "failed",
+      "bid": "10132693",
+      "checked_at": "2026-12-21T06:39:21.498512+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+    },
+    "920090": {
+      "status": "saved",
+      "bid": "10132743",
+      "checked_at": "2026-12-19T11:36:34.554288+09:00",
+      "sha256": "62a22b1ec8800be0d9390be93a946d38c65beede2874e6bac627f78f31417b31",
+      "bytes": 1180241
+    },
+    "920103": {
+      "status": "saved",
+      "bid": "10132725",
+      "checked_at": "2026-12-19T11:37:20.103586+09:00",
+      "sha256": "0a0fb9246ccc40b9ab2135d8dee56d66b910480e8729291386cb13528fade81c",
+      "bytes": 83624
+    },
+    "920121": {
+      "status": "saved",
+      "bid": "10132837",
+      "checked_at": "2026-12-19T11:37:08.463018+09:00",
+      "sha256": "13b1e9f9b2d52ec118253c9d844e33ac09f430d66e8e66436a3b8032639a4d8c",
+      "bytes": 660096
     },
     "920172": {
       "status": "saved",
@@ -2220,12 +2192,50 @@
       "sha256": "3386b719b52e35ebfd4ca89415eaf382b9b8d86c9017704b5972e770809cede2",
       "bytes": 353058
     },
+    "920173": {
+      "status": "saved",
+      "bid": "10133032",
+      "checked_at": "2026-12-19T11:38:07.045166+09:00",
+      "sha256": "a32dfb3c96667e953d4b4914cfed616dd0b33815eae46d4f808223b9177b2c39",
+      "bytes": 1912156
+    },
+    "920174": {
+      "status": "saved",
+      "bid": "10133046",
+      "checked_at": "2026-12-19T11:37:54.268713+09:00",
+      "sha256": "ded05a28bdfd415e140bad7081b763c8fded80b04b42a328f952358de4b1e8d7",
+      "bytes": 2045372
+    },
     "920185": {
       "status": "saved",
       "bid": "10132959",
       "checked_at": "2026-12-19T11:38:43.173368+09:00",
       "sha256": "9e8cb03398b7dfaef3280417cd63dc81862f8d2630118f83265729fc9a2541ac",
       "bytes": 358808
+    },
+    "920188": {
+      "status": "saved",
+      "bid": "10133013",
+      "checked_at": "2026-12-21T08:33:34.214+09:00",
+      "sha256": "7a0aeb178b6bcb5e6d9a81ba952a4d80582a15235a8e507c03bf00f417ec8ec1",
+      "bytes": 378062,
+      "attachment_format": "hwp",
+      "pages": 6,
+      "method": "official_viewer_rendered_copy"
+    },
+    "920190": {
+      "status": "saved",
+      "bid": "10133025",
+      "checked_at": "2026-12-19T11:37:43.508828+09:00",
+      "sha256": "092da39a6769adfd426438f1c0ec4c327fee29be9187d0124bdfee0f48d4998a",
+      "bytes": 128175
+    },
+    "920191": {
+      "status": "saved",
+      "bid": "10133028",
+      "checked_at": "2026-12-19T11:36:22.067509+09:00",
+      "sha256": "37dc0d485d915b26d63ba76294f90abe73093c88d9ceb29c6bcfe97d06e75f79",
+      "bytes": 141371
     }
   }
 }

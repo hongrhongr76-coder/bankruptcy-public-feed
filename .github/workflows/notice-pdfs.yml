@@ -11,6 +11,7 @@ on:
     paths:
       - '.github/workflows/notice-pdfs.yml'
       - 'scripts/collect_notice_pdfs.py'
+      - 'data/onbid.json'
 permissions:
   contents: write
 concurrency:
@@ -43,13 +44,13 @@ jobs:
                   stale = datetime.now(timezone.utc) - datetime.fromisoformat(status['checked_at']) >= timedelta(hours=4)
               except (ValueError, KeyError, TypeError):
                   stale = True
-              run = bool(unattempted) and stale
+              run = bool(unattempted)
               print('New unattempted notices:',len(unattempted),'previous collection stale:',stale)
           with open(os.environ['GITHUB_OUTPUT'],'a') as output:
               output.write('run='+str(run).lower()+'\n')
           PY
       - if: steps.needed.outputs.run == 'true'
-        run: pip install playwright==1.51.0
+        run: pip install playwright==1.51.0 Pillow==11.3.0 pypdf==5.9.0
       - if: steps.needed.outputs.run == 'true'
         run: python -m playwright install --with-deps chromium
       - if: steps.needed.outputs.run == 'true'
