@@ -533,17 +533,18 @@
   },
   "best_partial_today": null,
   "latest_retry": {
-    "attempted_at_kst": "2026-12-21T00:01:10.000+09:00",
+    "attempted_at_kst": "2026-12-21T01:00:18.000+09:00",
     "status": "browser_access_denied",
     "source": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeList.work",
     "method": "정상 공개 브라우저 접속 시도",
-    "error": "브라우저 접근 승인 단계에서 네트워크 접속 거절; 오늘 기록이 아닌 전날 성공 기록을 오늘 성공으로 판단한 접근 제한 사유. 원본 응답은 받지 못했으며 우회하지 않음.",
+    "error": "정상 공개 브라우저의 접속 권한 검토에서 거절되어 원본 응답을 받지 못함. 우회하지 않음.",
     "pages_verified_this_attempt": 0,
     "verified_count_this_attempt": 0,
     "reported_total_this_attempt": null,
     "remaining_pages": "오늘 전체 목록 미조회",
     "site_reconciliation_this_attempt": false,
-    "previous_success_at_kst": "2026-12-20T11:04:38.051+09:00"
+    "previous_success_at_kst": "2026-12-20T11:04:38.051+09:00",
+    "previous_retry_at_kst": "2026-12-21T00:01:10.000+09:00"
   },
   "prior_retry": {
     "attempted_at_kst": "2026-12-20T11:04:38.051+09:00",
@@ -1604,5 +1605,18 @@
       ],
       "scope": "실제 탐색기 전체 표시 수 및 표본 확인; 전체 사이트 공고번호 집합 미대조"
     }
+  },
+  "prior_retry_same_day": {
+    "attempted_at_kst": "2026-12-21T00:01:10.000+09:00",
+    "status": "browser_access_denied",
+    "source": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeList.work",
+    "method": "정상 공개 브라우저 접속 시도",
+    "error": "브라우저 접근 승인 단계에서 네트워크 접속 거절; 오늘 기록이 아닌 전날 성공 기록을 오늘 성공으로 판단한 접근 제한 사유. 원본 응답은 받지 못했으며 우회하지 않음.",
+    "pages_verified_this_attempt": 0,
+    "verified_count_this_attempt": 0,
+    "reported_total_this_attempt": null,
+    "remaining_pages": "오늘 전체 목록 미조회",
+    "site_reconciliation_this_attempt": false,
+    "previous_success_at_kst": "2026-12-20T11:04:38.051+09:00"
   }
 }
