@@ -2,7 +2,7 @@
   "schema": 1,
   "report": {
     "checked_at_kst": "2026-12-21T08:16:11.463+09:00",
-    "last_complete_mirror": "2026-12-20T13:00:31.000+09:00",
+    "last_complete_mirror": "2026-12-21T08:19:08.823+09:00",
     "court": {
       "complete": true,
       "reported_total": 503,
@@ -7070,12 +7070,12 @@
       "verified_count": 1256,
       "pages": 63,
       "errors": [],
-      "checked_at_kst": "2026-12-20T13:00:31.000+09:00",
+      "checked_at_kst": "2026-12-21T08:19:08.823+09:00",
       "latest_retry": {
-        "checked_at_kst": "2026-12-20T13:00:31.000+09:00",
+        "checked_at_kst": "2026-12-21T08:19:08.823+09:00",
         "complete": true,
         "source": "https://pasanja.ai.kr/",
-        "scope": "공개 무필터 첫~끝 63페이지, 공고번호/공개 목록 가격/게시일 대조. 상세 로그인 승인 범위 미조회.",
+        "scope": "공개 전국 무필터 63페이지 순차 확인; 공고번호·공개 목록 가격·게시일 기존 feed와 일치, 실제 탐색기 누락 0건. 로그인 필요 상세는 미조회.",
         "reported_total": 1256,
         "verified_count": 1256,
         "unique_count": 1256,
@@ -8408,33 +8408,22 @@
         "repository_missing_ids": [],
         "public_price_and_posted_fingerprints_equal": true,
         "site_sample": {
-          "checked_at_kst": "2026-12-20T13:00:31.000+09:00",
-          "total": 1625,
-          "latest_notice": 36829,
-          "latest_visible": true,
-          "onbid_notice": 916447,
-          "vehicles": [
-            "2013 싼타페",
-            "2020 그랜저",
-            "2021 투싼"
-          ],
-          "individual_memo_visible": true,
-          "scope": "최신 공고 및 차량 표본 확인, 사이트 전체 번호 집합 재대조 아님"
+          "matched_count": 1256,
+          "missing_ids": [],
+          "complete": true
         },
-        "temporary_error": "41페이지 HTTP 503; 한 차례 정상 재시도 후 복구",
+        "temporary_error": null,
         "previous_attempt": {
-          "complete": false,
-          "reported_total": null,
-          "verified_count": 0,
-          "pages": 0,
-          "errors": [
-            "HTTPError: HTTP Error 403: Forbidden"
-          ]
+          "checked_at_kst": "2026-12-20T13:00:31.000+09:00",
+          "complete": true
         },
-        "previous_success_at_kst": "2026-12-19T10:50:33+09:00"
+        "previous_success_at_kst": "2026-12-20T13:00:31.000+09:00",
+        "public_price_check_method": "실제 1,256행 조회 후 공고번호 순서 및 가격·게시일 필드 해시 일치",
+        "id_order_hash": 3099512593,
+        "price_date_hash": 4233701510
       },
       "last_success": {
-        "checked_at_kst": "2026-12-20T13:00:31.000+09:00",
+        "checked_at_kst": "2026-12-21T08:19:08.823+09:00",
         "reported_total": 1256,
         "verified_count": 1256,
         "pages": 63,
@@ -9697,12 +9686,14 @@
           36828,
           36829
         ],
-        "scope": "공개 무필터 첫~끝 63페이지, 공고번호/공개 목록 가격/게시일 대조. 상세 로그인 승인 범위 미조회."
+        "scope": "공개 무필터 첫~끝 63페이지, 공고번호/공개 목록 가격/게시일 대조. 상세 로그인 승인 범위 미조회.",
+        "complete": true,
+        "proof_path": "data/pasanja-verification-2026-12-21.json"
       }
     },
     "onbid": {
       "complete": false,
-      "status": "reachable; full listing parser not verified; official list/results API key not configured",
+      "status": "온비드 공식 공개 검색: 파산자산 3개 유형, 1년 공고/입찰기간 범위 117행·116 고유 회차 확인. 공식 API 전체 및 낙찰결과 전수 미완료.",
       "reported_total": null,
       "verified_count": null,
       "latest_retry": {
@@ -9744,6 +9735,38 @@
           "nonproperty_map_links_visible": false,
           "notice_preview_visible": true
         }
+      },
+      "public_check": {
+        "checked_at_kst": "2026-12-21T08:21:20.194+09:00",
+        "complete_within_scope": true,
+        "published_from": "2025-12-22",
+        "published_to": "2026-12-21",
+        "bid_from": "2026-12-21",
+        "bid_to": "2027-12-20",
+        "pages": 3,
+        "reported_total": 117,
+        "verified_count": 116,
+        "duplicates": 1,
+        "categories": [
+          {
+            "code": "0001",
+            "total": 38,
+            "pages": 1,
+            "complete": true
+          },
+          {
+            "code": "0002",
+            "total": 12,
+            "pages": 1,
+            "complete": true
+          },
+          {
+            "code": "0003",
+            "total": 67,
+            "pages": 1,
+            "complete": true
+          }
+        ]
       }
     },
     "initial_snapshot": false,
