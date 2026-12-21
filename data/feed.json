@@ -2,7 +2,7 @@
   "schema": 1,
   "report": {
     "checked_at_kst": "2026-12-22T08:38:51.547+09:00",
-    "last_complete_mirror": "2026-12-21T13:04:39+09:00",
+    "last_complete_mirror": "2026-12-22T08:38:51.547+09:00",
     "court": {
       "complete": true,
       "reported_total": 489,
@@ -8289,13 +8289,25 @@
         35286
       ],
       "last_success": {
-        "checked_at_kst": "2026-12-21T13:04:39+09:00",
+        "checked_at_kst": "2026-12-22T08:38:51.547+09:00",
         "pages": 64,
-        "reported_total": 1262,
-        "verified_count": 1262,
-        "unique_count": 1262,
+        "reported_total": 1274,
+        "verified_count": 1274,
+        "unique_count": 1274,
         "duplicate_count": 0,
         "ids": [
+          36847,
+          36846,
+          36845,
+          36844,
+          36843,
+          36842,
+          36841,
+          36840,
+          36839,
+          36838,
+          36837,
+          36836,
           36835,
           36834,
           36833,
@@ -9559,9 +9571,10 @@
           35287,
           35286
         ],
-        "scope": "파산자.ai 공개 전국 전체 자산 목록 첫~끝 페이지",
+        "scope": "파산자.ai 공개 전국 전체 자산 목록 첫~끝 64페이지",
         "repository_match": true,
-        "detail_verification": false
+        "detail_verification": false,
+        "proof_path": "data/pasanja-verification-2026-12-22.json"
       },
       "previous_automatic_attempt": {
         "complete": false,
@@ -9662,7 +9675,28 @@
             "reason": "저장소 재조회 일치, 실사용 사이트 신규 3건 미표시. 기존 3건 가격 변경 표시도 미검증. 동일 자료 반영 재시도 필요."
           }
         },
-        "reason": "전체 목록 번호와 신규 공개 목록을 검증해 병합, 동일 시점 탐색기 번호 대조 예정"
+        "reason": "실사용 사이트 신규 10건 및 갱신일 확인. 02:59 전체 탐색기 번호 집합에 현재 파산자.ai 번호 1274건 전부 존재하지만 갱신 직후 83페이지 전체 재대조는 페이지 이동 응답 문제로 미완료. 원본 목록 성공은 유지하고 탐색기 반영만 재검증.",
+        "site_total_observed": 1647,
+        "visible_new_ids": [
+          36847,
+          36846,
+          36845,
+          36844,
+          36843,
+          36842,
+          36841,
+          36840,
+          36839,
+          36838
+        ],
+        "latest_visible_timestamp": "2026.12.22 08:38",
+        "same_day_prior_site_full_check": {
+          "checked_at_kst": "2026-12-22T02:59:32.000+09:00",
+          "site_pages": 83,
+          "site_total": 1647,
+          "source_ids_matched": 1274,
+          "source_total": 1274
+        }
       },
       "latest_public_sample": {
         "checked_at_kst": "2026-12-21T19:39:23+09:00",
@@ -11015,7 +11049,8 @@
         "repository_match": true,
         "detail_verification": false
       },
-      "official_list_complete": true
+      "official_list_complete": true,
+      "proof_path": "data/pasanja-verification-2026-12-22.json"
     },
     "onbid": {
       "complete": false,
