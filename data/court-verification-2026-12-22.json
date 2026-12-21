@@ -781,5 +781,45 @@
   "other_sources_rechecked_this_run": false,
   "detail_rechecked_this_run": false,
   "reflection_pending": true,
-  "note": "공식 목록 전수 확인 완료, 사이트 10건 누락으로 종합 당일 성공은 미완료. 동일 공식 자료 반영만 재시도하고 법원 목록 재수집 금지. 이전 공식 목록에서 제외된 32건은 종료 근거가 아니므로 보존."
+  "note": "공식 목록 전수 확인 완료, 사이트 10건 누락으로 종합 당일 성공은 미완료. 동일 공식 자료 반영만 재시도하고 법원 목록 재수집 금지. 이전 공식 목록에서 제외된 32건은 종료 근거가 아니므로 보존.",
+  "repository_check_after_merge": {
+    "checked_at_kst": "2026-12-22T01:08:31.000+09:00",
+    "feed_notice_count": 1274,
+    "new_verified_records": 10,
+    "added_ids": [
+      36838,
+      36839,
+      36840,
+      36841,
+      36842,
+      36843,
+      36844,
+      36845,
+      36846,
+      36847
+    ],
+    "feed_commit": "2661c6c5baa7527be704031b704eccf35d40eaa6",
+    "previous_records_preserved": true
+  },
+  "reflection_retry": {
+    "checked_at_kst": "2026-12-22T01:08:31.000+09:00",
+    "complete": false,
+    "site_total_after_reload": 1637,
+    "search_notice_id": 36847,
+    "search_result_count": 0,
+    "scope": "새로고침 후 전체 건수 및 신규 36847 직접 검색; 전체 사이트 재대조는 하지 않음",
+    "remaining_ids": [
+      36847,
+      36846,
+      36845,
+      36844,
+      36843,
+      36842,
+      36841,
+      36840,
+      36839,
+      36838
+    ],
+    "note": "실사용 사이트 반영 미확인. 동일 공식 자료의 반영만 재시도."
+  }
 }
