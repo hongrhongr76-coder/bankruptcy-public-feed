@@ -1,0 +1,84 @@
+{
+  "date_kst": "2026-12-21",
+  "attempt_at_kst": "2026-12-21T19:00:00+09:00",
+  "court": {
+    "official_query_performed": false,
+    "complete": true,
+    "last_success_at_kst": "2026-12-21T08:16:11.463+09:00",
+    "proof_path": "data/court-verification-2026-12-21.json",
+    "pages": 51,
+    "total": 503,
+    "unique": 503,
+    "site_matched": 503,
+    "reason": "당일 검증 완료 기록 확인 후 재접속 생략"
+  },
+  "pasanja": {
+    "last_full_list_at_kst": "2026-12-21T13:04:39+09:00",
+    "pages": 64,
+    "unique": 1262,
+    "repo_count": 1262,
+    "site_reconciliation": {
+      "complete": false,
+      "checked_at_kst": "2026-12-21T18:58:00+09:00",
+      "site_total_observed": 1632,
+      "visible_ids": [
+        36830,
+        36831,
+        36832
+      ],
+      "missing_ids": [
+        36833,
+        36834,
+        36835
+      ],
+      "price_changes_unverified_ids": [
+        36830,
+        36831,
+        36832
+      ]
+    },
+    "retry": {
+      "result": "blocked",
+      "detail": "asset-details-live.json HTTP 503; 일부 PDF 502; 소스 접근 SSL 인증서 검증 오류, 우회/배포하지 않음"
+    }
+  },
+  "onbid": {
+    "last_api_coverage": {
+      "checked_ranges": 10,
+      "total_ranges": 42,
+      "remaining_ranges": 32,
+      "rounds": 1611,
+      "notices": 365
+    },
+    "retry": {
+      "workflow_run_id": 50775545669,
+      "status": "in_progress",
+      "workflow_run_number": 22,
+      "results_verified": false
+    },
+    "public_scope": {
+      "previous_attempt_at_kst": "2026-12-21T08:21:00+09:00",
+      "publication_dates": [
+        "2025-12-22",
+        "2026-12-21"
+      ],
+      "bid_dates": [
+        "2026-12-21",
+        "2027-12-20"
+      ],
+      "categories": 3,
+      "raw_count": 117,
+      "unique_count": 116
+    }
+  },
+  "site": {
+    "onbid_916447_models_visible": [
+      "싼타페",
+      "그랜저",
+      "투싼"
+    ],
+    "details_file_records": 106,
+    "photo_candidates_records": 360
+  },
+  "actual_data_updates": 0
+}
