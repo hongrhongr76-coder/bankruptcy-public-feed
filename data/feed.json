@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "report": {
-    "checked_at_kst": "2026-12-21T10:45:03+09:00",
+    "checked_at_kst": "2026-12-21T19:39:23+09:00",
     "last_complete_mirror": "2026-12-21T13:04:39+09:00",
     "court": {
       "complete": false,
@@ -5591,7 +5591,8 @@
           "expires": "",
           "attachment": false
         }
-      ]
+      ],
+      "attempted_at_kst": "2026-12-21T10:45:03+09:00"
     },
     "pasanja": {
       "complete": true,
@@ -8155,7 +8156,9 @@
         36833,
         36832,
         36831,
-        36830
+        36830,
+        36837,
+        36836
       ],
       "classification_notes": {
         "36832": "저장된 공식 법원 목록 기타, 파산자.ai 차량/중장비. 세부 품목 미확인."
@@ -8222,6 +8225,16 @@
           ],
           "reason": "저장소 재조회 일치, 실사용 사이트 신규 3건 미표시. 기존 3건 가격 변경 표시도 미검증. 동일 자료 반영 재시도 필요."
         }
+      },
+      "latest_public_sample": {
+        "checked_at_kst": "2026-12-21T19:39:23+09:00",
+        "reported_total": 1264,
+        "complete": false,
+        "scope": "파산자.ai 공개 목록 첫 페이지 웹 조회; 최신 공고 36837, 36836 신규 확인. 전체 64페이지와 개별 상세 미재대조.",
+        "new_ids": [
+          36837,
+          36836
+        ]
       }
     },
     "onbid": {
@@ -8231,12 +8244,12 @@
       "verified_count": null
     },
     "initial_snapshot": false,
-    "new_vs_repository": 0,
+    "new_vs_repository": 2,
     "changed_vs_repository": 0,
     "absent_from_mirror_not_deleted": 0,
     "confirmed_ended": 0,
     "official_full_reconciliation": false,
-    "records_preserved": 1262,
+    "records_preserved": 1264,
     "item_updates": {
       "35306": "2026-12-16T01:22:27+09:00",
       "35307": "2026-12-16T01:22:27+09:00",
@@ -8860,10 +8873,30 @@
       "36829": "2026-12-21T10:45:03+09:00",
       "36830": "2026-12-21T10:45:03+09:00",
       "36831": "2026-12-21T10:45:03+09:00",
-      "36832": "2026-12-21T10:45:03+09:00"
+      "36832": "2026-12-21T10:45:03+09:00",
+      "36836": "2026-12-21T19:39:23+09:00",
+      "36837": "2026-12-21T19:39:23+09:00"
     }
   },
   "records": [
+    {
+      "id": 36837,
+      "court_region": "수원회생법원",
+      "title": "유형, 무형자산 매각공고",
+      "tags": "지식재산권 동산/비품/재고 지분 법원 목록 미대조",
+      "posted": "2026-12-21",
+      "listedPrice": null,
+      "url": "https://pasanja.ai.kr/notice.php?seq_id=36837"
+    },
+    {
+      "id": 36836,
+      "court_region": "수원회생법원 충청북도",
+      "title": "부동산 매각공고",
+      "tags": "부동산 지분 법원 목록 미대조",
+      "posted": "2026-12-21",
+      "listedPrice": 1000000,
+      "url": "https://pasanja.ai.kr/notice.php?seq_id=36836"
+    },
     {
       "id": 36835,
       "court_region": "인천지방법원 전남광주통합특별시",
