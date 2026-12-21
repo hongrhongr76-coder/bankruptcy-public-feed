@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "checked_at_kst": "2026-12-21T19:41:53+09:00",
+  "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site",
+  "site_version": 100,
+  "site_pages": 82,
+  "site_total": 1637,
+  "site_unique": 1637,
+  "duplicate_ids": [],
+  "previous_site_total_before_repair": 1632,
+  "verified_prior_site_snapshot": {
+    "site_total": 1635,
+    "missing_from_final": []
+  },
+  "new_site_ids": [
+    36833,
+    36834,
+    36835,
+    36836,
+    36837
+  ],
+  "price_verified_ids": [
+    36830,
+    36831,
+    36832,
+    36833,
+    36834,
+    36835,
+    36836
+  ],
+  "price_unavailable_ids": [
+    36837
+  ],
+  "court": {
+    "last_official_full_at_kst": "2026-12-21T08:16:11.463+09:00",
+    "official_ids": 503,
+    "site_matched": 503,
+    "scope": "previous official snapshot only; later partial 70/506"
+  },
+  "pasanja": {
+    "last_full_at_kst": "2026-12-21T13:04:39+09:00",
+    "last_full_count": 1262,
+    "site_matched": 1262,
+    "latest_public_sample_at_kst": "2026-12-21T19:39:23+09:00",
+    "latest_reported_total": 1264,
+    "site_repo_matched": 1264,
+    "latest_full_source_reconciliation": false,
+    "latest_sample_added_ids": [
+      36836,
+      36837
+    ]
+  },
+  "onbid": {
+    "stored_notices": 365,
+    "stored_notices_matched": 365,
+    "site_standalone": 370,
+    "stored_rounds": 1611,
+    "verified_api_ranges": 10,
+    "total_api_ranges": 42,
+    "missing_api_ranges": 32,
+    "full_source_reconciliation": false
+  },
+  "pdf": {
+    "saved": 341,
+    "total": 365,
+    "failed": 24
+  },
+  "detail_bundle": {
+    "asset_records": 144,
+    "asset_records_previously_bundled": 84,
+    "asset_records_applied_in_live_site_observation": 98,
+    "details_records": 106
+  },
+  "photos": {
+    "scanned_records": 360,
+    "review_required": 17,
+    "scan_failed": 161,
+    "no_candidate": 182,
+    "added": 0
+  },
+  "source_reconciliation_complete": false,
+  "notes": "No prior site records removed in final recheck. Latest 2 mirror rows verified on publicly accessible first page; no inferred price/schedule/status or photo."
+}
