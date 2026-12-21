@@ -2,7 +2,7 @@
   "schema": 1,
   "report": {
     "checked_at_kst": "2026-12-21T10:45:03+09:00",
-    "last_complete_mirror": "2026-12-21T08:19:08.823+09:00",
+    "last_complete_mirror": "2026-12-21T13:04:39+09:00",
     "court": {
       "complete": false,
       "reported_total": 506,
@@ -8197,7 +8197,7 @@
     "absent_from_mirror_not_deleted": 0,
     "confirmed_ended": 0,
     "official_full_reconciliation": false,
-    "records_preserved": 1256,
+    "records_preserved": 1262,
     "item_updates": {
       "35306": "2026-12-16T01:22:27+09:00",
       "35307": "2026-12-16T01:22:27+09:00",
