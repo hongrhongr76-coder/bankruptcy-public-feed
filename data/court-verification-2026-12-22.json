@@ -802,24 +802,66 @@
     "previous_records_preserved": true
   },
   "reflection_retry": {
-    "checked_at_kst": "2026-12-22T01:08:31.000+09:00",
+    "checked_at_kst": "2026-12-22T01:59:01.000+09:00",
     "complete": false,
     "site_total_after_reload": 1637,
     "search_notice_id": 36847,
     "search_result_count": 0,
-    "scope": "새로고침 후 전체 건수 및 신규 36847 직접 검색; 전체 사이트 재대조는 하지 않음",
     "remaining_ids": [
-      36847,
-      36846,
-      36845,
-      36844,
-      36843,
-      36842,
-      36841,
-      36840,
+      36838,
       36839,
-      36838
+      36840,
+      36841,
+      36842,
+      36843,
+      36844,
+      36845,
+      36846,
+      36847
     ],
-    "note": "실사용 사이트 반영 미확인. 동일 공식 자료의 반영만 재시도."
-  }
+    "scope": "기존 저장 공식 자료 기준 사이트 초기 표시 확인 및 GitHub 스키마 수정 후 새 탭 확인, 여전히 보관 데이터 표시",
+    "note": "사이트 최신 데이터 수신 미완료. 정적 보관본 갱신 시도 중 Sites 원본 Git 인증서 체인 오류로 중단. 보안 우회 및 법원 재조회 없음."
+  },
+  "repository_schema_correction": {
+    "checked_at_kst": "2026-12-22T01:59:01.000+09:00",
+    "commit": "fb685db630208c5683292d3a688a22d897960075",
+    "corrected_ids": [
+      36838,
+      36839,
+      36840,
+      36841,
+      36842,
+      36843,
+      36844,
+      36845,
+      36846,
+      36847
+    ],
+    "mirror_records": 1264,
+    "official_court_records": 499,
+    "note": "신규 법원 공고는 별도의 report.court.records에 보존. 파산자.ai 형식만 허용하는 최상위 records에서 잘못 중복 수록된 10건을 제거하여 URL/게시일 및 records_preserved 검증 규칙 복원."
+  },
+  "reflection_retry_history": [
+    {
+      "checked_at_kst": "2026-12-22T01:08:31.000+09:00",
+      "complete": false,
+      "site_total_after_reload": 1637,
+      "search_notice_id": 36847,
+      "search_result_count": 0,
+      "scope": "새로고침 후 전체 건수 및 신규 36847 직접 검색; 전체 사이트 재대조는 하지 않음",
+      "remaining_ids": [
+        36847,
+        36846,
+        36845,
+        36844,
+        36843,
+        36842,
+        36841,
+        36840,
+        36839,
+        36838
+      ],
+      "note": "실사용 사이트 반영 미확인. 동일 공식 자료의 반영만 재시도."
+    }
+  ]
 }
