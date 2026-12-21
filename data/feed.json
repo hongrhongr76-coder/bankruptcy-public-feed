@@ -8161,9 +8161,19 @@
         "36832": "저장된 공식 법원 목록 기타, 파산자.ai 차량/중장비. 세부 품목 미확인."
       },
       "site_reconciliation": {
-        "complete": false,
-        "checked_at_kst": "2026-12-21T13:05:00+09:00",
-        "site_total_observed": 1632,
+        "complete": true,
+        "scope": "13:04:39 파산자.ai 공개 목록 저장소 공고번호 집합 대비 배포된 탐색기 82페이지 전체 목록 실측. 상세 및 실시간 원문 전수는 미완료.",
+        "checked_at_kst": "2026-12-21T19:37:46+09:00",
+        "source_snapshot_at_kst": "2026-12-21T13:04:39+09:00",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site",
+        "site_pages": 82,
+        "site_total_observed": 1635,
+        "site_unique": 1635,
+        "site_duplicates": 0,
+        "site_non_onbid": 1265,
+        "site_onbid_standalone": 370,
+        "matched_count": 1262,
+        "missing_ids": [],
         "checked_ids": [
           36830,
           36831,
@@ -8175,14 +8185,43 @@
         "visible_ids": [
           36830,
           36831,
-          36832
-        ],
-        "missing_ids": [
+          36832,
           36833,
           36834,
           36835
         ],
-        "reason": "저장소 재조회 일치, 실사용 사이트 신규 3건 미표시. 기존 3건 가격 변경 표시도 미검증. 동일 자료 반영 재시도 필요."
+        "displayed_list_prices": {
+          "36830": 45300000,
+          "36831": 4000000,
+          "36832": 7500000,
+          "36833": 40000000,
+          "36834": 1400000,
+          "36835": 3000000
+        },
+        "previous_attempt": {
+          "complete": false,
+          "checked_at_kst": "2026-12-21T13:05:00+09:00",
+          "site_total_observed": 1632,
+          "checked_ids": [
+            36830,
+            36831,
+            36832,
+            36833,
+            36834,
+            36835
+          ],
+          "visible_ids": [
+            36830,
+            36831,
+            36832
+          ],
+          "missing_ids": [
+            36833,
+            36834,
+            36835
+          ],
+          "reason": "저장소 재조회 일치, 실사용 사이트 신규 3건 미표시. 기존 3건 가격 변경 표시도 미검증. 동일 자료 반영 재시도 필요."
+        }
       }
     },
     "onbid": {
