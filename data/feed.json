@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "report": {
-    "checked_at_kst": "2026-12-21T19:39:23+09:00",
+    "checked_at_kst": "2026-12-22T01:04:34.968+09:00",
     "last_complete_mirror": "2026-12-21T13:04:39+09:00",
     "court": {
       "complete": false,
@@ -9611,96 +9611,6 @@
     }
   },
   "records": [
-    {
-      "id": 36847,
-      "court_region": "서울회생법원",
-      "title": "자산 공매 공고",
-      "tags": "기타 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36847"
-    },
-    {
-      "id": 36846,
-      "court_region": "서울회생법원",
-      "title": "파산재단 프로그램 매각 및 포기 공고",
-      "tags": "기타 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36846"
-    },
-    {
-      "id": 36845,
-      "court_region": "서울회생법원",
-      "title": "자산매각 및 포기 공고",
-      "tags": "기타 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36845"
-    },
-    {
-      "id": 36844,
-      "court_region": "서울회생법원",
-      "title": "환가포기 공고",
-      "tags": "기타 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36844"
-    },
-    {
-      "id": 36843,
-      "court_region": "서울회생법원",
-      "title": "부동산 매각공고",
-      "tags": "부동산 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36843"
-    },
-    {
-      "id": 36842,
-      "court_region": "서울회생법원",
-      "title": "재산 매각 공고",
-      "tags": "기타 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36842"
-    },
-    {
-      "id": 36841,
-      "court_region": "서울회생법원",
-      "title": "자산(맥프로) 매각 공고",
-      "tags": "동산/비품/재고 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36841"
-    },
-    {
-      "id": 36840,
-      "court_region": "서울회생법원",
-      "title": "자산(투싼) 매각 공고문",
-      "tags": "차량/중장비 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36840"
-    },
-    {
-      "id": 36839,
-      "court_region": "대전회생법원",
-      "title": "파산재단 자산 매각공고(부동산)",
-      "tags": "부동산 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36839"
-    },
-    {
-      "id": 36838,
-      "court_region": "서울회생법원",
-      "title": "자산(제네시스) 매각 공고문",
-      "tags": "차량/중장비 법원 공식 목록 확인 상세 미확인",
-      "posted": "",
-      "listedPrice": null,
-      "url": "https://www.scourt.go.kr/portal/notice/realestate/RealNoticeView.work?pageIndex=1&bub_cd=&searchWord=&searchOption=&seq_id=36838"
-    },
     {
       "id": 36837,
       "court_region": "수원회생법원",
