@@ -292,6 +292,12 @@
       "sha256": "98a560c4be18da69a5a3289f20921e0da2fde434050a8b3faadca84abe0d2444",
       "bytes": 139936
     },
+    "911271": {
+      "status": "failed",
+      "bid": "10113646",
+      "checked_at": "2026-12-22T13:06:34.682095+09:00",
+      "reason": "ValueError: public previewable notice link not found"
+    },
     "911427": {
       "status": "saved",
       "checked_at": "2026-12-13T15:47:21.870172+09:00",
@@ -992,6 +998,24 @@
       "checked_at": "2026-12-14T00:13:59.388350+09:00",
       "sha256": "172957a61d329e8b5418e5184b97b25ba010dfc34e09cad3fc996c3e4e3d6a7a",
       "bytes": 582906
+    },
+    "914769": {
+      "status": "saved",
+      "bid": "10121911",
+      "checked_at": "2026-12-22T11:14:43.261327+09:00",
+      "sha256": "71d68c327424160d23b09d5b87045ffb1e4f6941b73aec2fa157240953f79c51",
+      "bytes": 723089,
+      "attachment_format": "pdf",
+      "method": "official_pdf_download"
+    },
+    "914797": {
+      "status": "saved",
+      "bid": "10121922",
+      "checked_at": "2026-12-22T11:14:32.984099+09:00",
+      "sha256": "982e687e8f7a27bb5c5718c99dbe605a1b76368b0efe37cf0ec6570c07d4357a",
+      "bytes": 7503979,
+      "attachment_format": "pdf",
+      "method": "official_pdf_download"
     },
     "914801": {
       "status": "saved",
@@ -2296,6 +2320,24 @@
       "pages": 4,
       "method": "official_viewer_rendered_copy"
     },
+    "920071": {
+      "status": "saved",
+      "bid": "10132689",
+      "checked_at": "2026-12-21T11:39:05.256664+09:00",
+      "sha256": "64321185e258e74044c43c9e9c28d5b6a9002cf5791d669bb2dfdc1578b327eb",
+      "bytes": 5216704,
+      "attachment_format": "pdf",
+      "method": "official_pdf_download"
+    },
+    "920076": {
+      "status": "saved",
+      "bid": "10132703",
+      "checked_at": "2026-12-21T11:39:16.210290+09:00",
+      "sha256": "84e00334869052962b170e42ec8d8fd38d356a79a30ce70c749efbbffd3a889b",
+      "bytes": 3194976,
+      "attachment_format": "pdf",
+      "method": "official_pdf_download"
+    },
     "920090": {
       "status": "saved",
       "bid": "10132743",
@@ -2369,24 +2411,6 @@
       "sha256": "37dc0d485d915b26d63ba76294f90abe73093c88d9ceb29c6bcfe97d06e75f79",
       "bytes": 141371
     },
-    "920071": {
-      "status": "saved",
-      "bid": "10132689",
-      "checked_at": "2026-12-21T11:39:05.256664+09:00",
-      "sha256": "64321185e258e74044c43c9e9c28d5b6a9002cf5791d669bb2dfdc1578b327eb",
-      "bytes": 5216704,
-      "attachment_format": "pdf",
-      "method": "official_pdf_download"
-    },
-    "920076": {
-      "status": "saved",
-      "bid": "10132703",
-      "checked_at": "2026-12-21T11:39:16.210290+09:00",
-      "sha256": "84e00334869052962b170e42ec8d8fd38d356a79a30ce70c749efbbffd3a889b",
-      "bytes": 3194976,
-      "attachment_format": "pdf",
-      "method": "official_pdf_download"
-    },
     "920230": {
       "status": "saved",
       "bid": "10133121",
@@ -2395,6 +2419,19 @@
       "bytes": 263133,
       "attachment_format": "pdf",
       "method": "official_pdf_download"
+    },
+    "920406": {
+      "status": "failed",
+      "bid": "10133526",
+      "checked_at": "2026-12-22T13:05:38.551617+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded.",
+      "attachment_availability": "pdf_provided",
+      "attachment_evidence": {
+        "checked_at_kst": "2026-12-22T13:06:33+09:00",
+        "verified_bid": "10133526",
+        "proof_path": "data/onbid-public-verification-2026-12-22.json",
+        "detail": "공식 상세에서 공고문 PDF, 재고자산 사진 PDF, 재고자산 목록 PDF 제공 확인. 수집 실패는 접속 시간 초과로 별도 구분."
+      }
     },
     "920413": {
       "status": "saved",
@@ -2405,41 +2442,18 @@
       "attachment_format": "pdf",
       "method": "official_pdf_download"
     },
-    "911271": {
-      "status": "failed",
-      "bid": "10113646",
-      "checked_at": "2026-12-22T13:06:34.682095+09:00",
-      "reason": "ValueError: public previewable notice link not found"
-    },
-    "914797": {
-      "status": "saved",
-      "bid": "10121922",
-      "checked_at": "2026-12-22T11:14:32.984099+09:00",
-      "sha256": "982e687e8f7a27bb5c5718c99dbe605a1b76368b0efe37cf0ec6570c07d4357a",
-      "bytes": 7503979,
-      "attachment_format": "pdf",
-      "method": "official_pdf_download"
-    },
-    "914769": {
-      "status": "saved",
-      "bid": "10121911",
-      "checked_at": "2026-12-22T11:14:43.261327+09:00",
-      "sha256": "71d68c327424160d23b09d5b87045ffb1e4f6941b73aec2fa157240953f79c51",
-      "bytes": 723089,
-      "attachment_format": "pdf",
-      "method": "official_pdf_download"
-    },
-    "920406": {
-      "status": "failed",
-      "bid": "10133526",
-      "checked_at": "2026-12-22T13:05:38.551617+09:00",
-      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
-    },
     "920448": {
       "status": "failed",
       "bid": "10133600",
       "checked_at": "2026-12-22T13:05:52.164312+09:00",
-      "reason": "ValueError: public previewable notice link not found"
+      "reason": "ValueError: public previewable notice link not found",
+      "attachment_availability": "not_provided_on_verified_round",
+      "attachment_evidence": {
+        "checked_at_kst": "2026-12-22T13:06:33+09:00",
+        "verified_bid": "10133599",
+        "proof_path": "data/onbid-public-verification-2026-12-22.json",
+        "detail": "공식 상세 HTML 공고문 제공. 공고문 및 첨부파일 각 영역에 첨부파일 없음 표시."
+      }
     }
   }
 }
