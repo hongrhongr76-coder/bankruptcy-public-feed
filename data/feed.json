@@ -11449,7 +11449,40 @@
         "new_notice_round_count": 6,
         "proof_path": "data/onbid-public-verification-2026-12-22.json"
       },
-      "remaining": "전체 API 42분할 중 32개 및 개별 물건 낙찰결과 미전수. 공개 공고 결과 1개월 3자산유형만 범위 내 완료."
+      "remaining": "전체 API 42분할 중 32개 및 개별 물건 낙찰결과 미전수. 공개 공고 결과 1개월 3자산유형만 범위 내 완료.",
+      "public_results_extended_check": {
+        "checked_at_kst": "2026-12-22T11:11:40.000+09:00",
+        "complete_within_scope": true,
+        "reported_total": 2051,
+        "unique_round_pairs": 2041,
+        "unique_notices": 477,
+        "pages": 22,
+        "cancel_notice_rounds": 19,
+        "added_rounds": 20,
+        "corrected_rounds": 7,
+        "site_reconciliation": {
+          "complete_for_this_merge": true,
+          "complete": false,
+          "checked_at_kst": "2026-12-22T11:13:25.000+09:00",
+          "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+          "site_total_before": 1648,
+          "site_total_after": 1651,
+          "site_onbid_standalone_after": 374,
+          "new_notice_ids": [
+            "914769",
+            "914797",
+            "911271"
+          ],
+          "verified_rounds": 20,
+          "verified_prices_dates_status": true,
+          "verified_cancel_corrections": 7,
+          "vehicle_916447_preserved": true,
+          "non_realestate_map_links_absent": true,
+          "memo_controls_preserved": true,
+          "note": "3개 공고의 상세 회차 20건 가격·날짜·유찰 및 2개 취소공고 7회차 실제 표시 확인. 전체 온비드 회차 및 낙찰결과 미완료."
+        },
+        "proof_path": "data/onbid-public-verification-2026-12-22.json"
+      }
     },
     "initial_snapshot": false,
     "new_vs_repository": 10,
