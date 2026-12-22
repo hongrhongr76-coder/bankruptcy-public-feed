@@ -605,5 +605,237 @@
       "complete": false,
       "reason": "저장소 반영 이후 실제 사이트 표시 재확인 예정"
     }
+  },
+  "public_results_check": {
+    "checked_at_kst": "2026-12-22T10:11:06+09:00",
+    "source": "https://www.onbid.co.kr/op/cltrpbancinf/bidrsltmng/pbancbidrslt/PbancBidRsltController/mvmnPbancBidRsltClg.do",
+    "scope": "공개 공고입찰결과 파산자산, 공고일과 개찰일 모두 2026-11-22~2026-12-22, 전국 부동산·차량·동산; 공고 수준 개찰진행상태(개별 물건 낙찰 결과 아님)",
+    "complete_within_scope": true,
+    "reported_rows": 551,
+    "verified_rows": 551,
+    "unique_notice_bid_pairs": 546,
+    "unique_notices": 152,
+    "within_category_duplicates": 0,
+    "cross_category_duplicates": [
+      "917469:10127218",
+      "917469:10127219",
+      "917469:10127220",
+      "917469:10127221",
+      "917469:10127222"
+    ],
+    "cross_category_status_conflicts": [],
+    "categories": [
+      {
+        "asset_code": "0001",
+        "reported_total": 102,
+        "pages": 2,
+        "page_counts": [
+          100,
+          2
+        ],
+        "unique_rounds": 102,
+        "notice_count": 38,
+        "ordered_key_hash": 2907235555
+      },
+      {
+        "asset_code": "0002",
+        "reported_total": 44,
+        "pages": 1,
+        "page_counts": [
+          44
+        ],
+        "unique_rounds": 44,
+        "notice_count": 16,
+        "ordered_key_hash": 112648372
+      },
+      {
+        "asset_code": "0003",
+        "reported_total": 405,
+        "pages": 5,
+        "page_counts": [
+          100,
+          100,
+          100,
+          100,
+          5
+        ],
+        "unique_rounds": 405,
+        "notice_count": 99,
+        "ordered_key_hash": 1437641258
+      }
+    ],
+    "status_counts": {
+      "개찰준비중": 33,
+      "개찰중": 5,
+      "개찰완료": 508
+    },
+    "today_round_status": [
+      {
+        "key": "919279:10131160",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "920188:10133013",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "916894:10126020",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917732:10127883",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917727:10127873",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917615:10127583",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917615:10127584",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917615:10127585",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917615:10127586",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "918730:10129967",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "918730:10129968",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917748:10127898",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917784:10127950",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917782:10127942",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "919270:10131072",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "919602:10131789",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "918715:10129890",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917897:10128237",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917897:10128238",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "918715:10129891",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917897:10128239",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "916855:10125917",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "917897:10128240",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "915323:10123034",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "919601:10131824",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "919948:10132442",
+        "status": "개찰준비중"
+      },
+      {
+        "key": "919895:10132459",
+        "status": "개찰중"
+      },
+      {
+        "key": "916115:10124480",
+        "status": "개찰완료"
+      },
+      {
+        "key": "917469:10127218",
+        "status": "개찰완료"
+      },
+      {
+        "key": "919773:10132101",
+        "status": "개찰완료"
+      },
+      {
+        "key": "917469:10127219",
+        "status": "개찰완료"
+      },
+      {
+        "key": "917469:10127220",
+        "status": "개찰완료"
+      },
+      {
+        "key": "917469:10127221",
+        "status": "개찰완료"
+      },
+      {
+        "key": "917469:10127222",
+        "status": "개찰완료"
+      },
+      {
+        "key": "918853:10130270",
+        "status": "개찰완료"
+      },
+      {
+        "key": "917395:10127100",
+        "status": "개찰완료"
+      },
+      {
+        "key": "919102:10130699",
+        "status": "개찰완료"
+      },
+      {
+        "key": "918674:10129818",
+        "status": "개찰완료"
+      }
+    ],
+    "today_round_repository_missing": [],
+    "verified_cancellations": 0,
+    "lot_award_results_complete": false,
+    "coverage_complete": false,
+    "remaining": "이전 및 이후 날짜 전체, 공고별 개별물건 낙찰·유찰·취소 결과 및 전체 API 날짜 범위(42분할 중 32분할) 미완료. 공고 개찰 상태를 개별 물건 결과로 덮지 않음.",
+    "vehicle_916447_site_check": {
+      "visible_names": [
+        "싼타페 (2013년식)",
+        "그랜저 (2020년식)",
+        "투싼 (2021년식)"
+      ],
+      "individual_memos_visible": true,
+      "non_real_estate_map_links_not_visible": true
+    }
   }
 }
