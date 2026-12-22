@@ -1821,9 +1821,32 @@
       }
     },
     "site_reconciliation": {
+      "complete_for_this_merge": true,
       "complete": false,
-      "reason": "병합 후 라이브 표시 확인 대기"
+      "checked_at_kst": "2026-12-22T11:13:25.000+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+      "site_total_before": 1648,
+      "site_total_after": 1651,
+      "site_onbid_standalone_after": 374,
+      "new_notice_ids": [
+        "914769",
+        "914797",
+        "911271"
+      ],
+      "verified_rounds": 20,
+      "verified_prices_dates_status": true,
+      "verified_cancel_corrections": 7,
+      "vehicle_916447_preserved": true,
+      "non_realestate_map_links_absent": true,
+      "memo_controls_preserved": true,
+      "note": "3개 공고의 상세 회차 20건 가격·날짜·유찰 및 2개 취소공고 7회차 실제 표시 확인. 전체 온비드 회차 및 낙찰결과 미완료."
     },
-    "remaining": "전체 API 42구간 중 10구간만 성공; 기존 보관 범위 이전 공고 167개 번호의 상세 및 회차 대조, 10개 미보관 취소 회차, 개별 낙찰결과 전체 미검증. 공고 개찰완료와 물건 낙찰 구별. 20회차 유찰 확인."
+    "remaining": "전체 API 42구간 중 10구간만 성공; 기존 보관 범위 이전 공고 167개 번호의 상세 및 회차 대조, 10개 미보관 취소 회차, 개별 낙찰결과 전체 미검증. 공고 개찰완료와 물건 낙찰 구별. 20회차 유찰 확인.",
+    "repository_readback": {
+      "blob_sha": "b499d272a7ef90e191cbe911e428cca9f1bbe516",
+      "total_records": 1637,
+      "added_rounds_verified": 20,
+      "corrected_rounds_verified": 7
+    }
   }
 }
