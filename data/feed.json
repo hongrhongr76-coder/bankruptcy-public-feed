@@ -11360,7 +11360,96 @@
       "complete": false,
       "status": "reachable; full listing parser not verified; official list/results API key not configured",
       "reported_total": null,
-      "verified_count": null
+      "verified_count": null,
+      "public_results_check": {
+        "checked_at_kst": "2026-12-22T10:11:06+09:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/bidrsltmng/pbancbidrslt/PbancBidRsltController/mvmnPbancBidRsltClg.do",
+        "scope": "공개 공고입찰결과 파산자산, 공고일과 개찰일 모두 2026-11-22~2026-12-22, 전국 부동산·차량·동산; 공고 수준 개찰진행상태(개별 물건 낙찰 결과 아님)",
+        "complete_within_scope": true,
+        "reported_rows": 551,
+        "verified_rows": 551,
+        "unique_notice_bid_pairs": 546,
+        "unique_notices": 152,
+        "within_category_duplicates": 0,
+        "cross_category_duplicates": [
+          "917469:10127218",
+          "917469:10127219",
+          "917469:10127220",
+          "917469:10127221",
+          "917469:10127222"
+        ],
+        "cross_category_status_conflicts": [],
+        "categories": [
+          {
+            "asset_code": "0001",
+            "reported_total": 102,
+            "pages": 2,
+            "page_counts": [
+              100,
+              2
+            ],
+            "unique_rounds": 102,
+            "notice_count": 38,
+            "ordered_key_hash": 2907235555
+          },
+          {
+            "asset_code": "0002",
+            "reported_total": 44,
+            "pages": 1,
+            "page_counts": [
+              44
+            ],
+            "unique_rounds": 44,
+            "notice_count": 16,
+            "ordered_key_hash": 112648372
+          },
+          {
+            "asset_code": "0003",
+            "reported_total": 405,
+            "pages": 5,
+            "page_counts": [
+              100,
+              100,
+              100,
+              100,
+              5
+            ],
+            "unique_rounds": 405,
+            "notice_count": 99,
+            "ordered_key_hash": 1437641258
+          }
+        ],
+        "status_counts": {
+          "개찰준비중": 33,
+          "개찰중": 5,
+          "개찰완료": 508
+        },
+        "today_round_repository_missing": [],
+        "verified_cancellations": 0,
+        "lot_award_results_complete": false,
+        "coverage_complete": false,
+        "remaining": "이전 및 이후 날짜 전체, 공고별 개별물건 낙찰·유찰·취소 결과 및 전체 API 날짜 범위(42분할 중 32분할) 미완료. 공고 개찰 상태를 개별 물건 결과로 덮지 않음.",
+        "vehicle_916447_site_check": {
+          "visible_names": [
+            "싼타페 (2013년식)",
+            "그랜저 (2020년식)",
+            "투싼 (2021년식)"
+          ],
+          "individual_memos_visible": true,
+          "non_real_estate_map_links_not_visible": true
+        },
+        "proof_path": "data/onbid-public-verification-2026-12-22.json"
+      },
+      "public_site_reconciliation": {
+        "complete_within_list_scope": true,
+        "checked_at_kst": "2026-12-22T10:06:31+09:00",
+        "site_total": 1648,
+        "public_notice_matched_count": 114,
+        "new_notice_visible": true,
+        "new_notice_round_count": 6,
+        "proof_path": "data/onbid-public-verification-2026-12-22.json"
+      },
+      "remaining": "전체 API 42분할 중 32개 및 개별 물건 낙찰결과 미전수. 공개 공고 결과 1개월 3자산유형만 범위 내 완료."
     },
     "initial_snapshot": false,
     "new_vs_repository": 10,
