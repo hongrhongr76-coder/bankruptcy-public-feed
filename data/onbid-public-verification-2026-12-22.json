@@ -1848,5 +1848,20 @@
       "added_rounds_verified": 20,
       "corrected_rounds_verified": 7
     }
-  }
+  },
+  "public_results_followup_attempts": [
+    {
+      "attempted_at_kst": "2026-12-22T11:58:21.000+09:00",
+      "complete": false,
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/bidrsltmng/pbancbidrslt/PbancBidRsltController/mvmnPbancBidRsltClg.do",
+      "scope": "공고입찰결과 2026-09-22~2026-12-22 공고일 및 개찰일, 파산자산/차량 선택 상태 확인",
+      "reason": "검색 UI 선택 조건은 파산자산·차량이었으나 결과표에는 공유재산·국유재산 및 부동산도 혼재(표시 총 2,460건). 재적용 점검에서도 불일치하여 결과를 전수 증빙에 포함하지 않음.",
+      "verified_new_records": 0,
+      "verified_corrections": 0,
+      "prior_proof_preserved": true,
+      "remaining": "공개 과거 167개 공고 미수록(기존 증빙 기준), API 42구간 중 32구간 미완료, 공식 낙찰결과 및 해당 물건 상세·사이트 반영 미완료",
+      "court_and_pasanja": "당일 완료 증빙 유지; 공식 재조회 없음",
+      "repository_note": "main 최신 자료 확인, 11:54 KST asset-details 자동 보완 커밋 확인; 동일 수집을 수동 중복 실행하지 않음"
+    }
+  ]
 }
