@@ -4104,8 +4104,40 @@
         "911611"
       ],
       "missing_cancel_round_pairs": [],
-      "actual_manual_data_merge_count": 0,
-      "remaining": "온비드 API 33/42 구간 및 과거 미수록 공고 164개, 개별 물건 낙찰 결과 전수 미완료. 오늘 법원/파산자.ai 저장 성공 증빙 보존, 재조회하지 않음."
+      "actual_manual_data_merge_count": 1,
+      "remaining": "온비드 API 33/42 구간 및 과거 미수록 공고 164개, 개별 물건 낙찰 결과 전수 미완료. 오늘 법원/파산자.ai 저장 성공 증빙 보존, 재조회하지 않음. 919279 14회 공식 유찰 정정 저장 완료, 실사용 사이트 상태 반영 미완료.",
+      "official_lot_result_check": {
+        "checked_at_kst": "2026-12-22T18:00:07.000+09:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/bidrsltmng/pbancbidrslt/PbancBidRsltController/mvmnPbancBidRsltDtl.do",
+        "scope": "공고입찰결과 검색에서 919279/10131160 14회 상세보기, 공식 물건입찰결과 총 1건",
+        "notice": "919279",
+        "bid": "10131160",
+        "round": 14,
+        "lot_id": "2042275",
+        "lot_management": "2026-0700-040841",
+        "opening": "2026-12-22 15:00",
+        "result": "유찰",
+        "bidder_count": 0,
+        "valid_count": 0,
+        "invalid_count": 0,
+        "award_price": null,
+        "appraisal": 577648800,
+        "minimum_price": 50000000,
+        "prior_status": "입찰마감",
+        "repository_commit": "40876c64e3f3d741f60b90a8a3d7f8895b854146",
+        "repository_blob_sha": "005c301c2532c6e32790f7834bd10856b4b361ec",
+        "repository_readback": true,
+        "changed_lot_round_count": 1,
+        "other_rounds_preserved": true,
+        "site_reconciliation": {
+          "checked_at_kst": "2026-12-22T18:00:39.000+09:00",
+          "complete": false,
+          "actual_status": "입찰마감",
+          "expected_status": "유찰",
+          "visible_rounds": 5,
+          "note": "정상 새로고침 후 공고 검색 1건이나 상세 14회는 아직 입찰마감 표시. 15~18회 보존 확인. 저장된 정정 자료로 다음 실행에 사이트 재확인; 공식 자료 재수집 불필요."
+        }
+      }
     }
   ]
 }
