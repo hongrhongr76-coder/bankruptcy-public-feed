@@ -3634,6 +3634,478 @@
       "missing_cancel_round_pairs": [],
       "actual_manual_data_merge_count": 10,
       "remaining": "온비드 API 33구간 미완료, 과거 164개 공고 미수록, 신규 보관 취소공고 3건 실제 사이트 반영 미완료. 기존 성공 법원/파산자.ai 재조회하지 않음."
+    },
+    {
+      "attempted_at_kst": "2026-12-22T17:59:09.000+09:00",
+      "complete": false,
+      "prior_proof_preserved": true,
+      "api": {
+        "checked_at_kst": "2026-12-22T12:58:41.910410+09:00",
+        "coverage_complete": false,
+        "complete_slices": 9,
+        "total_slices": 42,
+        "remaining_slices": [
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-01-21",
+            "opening_to": "2027-02-19",
+            "complete": false,
+            "error": "RuntimeError"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-02-20",
+            "opening_to": "2027-03-21",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-02-20",
+            "opening_to": "2027-03-21",
+            "complete": false,
+            "error": "RuntimeError"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-03-22",
+            "opening_to": "2027-04-20",
+            "complete": false,
+            "error": "RuntimeError"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-03-22",
+            "opening_to": "2027-04-20",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-03-22",
+            "opening_to": "2027-04-20",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-04-21",
+            "opening_to": "2027-05-20",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-04-21",
+            "opening_to": "2027-05-20",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-04-21",
+            "opening_to": "2027-05-20",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-05-21",
+            "opening_to": "2027-06-19",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-05-21",
+            "opening_to": "2027-06-19",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-05-21",
+            "opening_to": "2027-06-19",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-06-20",
+            "opening_to": "2027-07-19",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-06-20",
+            "opening_to": "2027-07-19",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-06-20",
+            "opening_to": "2027-07-19",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-07-20",
+            "opening_to": "2027-08-18",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-07-20",
+            "opening_to": "2027-08-18",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-07-20",
+            "opening_to": "2027-08-18",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-08-19",
+            "opening_to": "2027-09-17",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-08-19",
+            "opening_to": "2027-09-17",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-08-19",
+            "opening_to": "2027-09-17",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-09-18",
+            "opening_to": "2027-10-17",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-09-18",
+            "opening_to": "2027-10-17",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-09-18",
+            "opening_to": "2027-10-17",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-10-18",
+            "opening_to": "2027-11-16",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-10-18",
+            "opening_to": "2027-11-16",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-10-18",
+            "opening_to": "2027-11-16",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-11-17",
+            "opening_to": "2027-12-16",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-11-17",
+            "opening_to": "2027-12-16",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-11-17",
+            "opening_to": "2027-12-16",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0001",
+            "opening_from": "2027-12-17",
+            "opening_to": "2027-12-22",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0002",
+            "opening_from": "2027-12-17",
+            "opening_to": "2027-12-22",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          },
+          {
+            "asset_code": "0003",
+            "opening_from": "2027-12-17",
+            "opening_to": "2027-12-22",
+            "complete": false,
+            "error": "Not checked after service connection failure"
+          }
+        ],
+        "records": 1658,
+        "unique_round_pairs": 1658
+      },
+      "repository_round_readback": 10,
+      "site_reconciliation": {
+        "complete": true,
+        "scope": "직전 반영 미완료 취소공고 3건 및 10개 회차만; 전체 온비드 완료 아님",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+        "checked_at_kst": "2026-12-22T17:59:09.000+09:00",
+        "site_total": 1657,
+        "visible_new_notice_ids": [
+          "907124",
+          "906245",
+          "909395"
+        ],
+        "missing_new_notice_ids": [],
+        "visible_round_count": 10,
+        "verified_rounds": [
+          {
+            "notice": "907124",
+            "status": "취소공고",
+            "prices": [
+              364000000,
+              327600000,
+              291200000,
+              254800000,
+              218400000
+            ],
+            "round_count": 5,
+            "dates_match": true
+          },
+          {
+            "notice": "906245",
+            "status": "취소공고",
+            "prices": [
+              430000000,
+              300000000,
+              200000000,
+              200000000
+            ],
+            "round_count": 4,
+            "dates_match": true
+          },
+          {
+            "notice": "909395",
+            "status": "취소공고",
+            "price": null,
+            "round_count": 1,
+            "dates_match": true
+          }
+        ],
+        "vehicle_916447_verified": [
+          "싼타페 2013년식",
+          "그랜저 2020년식",
+          "투싼 2021년식"
+        ],
+        "vehicle_rounds_and_individual_memos_visible": true,
+        "vehicle_map_links_absent_in_snapshot": true,
+        "note": "정상 새로고침 후 1657개 통합 공고, 3개 공고 각각 검색 1건 및 상세 회차 5/4/1개 날짜·가격·취소 상태 확인. 직전 반영 실패 해소. 909395 금액 미수집 유지."
+      },
+      "previously_unstored_public_notice_ids_still_absent": [
+        "905033",
+        "905292",
+        "906220",
+        "906317",
+        "906327",
+        "906330",
+        "906347",
+        "906353",
+        "906366",
+        "906385",
+        "906399",
+        "906401",
+        "906415",
+        "906419",
+        "906427",
+        "906510",
+        "906545",
+        "906583",
+        "906604",
+        "906607",
+        "906611",
+        "906622",
+        "906633",
+        "906634",
+        "906639",
+        "906850",
+        "906939",
+        "907032",
+        "907072",
+        "907122",
+        "907132",
+        "907227",
+        "907245",
+        "907260",
+        "907263",
+        "907270",
+        "907271",
+        "907285",
+        "907291",
+        "907319",
+        "907340",
+        "907355",
+        "907404",
+        "907435",
+        "907443",
+        "907460",
+        "907534",
+        "907538",
+        "907543",
+        "907565",
+        "907641",
+        "907643",
+        "907647",
+        "907665",
+        "907692",
+        "907695",
+        "907697",
+        "907698",
+        "907699",
+        "907749",
+        "907809",
+        "907820",
+        "907833",
+        "907842",
+        "907866",
+        "907905",
+        "907906",
+        "907916",
+        "907933",
+        "907944",
+        "907949",
+        "908019",
+        "908020",
+        "908027",
+        "908079",
+        "908093",
+        "908101",
+        "908102",
+        "908113",
+        "908157",
+        "908158",
+        "908160",
+        "908185",
+        "908186",
+        "908236",
+        "908239",
+        "908255",
+        "908282",
+        "908311",
+        "908315",
+        "908332",
+        "908340",
+        "908341",
+        "908346",
+        "908347",
+        "908363",
+        "908371",
+        "908435",
+        "908437",
+        "908442",
+        "908467",
+        "908516",
+        "908517",
+        "908526",
+        "908529",
+        "908530",
+        "908613",
+        "908618",
+        "908689",
+        "908739",
+        "908761",
+        "908772",
+        "908779",
+        "908785",
+        "908868",
+        "908896",
+        "908897",
+        "908905",
+        "908918",
+        "908953",
+        "909107",
+        "909148",
+        "909313",
+        "909357",
+        "909375",
+        "909418",
+        "909429",
+        "909505",
+        "909525",
+        "909541",
+        "909564",
+        "909740",
+        "909756",
+        "909802",
+        "909854",
+        "910013",
+        "910018",
+        "910060",
+        "910092",
+        "910110",
+        "910129",
+        "910236",
+        "910282",
+        "910287",
+        "910315",
+        "910330",
+        "910428",
+        "910439",
+        "910513",
+        "910531",
+        "910555",
+        "910626",
+        "910724",
+        "910871",
+        "910969",
+        "911111",
+        "911174",
+        "911235",
+        "911558",
+        "911567",
+        "911588",
+        "911592",
+        "911610",
+        "911611"
+      ],
+      "missing_cancel_round_pairs": [],
+      "actual_manual_data_merge_count": 0,
+      "remaining": "온비드 API 33/42 구간 및 과거 미수록 공고 164개, 개별 물건 낙찰 결과 전수 미완료. 오늘 법원/파산자.ai 저장 성공 증빙 보존, 재조회하지 않음."
     }
   ]
 }
