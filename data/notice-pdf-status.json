@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T08:52:27.927032+09:00",
+  "checked_at": "2026-12-22T09:44:32.756787+09:00",
   "total_notices": 366,
   "saved_notices": 342,
   "active_notices": 119,
@@ -27,7 +27,7 @@
     "908328": {
       "status": "failed",
       "bid": "10107449",
-      "checked_at": "2026-12-22T08:52:24.899375+09:00",
+      "checked_at": "2026-12-22T09:44:29.718787+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "908361": {
@@ -135,7 +135,7 @@
     "910432": {
       "status": "failed",
       "bid": "10111929",
-      "checked_at": "2026-12-22T08:51:57.903144+09:00",
+      "checked_at": "2026-12-22T09:44:01.559805+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "910433": {
@@ -219,7 +219,7 @@
     "910687": {
       "status": "failed",
       "bid": "10112438",
-      "checked_at": "2026-12-22T08:49:56.720154+09:00",
+      "checked_at": "2026-12-22T09:42:01.275690+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "910763": {
@@ -324,8 +324,8 @@
     },
     "911549": {
       "status": "failed",
-      "bid": "10114362",
-      "checked_at": "2026-12-22T08:52:11.568548+09:00",
+      "bid": "10114363",
+      "checked_at": "2026-12-22T09:44:15.505582+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "911553": {
@@ -365,14 +365,14 @@
     },
     "911637": {
       "status": "failed",
-      "bid": "10114714",
-      "checked_at": "2026-12-22T08:51:03.268979+09:00",
+      "bid": "10114715",
+      "checked_at": "2026-12-22T09:43:08.045338+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "911649": {
       "status": "failed",
-      "bid": "10114683",
-      "checked_at": "2026-12-22T08:51:29.853489+09:00",
+      "bid": "10114682",
+      "checked_at": "2026-12-22T09:43:34.749886+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "911753": {
@@ -497,7 +497,7 @@
     "912378": {
       "status": "failed",
       "bid": "10116299",
-      "checked_at": "2026-12-22T08:50:23.384070+09:00",
+      "checked_at": "2026-12-22T09:42:27.446488+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "912492": {
@@ -758,7 +758,7 @@
     "913853": {
       "status": "failed",
       "bid": "10119804",
-      "checked_at": "2026-12-22T08:50:50.079304+09:00",
+      "checked_at": "2026-12-22T09:42:54.993176+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "913945": {
@@ -817,8 +817,8 @@
     },
     "914104": {
       "status": "failed",
-      "bid": "10120540",
-      "checked_at": "2026-12-22T08:48:09.069773+09:00",
+      "bid": "10120539",
+      "checked_at": "2026-12-22T09:40:55.579530+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "914127": {
@@ -835,8 +835,8 @@
     },
     "914131": {
       "status": "failed",
-      "bid": "10120570",
-      "checked_at": "2026-12-22T08:47:55.748258+09:00",
+      "bid": "10120568",
+      "checked_at": "2026-12-22T09:40:02.622533+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "914137": {
@@ -912,7 +912,7 @@
     "914433": {
       "status": "failed",
       "bid": "10121189",
-      "checked_at": "2026-12-22T08:50:36.597805+09:00",
+      "checked_at": "2026-12-22T09:42:41.463062+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "914436": {
@@ -923,8 +923,8 @@
     },
     "914487": {
       "status": "failed",
-      "bid": "10121320",
-      "checked_at": "2026-12-22T08:51:16.530900+09:00",
+      "bid": "10121321",
+      "checked_at": "2026-12-22T09:43:22.001341+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "914505": {
@@ -1156,8 +1156,8 @@
     },
     "915715": {
       "status": "failed",
-      "bid": "10123733",
-      "checked_at": "2026-12-22T08:47:42.294322+09:00",
+      "bid": "10123734",
+      "checked_at": "2026-12-22T09:39:50.137296+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "915758": {
@@ -1274,8 +1274,8 @@
     },
     "916115": {
       "status": "failed",
-      "bid": "10124479",
-      "checked_at": "2026-12-22T08:48:36.160038+09:00",
+      "bid": "10124481",
+      "checked_at": "2026-12-22T09:40:29.870992+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "916207": {
@@ -1536,20 +1536,20 @@
     },
     "917113": {
       "status": "failed",
-      "bid": "10126504",
-      "checked_at": "2026-12-22T08:49:43.348914+09:00",
+      "bid": "10126505",
+      "checked_at": "2026-12-22T09:41:47.685927+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917116": {
       "status": "failed",
-      "bid": "10126517",
-      "checked_at": "2026-12-22T08:49:30.063286+09:00",
+      "bid": "10126518",
+      "checked_at": "2026-12-22T09:41:34.709524+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917139": {
       "status": "failed",
-      "bid": "10126528",
-      "checked_at": "2026-12-22T08:49:16.808827+09:00",
+      "bid": "10126524",
+      "checked_at": "2026-12-22T09:41:22.157808+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917147": {
@@ -1570,20 +1570,20 @@
     },
     "917185": {
       "status": "failed",
-      "bid": "10126620",
-      "checked_at": "2026-12-22T08:50:09.964029+09:00",
+      "bid": "10126622",
+      "checked_at": "2026-12-22T09:42:14.046936+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917187": {
       "status": "failed",
-      "bid": "10126624",
-      "checked_at": "2026-12-22T08:48:49.612137+09:00",
+      "bid": "10126626",
+      "checked_at": "2026-12-22T09:40:42.618800+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917194": {
       "status": "failed",
-      "bid": "10126692",
-      "checked_at": "2026-12-22T08:51:44.345554+09:00",
+      "bid": "10126694",
+      "checked_at": "2026-12-22T09:43:47.907122+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917246": {
@@ -1682,8 +1682,8 @@
     },
     "917469": {
       "status": "failed",
-      "bid": "10127222",
-      "checked_at": "2026-12-22T08:49:03.148478+09:00",
+      "bid": "10127221",
+      "checked_at": "2026-12-22T09:41:08.397086+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "917493": {
@@ -1879,8 +1879,8 @@
     },
     "918373": {
       "status": "failed",
-      "bid": "10129169",
-      "checked_at": "2026-12-22T08:47:28.910339+09:00",
+      "bid": "10129170",
+      "checked_at": "2026-12-22T09:39:36.234614+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "918414": {
@@ -2011,8 +2011,8 @@
     },
     "919023": {
       "status": "failed",
-      "bid": "10130591",
-      "checked_at": "2026-12-22T08:48:22.643043+09:00",
+      "bid": "10130592",
+      "checked_at": "2026-12-22T09:40:15.542610+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "919102": {
@@ -2129,8 +2129,8 @@
     },
     "919524": {
       "status": "failed",
-      "bid": "10131595",
-      "checked_at": "2026-12-22T08:47:15.179830+09:00",
+      "bid": "10131596",
+      "checked_at": "2026-12-22T09:39:23.779554+09:00",
       "reason": "ValueError: public previewable notice link not found"
     },
     "919592": {
