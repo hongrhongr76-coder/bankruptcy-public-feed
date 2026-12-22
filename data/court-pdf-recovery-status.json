@@ -1,12 +1,11 @@
 {
-  "checked_at_kst": "2026-12-22T12:42:37.115196+09:00",
+  "checked_at_kst": "2026-12-22T13:07:15.970153+09:00",
   "scope": "Stored court notice IDs; PDF copies only; no nationwide recheck",
   "total": 1278,
   "active_notices": 490,
   "active_pdf_saved": 490,
   "counts": {
-    "already_saved": 1275,
-    "restored": 1,
+    "already_saved": 1276,
     "failed": 2
   },
   "records": {
@@ -8268,7 +8267,7 @@
       "sha256": "9e8cb03398b7dfaef3280417cd63dc81862f8d2630118f83265729fc9a2541ac"
     },
     "36848": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-22T12:42:36.412156+09:00",
       "source": "public_pdf_mirror",
       "bytes": 5076832,
