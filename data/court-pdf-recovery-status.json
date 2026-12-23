@@ -1,11 +1,12 @@
 {
-  "checked_at_kst": "2026-12-23T10:44:51.415517+09:00",
+  "checked_at_kst": "2026-12-23T12:06:33.984654+09:00",
   "scope": "Stored court notice IDs; PDF copies only; no nationwide recheck",
-  "total": 1278,
-  "active_notices": 490,
-  "active_pdf_saved": 490,
+  "total": 1295,
+  "active_notices": 507,
+  "active_pdf_saved": 507,
   "counts": {
     "already_saved": 1276,
+    "restored": 17,
     "failed": 2
   },
   "records": {
@@ -8272,6 +8273,125 @@
       "source": "public_pdf_mirror",
       "bytes": 5076832,
       "sha256": "46adc5226111a7fd6259cbabb9b918bdc013621acc2cfda4afccaaa4371a3b0e"
+    },
+    "36865": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:15.897087+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 6031388,
+      "sha256": "815517980be3314847a6a9be4ed1ae72505c9497bb6130ca9de08688b623105f"
+    },
+    "36864": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:17.101829+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 760686,
+      "sha256": "7e8827f169572cfe86e51275b9249c7f70c4fcc9d4627fa0ad82e5fd3806feb9"
+    },
+    "36863": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:18.221207+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1372029,
+      "sha256": "9649c0618f9c201468b46990f78d8ab244220e81191eb39bf676ff6161eb3f69"
+    },
+    "36862": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:19.220910+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1245657,
+      "sha256": "ab4b990c13c11ba5923207b45390e049318e48c34a4746a953de705cc4b0cca4"
+    },
+    "36861": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:20.358512+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 362341,
+      "sha256": "4aacff0a8c1a38c35c72cabe2f9f4c0d6c387dddba0240dc0ad4c7d6ac71d40e"
+    },
+    "36860": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:21.392854+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1695954,
+      "sha256": "3005d1e8757dafd174241e5c31401d889847312912643177824e54aa51be5dc6"
+    },
+    "36859": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:22.414175+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2024864,
+      "sha256": "865d600fbd0369b36da951c3c152e335ca28f61b27fd5ef971f0b26aa6a98b38"
+    },
+    "36858": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:23.560495+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 110247,
+      "sha256": "7d405848e685e05d7608c2337f9e8dbca7a61e9d8f0e8ef44cf2b6c941c0c155"
+    },
+    "36857": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:24.742556+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 429362,
+      "sha256": "291a59f926deaa3b94d25a1db669d4eecda8bf6ad1ee99df669ff53f958b069d"
+    },
+    "36856": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:25.716024+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 174788,
+      "sha256": "ae2c51c8b28ebf40b039e80385c7190a6d1a6b81f29ec364750a290941825b7f"
+    },
+    "36855": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:26.705265+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 177673,
+      "sha256": "80c7b629184135c484f0a2d4805a016457279c146f2a3005fa13b11f917f62e9"
+    },
+    "36854": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:27.882922+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 6958368,
+      "sha256": "faeb9d1a16621a1309cadb7a0847290ab8dc64453c9b539efaf58a7aa5682369"
+    },
+    "36853": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:28.892600+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 1277299,
+      "sha256": "ae2eb23462d9e0be03290647fe2ef9b95e6a74d733ffb61c4aa61b44a8b38dfe"
+    },
+    "36852": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:30.036184+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 586573,
+      "sha256": "c023a4247fa99e87dbeef3ab80feed3c4e11270503a87002a71c225f56373421"
+    },
+    "36851": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:31.061070+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 2055920,
+      "sha256": "800c04ae79008190e1f6c1b487398e3caea935c177eb9ae1d828e106012bbe48"
+    },
+    "36850": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:32.128425+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 3205309,
+      "sha256": "99798eddea61a49ba60d846fbace334c28b2a4512cc289cf2b8475fc7c52e235"
+    },
+    "36849": {
+      "status": "restored",
+      "checked_at": "2026-12-23T12:06:33.281027+09:00",
+      "source": "public_pdf_mirror",
+      "bytes": 5492640,
+      "sha256": "250714c6760093ced1c0f1d3d5c2705e101867852be077133cd3a0f68f49d580"
     }
   }
 }
