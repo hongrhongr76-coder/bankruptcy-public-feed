@@ -1,9 +1,9 @@
 {
-  "checked_at_kst": "2026-12-24T10:52:39.430864+09:00",
+  "checked_at_kst": "2026-12-24T12:05:19.550284+09:00",
   "scope": "Stored court notice IDs; PDF copies only; no nationwide recheck",
   "total": 1295,
-  "active_notices": 507,
-  "active_pdf_saved": 507,
+  "active_notices": 489,
+  "active_pdf_saved": 489,
   "counts": {
     "already_saved": 1293,
     "failed": 2
