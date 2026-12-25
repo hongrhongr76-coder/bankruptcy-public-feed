@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-25T20:04:12.912917+09:00",
+  "checked_at_kst": "2026-12-26T03:59:38.520616+09:00",
   "scope": "Stored court notice IDs; PDF copies only; no nationwide recheck",
   "total": 1324,
   "active_notices": 536,
@@ -5164,7 +5164,7 @@
     },
     "35763": {
       "status": "failed",
-      "checked_at": "2026-12-25T20:04:12.212230+09:00",
+      "checked_at": "2026-12-26T03:59:37.820092+09:00",
       "reason": "mirror_http_404"
     },
     "35762": {
@@ -7304,7 +7304,7 @@
     },
     "36075": {
       "status": "failed",
-      "checked_at": "2026-12-25T20:04:11.215771+09:00",
+      "checked_at": "2026-12-26T03:59:36.813336+09:00",
       "reason": "mirror_http_404"
     },
     "31315": {
