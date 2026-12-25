@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T19:49:27.901327+09:00",
+  "checked_at": "2026-12-26T03:57:51.247108+09:00",
   "total_notices": 386,
   "saved_notices": 359,
   "active_notices": 102,
@@ -27,8 +27,8 @@
     "908328": {
       "status": "failed",
       "bid": "10107449",
-      "checked_at": "2026-12-25T19:49:24.867913+09:00",
-      "reason": "ValueError: public previewable notice link not found"
+      "checked_at": "2026-12-26T03:57:48.218655+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "908361": {
       "status": "saved",
@@ -135,8 +135,8 @@
     "910432": {
       "status": "failed",
       "bid": "10111929",
-      "checked_at": "2026-12-25T19:48:34.407317+09:00",
-      "reason": "ValueError: public previewable notice link not found"
+      "checked_at": "2026-12-26T03:56:52.150989+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "910433": {
       "status": "saved",
@@ -219,7 +219,7 @@
     "910687": {
       "status": "failed",
       "bid": "10112438",
-      "checked_at": "2026-12-25T19:44:34.198348+09:00",
+      "checked_at": "2026-12-26T03:52:39.824626+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "910763": {
@@ -294,8 +294,8 @@
     },
     "911271": {
       "status": "failed",
-      "bid": "10113644",
-      "checked_at": "2026-12-25T19:42:14.031702+09:00",
+      "bid": "10113647",
+      "checked_at": "2026-12-26T03:50:19.649962+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "911427": {
@@ -330,8 +330,8 @@
     },
     "911549": {
       "status": "failed",
-      "bid": "10114363",
-      "checked_at": "2026-12-25T19:49:02.438131+09:00",
+      "bid": "10114362",
+      "checked_at": "2026-12-26T03:57:20.184693+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "911553": {
@@ -371,15 +371,15 @@
     },
     "911637": {
       "status": "failed",
-      "bid": "10114714",
-      "checked_at": "2026-12-25T19:46:54.362925+09:00",
+      "bid": "10114715",
+      "checked_at": "2026-12-26T03:55:00.007444+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "911649": {
       "status": "failed",
-      "bid": "10114683",
-      "checked_at": "2026-12-25T19:47:44.870253+09:00",
-      "reason": "ValueError: public previewable notice link not found"
+      "bid": "10114682",
+      "checked_at": "2026-12-26T03:55:56.081444+09:00",
+      "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "911753": {
       "status": "saved",
@@ -503,7 +503,7 @@
     "912378": {
       "status": "failed",
       "bid": "10116299",
-      "checked_at": "2026-12-25T19:45:30.264955+09:00",
+      "checked_at": "2026-12-26T03:53:35.900087+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "912492": {
@@ -764,7 +764,7 @@
     "913853": {
       "status": "failed",
       "bid": "10119804",
-      "checked_at": "2026-12-25T19:46:26.329221+09:00",
+      "checked_at": "2026-12-26T03:54:31.971324+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "913945": {
@@ -823,8 +823,8 @@
     },
     "914104": {
       "status": "failed",
-      "bid": "10120528",
-      "checked_at": "2026-12-25T19:41:17.967033+09:00",
+      "bid": "10120540",
+      "checked_at": "2026-12-26T03:49:23.575603+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "914127": {
@@ -841,8 +841,8 @@
     },
     "914131": {
       "status": "failed",
-      "bid": "10120564",
-      "checked_at": "2026-12-25T19:40:49.935008+09:00",
+      "bid": "10120570",
+      "checked_at": "2026-12-26T03:48:55.540680+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "914137": {
@@ -918,7 +918,7 @@
     "914433": {
       "status": "failed",
       "bid": "10121189",
-      "checked_at": "2026-12-25T19:45:58.297508+09:00",
+      "checked_at": "2026-12-26T03:54:03.935105+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "914436": {
@@ -929,8 +929,8 @@
     },
     "914487": {
       "status": "failed",
-      "bid": "10121321",
-      "checked_at": "2026-12-25T19:47:22.399613+09:00",
+      "bid": "10121320",
+      "checked_at": "2026-12-26T03:55:28.043215+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "914505": {
@@ -1180,8 +1180,8 @@
     },
     "915715": {
       "status": "failed",
-      "bid": "10123731",
-      "checked_at": "2026-12-25T19:39:53.868860+09:00",
+      "bid": "10123734",
+      "checked_at": "2026-12-26T03:47:59.472076+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "915758": {
@@ -1298,8 +1298,8 @@
     },
     "916115": {
       "status": "failed",
-      "bid": "10124480",
-      "checked_at": "2026-12-25T19:39:25.836990+09:00",
+      "bid": "10124481",
+      "checked_at": "2026-12-26T03:47:31.435850+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "916207": {
@@ -1560,20 +1560,20 @@
     },
     "917113": {
       "status": "failed",
-      "bid": "10126505",
-      "checked_at": "2026-12-25T19:44:06.166291+09:00",
+      "bid": "10126504",
+      "checked_at": "2026-12-26T03:52:11.789671+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917116": {
       "status": "failed",
-      "bid": "10126518",
-      "checked_at": "2026-12-25T19:43:38.133808+09:00",
+      "bid": "10126517",
+      "checked_at": "2026-12-26T03:51:43.754608+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917139": {
       "status": "failed",
-      "bid": "10126524",
-      "checked_at": "2026-12-25T19:43:10.101092+09:00",
+      "bid": "10126528",
+      "checked_at": "2026-12-26T03:51:15.717925+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917147": {
@@ -1594,20 +1594,20 @@
     },
     "917185": {
       "status": "failed",
-      "bid": "10126621",
-      "checked_at": "2026-12-25T19:45:02.231748+09:00",
+      "bid": "10126622",
+      "checked_at": "2026-12-26T03:53:07.861908+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917187": {
       "status": "failed",
-      "bid": "10126625",
-      "checked_at": "2026-12-25T19:40:21.902414+09:00",
+      "bid": "10126626",
+      "checked_at": "2026-12-26T03:48:27.505920+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917194": {
       "status": "failed",
-      "bid": "10126693",
-      "checked_at": "2026-12-25T19:48:12.907372+09:00",
+      "bid": "10126694",
+      "checked_at": "2026-12-26T03:56:24.116374+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917246": {
@@ -1706,8 +1706,8 @@
     },
     "917469": {
       "status": "failed",
-      "bid": "10127219",
-      "checked_at": "2026-12-25T19:42:42.067530+09:00",
+      "bid": "10127222",
+      "checked_at": "2026-12-26T03:50:47.684930+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "917493": {
@@ -1903,8 +1903,8 @@
     },
     "918373": {
       "status": "failed",
-      "bid": "10129168",
-      "checked_at": "2026-12-25T19:38:29.767473+09:00",
+      "bid": "10129169",
+      "checked_at": "2026-12-26T03:46:35.367360+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "918414": {
@@ -2035,8 +2035,8 @@
     },
     "919023": {
       "status": "failed",
-      "bid": "10130592",
-      "checked_at": "2026-12-25T19:38:57.801712+09:00",
+      "bid": "10130593",
+      "checked_at": "2026-12-26T03:47:03.402464+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "919102": {
@@ -2153,8 +2153,8 @@
     },
     "919524": {
       "status": "failed",
-      "bid": "10131596",
-      "checked_at": "2026-12-25T19:38:01.735853+09:00",
+      "bid": "10131595",
+      "checked_at": "2026-12-26T03:46:07.332479+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "919592": {
@@ -2440,8 +2440,8 @@
     },
     "920448": {
       "status": "failed",
-      "bid": "10133602",
-      "checked_at": "2026-12-25T19:37:33.699033+09:00",
+      "bid": "10133600",
+      "checked_at": "2026-12-26T03:45:39.289728+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "906245": {
@@ -2456,7 +2456,7 @@
     "909395": {
       "status": "failed",
       "bid": "10109582",
-      "checked_at": "2026-12-25T19:41:46.000956+09:00",
+      "checked_at": "2026-12-26T03:49:51.613205+09:00",
       "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     "907124": {
