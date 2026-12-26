@@ -999,16 +999,19 @@
       "property_map_links_absent": true
     },
     "latest_retry": {
-      "checked_at_kst": "2026-12-26T10:15:20+09:00",
+      "checked_at_kst": "2026-12-26T12:05:19+09:00",
       "site_total": 1724,
-      "new_onbid_notices_visible": 9,
       "site_header_last_court_success": "2026-12-22 02:59",
-      "site_header_last_attempt": "2026-12-25 11:53",
+      "site_header_last_attempt": "2026-12-26 11:43",
+      "site_header_attempt_pages": 4,
+      "site_header_attempt_count": 40,
+      "site_header_attempt_total": 457,
       "sample_case_no": 36270,
       "sample_court": "부산회생법원",
       "sample_property_display": true,
       "sample_current_listing_status": "기존 수록 공고 · 현재 게시 여부 미확인",
-      "actual_current_list_label_verified": false
+      "actual_current_list_label_verified": false,
+      "official_requery": false
     },
     "schema_repair": {
       "at_kst": "2026-12-26T10:59:24+09:00",
@@ -1026,10 +1029,22 @@
       "sample_id": 36270,
       "sample_status": "기존 수록 공고 · 현재 게시 여부 미확인",
       "result": "공개 피드 수정 main 재조회 성공. 실제 사이트 새로고침은 이전 캐시 표시 유지. 재수집 없이 다음 반영 재시도."
+    },
+    "previous_retry": {
+      "checked_at_kst": "2026-12-26T10:15:20+09:00",
+      "site_total": 1724,
+      "new_onbid_notices_visible": 9,
+      "site_header_last_court_success": "2026-12-22 02:59",
+      "site_header_last_attempt": "2026-12-25 11:53",
+      "sample_case_no": 36270,
+      "sample_court": "부산회생법원",
+      "sample_property_display": true,
+      "sample_current_listing_status": "기존 수록 공고 · 현재 게시 여부 미확인",
+      "actual_current_list_label_verified": false
     }
   },
   "previous_full_success": "2026-12-22T02:59:32.000+09:00",
-  "remaining": "공식 46페이지 457건과 사이트 번호 일치 기존 증빙 유지. 피드 입력 검증 오류 두 종류 보완 완료; 최신 사이트 수신 및 실제 43건 반영 미확인. 법원 공식 재조회 금지.",
+  "remaining": "공식 46페이지 457건 및 기존 사이트 번호 전수 대조 증빙 보존. 11:43 후속 실패로 증빙 요약이 덮인 문제는 main 복구 및 워크플로 가드 수정. 실사용 사이트는 아직 11:43 실패 표시/36270 현재 게시 미확인. 원본 재수집 없이 반영 재시도.",
   "repository_reconciliation_after_merge": {
     "checked_at_kst": "2026-12-26T10:05:15+09:00",
     "feed_blob_sha": "d616a024022127deca6a6fc196726207e474f29d",
@@ -1041,5 +1056,66 @@
       36270
     ],
     "unconfirmed_metadata_preserved": true
+  },
+  "automatic_regression": {
+    "checked_at_kst": "2026-12-26T12:05:19+09:00",
+    "workflow_commit": "2d469d90b4394c125cd4ae08de62215d6f3592c7",
+    "restoration_commit": "bef69da679c83bb0182f002c1684c5d760a1363b",
+    "feed_blob": "ec41954c46027cee4653e3131f66f0abf4428791",
+    "offline_validation": "Python compile 및 저장된 당일 증빙 457/1321개로 원본 HTTP 재조회 없이 통과, 기존 성공 기록 보존. 실제 Actions 재실행은 하지 않음.",
+    "latest_automatic_attempt": {
+      "attempted_at_kst": "2026-12-26T11:43:35+09:00",
+      "pages": 4,
+      "verified_count": 40,
+      "reported_total": 457,
+      "current_ids": [
+        36894,
+        36893,
+        36892,
+        36891,
+        36890,
+        36889,
+        36888,
+        36887,
+        36886,
+        36885,
+        36884,
+        36883,
+        36882,
+        36881,
+        36880,
+        36879,
+        36878,
+        36877,
+        36876,
+        36875,
+        36874,
+        36873,
+        36872,
+        36871,
+        36870,
+        36869,
+        36868,
+        36867,
+        36866,
+        36865,
+        36864,
+        36863,
+        36862,
+        36861,
+        36860,
+        36859,
+        36858,
+        36857,
+        36856,
+        36855
+      ],
+      "errors": [
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      ],
+      "detail_errors": 7,
+      "source": "GitHub Daily public notice index",
+      "complete": false
+    }
   }
 }
