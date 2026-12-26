@@ -1009,10 +1009,27 @@
       "sample_property_display": true,
       "sample_current_listing_status": "기존 수록 공고 · 현재 게시 여부 미확인",
       "actual_current_list_label_verified": false
+    },
+    "schema_repair": {
+      "at_kst": "2026-12-26T10:59:24+09:00",
+      "commit": "692adf3b367b49167e324d50e3cc510ef4ff92f0",
+      "feed_blob": "addac7727c4346cab9bffa72d47a2c0dae3f53d6",
+      "defects": [
+        "report.records_preserved 1274 while records 1321",
+        "43 court attachment fields null (client requires boolean, false renders attachment-unverified)"
+      ],
+      "validated_against_existing_client_schema": true,
+      "latest_live_recheck": "2026-12-26T11:00:30+09:00",
+      "latest_site_number": 1724,
+      "last_attempt_display": "2026-12-25 11:53",
+      "last_success_display": "2026-12-22 02:59",
+      "sample_id": 36270,
+      "sample_status": "기존 수록 공고 · 현재 게시 여부 미확인",
+      "result": "공개 피드 수정 main 재조회 성공. 실제 사이트 새로고침은 이전 캐시 표시 유지. 재수집 없이 다음 반영 재시도."
     }
   },
   "previous_full_success": "2026-12-22T02:59:32.000+09:00",
-  "remaining": "457개 공식 번호와 사이트 86페이지 번호는 모두 일치. 43개 공고 공식 목록 보완 저장소 재조회 성공. 당일 공식 목록 대조 표기 및 최신 반영 값 미확인으로 완료 플래그를 변경하지 않음. 대법원 재수집하지 않고 저장된 자료의 사이트 반영만 재시도.",
+  "remaining": "공식 46페이지 457건과 사이트 번호 일치 기존 증빙 유지. 피드 입력 검증 오류 두 종류 보완 완료; 최신 사이트 수신 및 실제 43건 반영 미확인. 법원 공식 재조회 금지.",
   "repository_reconciliation_after_merge": {
     "checked_at_kst": "2026-12-26T10:05:15+09:00",
     "feed_blob_sha": "d616a024022127deca6a6fc196726207e474f29d",
