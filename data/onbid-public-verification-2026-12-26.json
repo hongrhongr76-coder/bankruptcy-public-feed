@@ -323,7 +323,7 @@
         "deadline": "2027-01-11 17:00"
       }
     ],
-    "latest_retry_at_kst": "2026-12-26T10:58:00+09:00"
+    "latest_retry_at_kst": "2026-12-26T12:05:19+09:00"
   },
   "public_results_check": {
     "complete": false,
@@ -341,7 +341,7 @@
     "total": 42,
     "checked_at_kst": "2026-12-24T12:26:41.950575+09:00"
   },
-  "remaining": "전체 API 42개 중 9개 구간 보관 완료, 공개 결과 전수 미완료. 9개 신규 목록과 두 차량의 공식 첫 회차 표시 검증 완료. 추가 11회차 실제 공매번호/표시 및 나머지 7개 상세 확인 필요.",
+  "remaining": "기존 공개 목록 103행/102 고유 공고·회차 쌍과 신규 9개 보존. 공개 입찰결과 파산자산 필터 선택 미완료, API 9/42 구간 완료. 기존 11개 후속 회차 및 7개 신규 상세 미확인.",
   "vehicle_round_details": [
     {
       "no": "921002",
@@ -530,5 +530,24 @@
         "total": 65
       }
     ]
+  },
+  "latest_public_result_retry": {
+    "checked_at_kst": "2026-12-26T12:05:19+09:00",
+    "source": "온비드 공개 공고입찰결과",
+    "published_from": "2026-11-26",
+    "published_to": "2026-12-26",
+    "opening_from": "2026-11-26",
+    "opening_to": "2026-12-26",
+    "asset_type": "부동산 기본값",
+    "estate_type_filter": "전체 (파산자산 선택 탭 전환 불가)",
+    "default_unfiltered_total": 2428,
+    "verified_bankruptcy_result_rows": 0,
+    "complete": false,
+    "note": "일반재산을 포함한 전체 기본값 결과는 파산자산 검증으로 사용하지 않음. 정상 UI 검색 탭 전환 실패로 추가 확인 불가.",
+    "site_916447": {
+      "three_vehicles_visible": true,
+      "individual_notes_visible": true,
+      "property_map_links_absent": true
+    }
   }
 }
