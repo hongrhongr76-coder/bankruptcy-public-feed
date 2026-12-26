@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "date_kst": "2026-12-26",
+  "attempts": [
+    {
+      "checked_at_kst": "2026-12-26T18:08:07+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+      "site_total": 1724,
+      "scheduled_notices": 249,
+      "under_50000000": 193,
+      "court": {
+        "proof_path": "data/court-verification-2026-12-26.json",
+        "proof_blob": "86f7a7cb8f1ee3a03649d02a147d8fb3b56e14e0",
+        "official_completed_at_kst": "2026-12-26T09:05:00+09:00",
+        "pages": 46,
+        "reported_total": 457,
+        "unique": 457,
+        "duplicates": 0,
+        "id_sum": 16729759,
+        "repo_matched": 457,
+        "previous_site_matched": 457,
+        "site_reflection_complete": false,
+        "site_header_last_success": "2026-12-22 02:59",
+        "site_header_last_attempt": "2026-12-26 11:43 · 4페이지 40/457",
+        "source_requery": false,
+        "reason": "당일 공식 원본 목록 성공 증빙 보존. 운영 사이트 당일 목록 라벨 및 최신 시각 미반영. 기존 소스 접근 준비 실패로 배포 없음. 반복 조회 없이 반영 상태를 재확인."
+      },
+      "pasanja": {
+        "proof_path": "data/pasanja-verification-2026-12-26.json",
+        "proof_blob": "52785395f091850bc7ea850b50e63051d9f53a5c",
+        "public_list_completed_at_kst": "2026-12-26T10:09:00+09:00",
+        "pages": 67,
+        "reported_total": 1321,
+        "unique": 1321,
+        "duplicates": 0,
+        "id_sum": 47852170,
+        "repo_matched": 1321,
+        "previous_site_matched": 1321,
+        "site_header_last_success": "2026-12-22 08:38 (보관)",
+        "site_displayed_records": 1274,
+        "site_reflection_complete": false,
+        "source_requery": false,
+        "reason": "47건 신규 가격 증빙은 17시 검증 기록에 보존. 전체 정정·태그 및 최신 시각 미반영."
+      },
+      "onbid": {
+        "proof_path": "data/onbid-public-verification-2026-12-26.json",
+        "previous_coverage_checked_at_kst": "2026-12-26T12:06:50.345612+09:00",
+        "verified_ranges": 10,
+        "total_ranges": 42,
+        "remaining_ranges": 32,
+        "unique_stored_rounds": 1761,
+        "unique_stored_notices": 395,
+        "current_verified_rounds": 1413,
+        "current_verified_notices": 320,
+        "public_list_rows": 103,
+        "public_list_unique_pairs": 102,
+        "public_results_complete": false,
+        "verified_cancelled_rounds": 19,
+        "source_retry": {
+          "workflow_run_id": 51925898053,
+          "status": "in_progress",
+          "requested_at_kst": "2026-12-26T18:06:39+09:00",
+          "direct_public_site_requery": false,
+          "reason": "기존 공식 공공데이터 API 정상 실행 경로 재시도. 원본 공개 사이트 접근 제한 우회 없음."
+        },
+        "vehicle_916447": {
+          "all_three_visible": true,
+          "individual_notes_visible": true,
+          "property_map_links_absent": true
+        }
+      },
+      "source_blob_shas": {
+        "feed": "ec41954c46027cee4653e3131f66f0abf4428791",
+        "onbid": "831bc7cb91c412c6a065156d397d040bfa607e90",
+        "details": "4a9f9e58ff705860076aaa23b684ba20bd739462",
+        "photo_candidates": "046367a164c28157ee38038f4d62b855ad0d7eea",
+        "asset_details": "d967a73848bc1dbbdf5808d97c805dec6bdf1315",
+        "notice_pdf_status": "73911ec37e239a9a73d4a939b2f516c3f0b1609c"
+      },
+      "asset_details": {
+        "workflow_run_id": 51919988202,
+        "generated_at": "2026-12-26T17:11:51.358028+09:00",
+        "previous_count": 435,
+        "current_count": 439,
+        "new_ids": [
+          35879,
+          35882,
+          35884,
+          35887
+        ],
+        "previous_removed": 0,
+        "site_reported_enriched": 211,
+        "new_records_site_display_verified": [
+          {
+            "id": 35879,
+            "field": "itemName",
+            "value": "과립건조기 외",
+            "map_links_absent": true
+          },
+          {
+            "id": 35882,
+            "field": "address",
+            "value": "경기도 양주시 백석읍 홍죽리 220-17",
+            "map_links_present": true
+          },
+          {
+            "id": 35884,
+            "field": "itemName",
+            "value": "노트북",
+            "map_links_absent": true
+          },
+          {
+            "id": 35887,
+            "field": "address",
+            "value": "전북특별자치도 부안군 보안면 상림리 874-1",
+            "map_links_present": true
+          }
+        ],
+        "all_four_memos_and_preview_links_visible": true,
+        "note": "자동 PDF 추출 결과의 저장소 값과 UI 표시 일치 확인; 원문 독립 내용 및 권리 검증 아님."
+      },
+      "notice_pdfs": {
+        "checked_at": "2026-12-26T11:07:42.292056+09:00",
+        "total": 395,
+        "saved": 368,
+        "failed": 27,
+        "unattempted": 0,
+        "link_not_found": 26,
+        "viewer_timeout": 1,
+        "confirmed_not_provided": 0,
+        "workflow_last_run_id": 51890323844,
+        "last_run_did_collect": false,
+        "last_actual_collection_run": 51880949582,
+        "last_actual_collection_at_kst": "2026-12-26T11:07:42+09:00",
+        "workflow_enabled": true,
+        "scheduled_runs_delayed_or_absent": true,
+        "manual_retry_dispatched": false,
+        "note": "온비드 공식 API 재시도 진행 중, 완료 후 미시도 신규가 있다면 기존 PDF 연동 작업 실행. 26건 링크 미확인은 PDF 미제공 확정 아님. 동일 원본 사이트 접근 제한이 해소되기 전 임의 재시도·우회하지 않음."
+      }
+    }
+  ]
+}
