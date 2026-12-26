@@ -1488,16 +1488,36 @@
       "site_reflection_complete": false
     },
     "latest_retry": {
-      "checked_at_kst": "2026-12-26T12:05:19+09:00",
+      "checked_at_kst": "2026-12-26T16:05:51+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "site_total": 1724,
+      "site_header_last_mirror": "2026-12-22 08:38 (보관)",
       "sample_id": 36894,
       "source_listed_price": 80000000,
       "site_visible_price": 80000000,
-      "site_price_label": "공개 목록 기재 가격·회차 미확인",
+      "site_price_label": "공개 목록 기재 가격 · 회차 미확인",
       "site_source": "파산자.ai 공개 목록 자동 수집",
       "sample_reflection_verified": true,
-      "all_changes_verified": false
-    }
+      "all_changes_verified": false,
+      "repository_blob": "ec41954c46027cee4653e3131f66f0abf4428791",
+      "repository_membership_matches": 1321,
+      "repository_duplicate_count": 0,
+      "source_requery": false,
+      "note": "오전 67페이지/1321건 원본 목록과 47개 신규 저장 증빙 보존. 사이트 최신 확인 시각/전체 변경 반영 미완료."
+    },
+    "retry_history": [
+      {
+        "checked_at_kst": "2026-12-26T12:05:19+09:00",
+        "site_total": 1724,
+        "sample_id": 36894,
+        "source_listed_price": 80000000,
+        "site_visible_price": 80000000,
+        "site_price_label": "공개 목록 기재 가격·회차 미확인",
+        "site_source": "파산자.ai 공개 목록 자동 수집",
+        "sample_reflection_verified": true,
+        "all_changes_verified": false
+      }
+    ]
   },
   "detail_verification": false,
   "remaining": "공개 목록 67페이지 1321건 보존, 47건 병합. 36894 공개 가격 8천만원 및 출처 실제 표시 확인. 다른 신규 및 정정의 값과 당일 최신 표시 전수 확인은 미완료. 원본 목록 재수집하지 않음.",
