@@ -150,6 +150,181 @@
           "note": "GitHub main directory returned saved filenames and size metadata; no missing/mismatched size among 368 Onbid files. Full file hashes not independently recomputed."
         }
       }
+    },
+    {
+      "checked_at_kst": "2026-12-26T19:08:11+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+      "site_total": 1724,
+      "scheduled_notices": 249,
+      "under_50000000": 194,
+      "court": {
+        "proof_path": "data/court-verification-2026-12-26.json",
+        "proof_blob": "86f7a7cb8f1ee3a03649d02a147d8fb3b56e14e0",
+        "official_completed_at_kst": "2026-12-26T09:05:00+09:00",
+        "pages": 46,
+        "reported_total": 457,
+        "unique": 457,
+        "duplicates": 0,
+        "id_sum": 16729759,
+        "repo_matched": 457,
+        "previous_site_matched": 457,
+        "site_reflection_complete": false,
+        "site_header_last_success": "2026-12-22 02:59",
+        "site_header_last_attempt": "2026-12-26 11:43 · 4페이지 40/457",
+        "source_requery": false,
+        "reason": "당일 공식 전국 46페이지 457건 원본 증빙 및 번호 집합 일치 보존. 실사용 사이트의 당일 성공시각·보관 라벨 미반영, 이번 실행은 저장된 데이터의 사이트 표시 재확인만 완료. 공식 재조회 없음."
+      },
+      "pasanja": {
+        "proof_path": "data/pasanja-verification-2026-12-26.json",
+        "proof_blob": "52785395f091850bc7ea850b50e63051d9f53a5c",
+        "public_list_completed_at_kst": "2026-12-26T10:09:00+09:00",
+        "pages": 67,
+        "reported_total": 1321,
+        "unique": 1321,
+        "duplicates": 0,
+        "id_sum": 47852170,
+        "repo_matched": 1321,
+        "previous_site_matched": 1321,
+        "site_header_last_success": "2026-12-22 08:38 (보관)",
+        "site_displayed_records": 1274,
+        "site_reflection_complete": false,
+        "source_requery": false,
+        "reason": "당일 공개 67페이지 1321건 증빙 보존. 이전 47개 신규 중 43개 가격 확인, 4개 가격 미확인, 7개 보관 라벨 및 상단 1274건·12/22 표시 미반영. 원본 재조회 없이 사이트 표시 재확인."
+      },
+      "onbid": {
+        "proof_path": "data/onbid-public-verification-2026-12-26.json",
+        "proof_blob": "f7394cac25f67fe86644fbaaf234221d34daa571",
+        "coverage_checked_at_kst": "2026-12-26T18:07:21.788106+09:00",
+        "verified_ranges": 10,
+        "total_ranges": 42,
+        "remaining_ranges": 32,
+        "unique_stored_rounds": 1761,
+        "unique_stored_notices": 395,
+        "current_verified_rounds": 1413,
+        "current_verified_notices": 320,
+        "public_list_rows": 103,
+        "public_list_unique_pairs": 102,
+        "public_results_complete": false,
+        "site_reflection_complete": false,
+        "source_retry": {
+          "workflow_run_id": 51925898053,
+          "requested_at_kst": "2026-12-26T18:06:39+09:00",
+          "completed_at_kst": "2026-12-26T18:26:08+09:00",
+          "status": "completed",
+          "conclusion": "success",
+          "coverage_complete": false,
+          "direct_public_site_requery": false,
+          "source_requery_this_run": false
+        },
+        "new_notices": 0,
+        "new_rounds": 0,
+        "removed_rounds": 0,
+        "changed_notices": 14,
+        "changed_rounds": 38,
+        "changed_lot_prices": 11,
+        "detail_verified_previous": 276,
+        "detail_verified_current": 277,
+        "detail_failed_previous": 74,
+        "detail_failed_current": 73,
+        "rounds_with_lots_previous": 1745,
+        "rounds_with_lots_current": 1756,
+        "status_changes": {
+          "입찰마감": 11,
+          "유찰": 7,
+          "낙찰": 1,
+          "취소": 6,
+          "0002": 2
+        },
+        "all_changed_rounds_site_confirmed": true,
+        "site_aggregate_cancelled_displayed": 19,
+        "site_aggregate_result_summary_stale": true,
+        "notice_917813": {
+          "award_round": 6,
+          "cancelled_rounds": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "award_price_verified": false
+        },
+        "remaining_reason": "API 3구간 오류 후 추가 29구간 미확인; 공개 낙찰결과 및 사이트 상단 집계 미반영. 원본 접근 제한 우회·동일 작업 중복 실행 없음.",
+        "vehicle_916447": {
+          "all_three_visible": true,
+          "individual_notes_visible": true,
+          "property_map_links_absent": true
+        }
+      },
+      "source_blob_shas": {
+        "feed": "ec41954c46027cee4653e3131f66f0abf4428791",
+        "onbid": "140476ad36ceae3d4cf9af7bf16e1e6bb04adc20",
+        "details": "4a9f9e58ff705860076aaa23b684ba20bd739462",
+        "photo_candidates": "046367a164c28157ee38038f4d62b855ad0d7eea",
+        "asset_details": "25bd64b8e3f538f418ae1d67792e2b93cc524285",
+        "notice_pdf_status": "73911ec37e239a9a73d4a939b2f516c3f0b1609c"
+      },
+      "asset_details": {
+        "workflow_run_id": 51928879067,
+        "generated_at": "2026-12-26T18:35:02.768810+09:00",
+        "previous_count": 439,
+        "current_count": 442,
+        "new_ids": [
+          35869,
+          35871,
+          35872
+        ],
+        "previous_removed": 0,
+        "site_reported_enriched": 211,
+        "new_records_site_display_verified": [
+          {
+            "id": 35869,
+            "field": "address",
+            "value": "경기 가평군 설악면 신천리 192-16",
+            "map_links_present": true
+          },
+          {
+            "id": 35871,
+            "field": "address",
+            "value": "경기 양평군 양평읍 덕평리 518-2",
+            "map_links_present": true
+          },
+          {
+            "id": 35872,
+            "field": "address",
+            "value": "경기 양평군 양평읍 매월리 104",
+            "map_links_present": true
+          }
+        ],
+        "all_three_memos_and_preview_links_visible": true,
+        "note": "자동 PDF 추출 결과의 저장소 값과 UI 표시 일치. 원문 독립 내용 및 권리 검증 아님."
+      },
+      "notice_pdfs": {
+        "checked_at": "2026-12-26T11:07:42.292056+09:00",
+        "total": 395,
+        "saved": 368,
+        "failed": 27,
+        "unattempted": 0,
+        "link_not_found": 26,
+        "viewer_timeout": 1,
+        "confirmed_not_provided": 0,
+        "workflow_current_run_id": 51931798105,
+        "workflow_current_run_started_at_kst": "2026-12-26T19:01:36+09:00",
+        "workflow_current_status": "in_progress",
+        "manual_retry_dispatched": false,
+        "note": "기존 3시간 주기 실행 중이라 중복하지 않음. 미제공 확정이 아닌 링크 미확인 26건·뷰어 시간초과 1건. 이번 실행에서 저장 건수 변화 없음."
+      },
+      "details": {
+        "records": 260,
+        "new_records": 0
+      },
+      "photo_candidates": {
+        "records": 560,
+        "new_verified_public_photos": 0
+      },
+      "manual_notice_data_repairs": 0,
+      "manual_workflow_dispatches": 0
     }
   ]
 }
