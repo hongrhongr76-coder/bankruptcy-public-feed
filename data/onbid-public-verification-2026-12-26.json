@@ -760,7 +760,7 @@
       "source_note": "12:06 공식 API 부분 수집 자료에 대한 실제 사이트 대조, 온비드 후속 회차 원문 독립 재조회 미완료. 확인된 낙찰/접수 여부 추가 없음."
     },
     "latest_header_retry": {
-      "checked_at_kst": "2026-12-26T17:09:14+09:00",
+      "checked_at_kst": "2026-12-26T18:08:07+09:00",
       "site_total": 1724,
       "site_onbid_api_time": "2026-12-26 12:06",
       "scheduled_notices": 249,
@@ -773,7 +773,17 @@
       "cancelled_rounds_verified": 19,
       "full_public_results_complete": false,
       "source_requery": false,
-      "reason": "앞선 정상 브라우저 접근 제한 존중, 동일 출처 재접속하지 않음. 새 공식 수집 실행 확인 안 됨. 16시 대조 36건의 새 회차 반영 증빙 보존."
+      "reason": "실사용 사이트 1724건 및 10/42구간 표시 재확인. 직접 온비드 공개 홈페이지 재접속은 이전 접근 제한 존중. 별도 기존 승인된 공식 공공데이터 API 수집 워크플로는 중복 실행 없음 확인 후 정상 수동 실행; 결과 대기 중.",
+      "site_916447": {
+        "three_vehicles_visible": true,
+        "vehicle_names": [
+          "싼타페 (2013년식)",
+          "그랜저 (2020년식)",
+          "투싼 (2021년식)"
+        ],
+        "individual_notes_visible": true,
+        "property_map_links_absent": true
+      }
     }
   },
   "public_results_check": {
@@ -1164,7 +1174,7 @@
     }
   ],
   "latest_onbid_blob_sha": "831bc7cb91c412c6a065156d397d040bfa607e90",
-  "last_attempt_at_kst": "2026-12-26T16:05:51+09:00",
+  "last_attempt_at_kst": "2026-12-26T18:06:39+09:00",
   "category_metadata_repair": {
     "checked_at_kst": "2026-12-26T11:00:30+09:00",
     "commit": "975e9cb86c8ff12903f6e820d8fd6da4c874fead",
@@ -1236,6 +1246,17 @@
       "details_blob": "4a9f9e58ff705860076aaa23b684ba20bd739462",
       "changes_since_previous_check": 0,
       "official_source_requery": false
+    },
+    "api_retry": {
+      "requested_at_kst": "2026-12-26T18:06:39+09:00",
+      "run_id": 51925898053,
+      "status_at_kst": "2026-12-26T18:08:07+09:00",
+      "status": "in_progress",
+      "previous_range_success_count": 10,
+      "total_ranges": 42,
+      "public_website_requery": false,
+      "source": "existing Onbid daily collection workflow using authorized official public-data API",
+      "completion_verified": false
     }
   }
 }
