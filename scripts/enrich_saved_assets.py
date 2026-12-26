@@ -65,6 +65,9 @@ def addr_list(s):
 
 def safe_item(s):
     s=clean(s)
+    # A table's column headings are not an asset name. Reject only multi-label combinations.
+    headers=(r'연\s*식',r'모델\s*연도',r'차량\s*번호',r'차\s*종',r'주행\s*거리',r'사이즈\s*\([^)]*\)',r'수량\s*\([^)]*\)',r'자수',r'비고')
+    if sum(bool(re.search(h,s)) for h in headers)>=2:return ''
     if len(s)<2 or len(s)>70 or re.search(r'등록번호|차대번호|전화번호|주민등록|법인등록|관재인|채무자\s*소유|연락처|^\d+[,.]?\d*$',s):return ''
     return s if re.search(r'[가-힣A-Za-z]',s) else ''
 
