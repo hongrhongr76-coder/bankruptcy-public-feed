@@ -157,14 +157,66 @@ jobs:
                   if re.search(r'access denied|접근이 차단|요청하신 페이지|captcha',s,re.I):raise ValueError('access rejected or verification required')
                   return {'complete':False,'status':'reachable; full listing parser not verified','reported_total':None,'verified_count':None}
               except Exception as e:return {'complete':False,'status':'failed: '+type(e).__name__+' '+str(e)[:180],'reported_total':None,'verified_count':None}
-          m,verified=collect();o=probe(ONBID);o['status']+='; official list/results API key not configured'
-          stamp=datetime.now(KST).isoformat(timespec='seconds')
+          def daily_proof(source, known, today):
+              # A successful collection is not the same as successful site reflection.
+              # A later failed attempt must not erase a verified list on the same Korean day.
+              try:
+                  p=json.loads(Path('data/'+source+'-verification-'+today+'.json').read_text())
+                  court=source=='court'
+                  at=p.get('official_checked_at_kst') if court else p.get('checked_at_kst')
+                  dt=datetime.fromisoformat(at)
+                  if dt.tzinfo is None or dt.astimezone(KST).date().isoformat()!=today:return None
+                  if p.get('source')!=(COURT if court else MIRROR):return None
+                  if p.get('official_complete' if court else 'public_list_complete') is not True:return None
+                  if court and not ('전국' in p.get('scope','') and '검색어 없음' in p.get('scope','')):return None
+                  ids=p['ids'];n=p['reported_total'];size=10 if court else 20
+                  if type(n) is not int or not 0<n<=10000:return None
+                  if any(type(i) is not int or not 1000<=i<=99999999 for i in ids):return None
+                  expected=[min(size,n-i) for i in range(0,n,size)]
+                  if (len(ids)!=n or len(set(ids))!=n or p.get('verified_count')!=n or p.get('unique_count')!=n
+                      or p.get('duplicate_count' if court else 'duplicates')!=0 or p.get('id_sum')!=sum(ids)
+                      or p.get('pages')!=len(expected) or p.get('page_counts')!=expected or not set(ids)<=set(known)):return None
+                  return p
+              except (OSError,ValueError,TypeError,KeyError):return None
           path=Path('data/feed.json');path.parent.mkdir(exist_ok=True)
           prior=json.loads(path.read_text()) if path.exists() else {}
-          old={r['id']:r for r in prior.get('records',[])};merged={**old,**verified}
-          c=collect_court(prior.get('report',{}).get('court',{}),verified,old)
+          prev=prior.get('report',{});pc=prev.get('court',{});pm=prev.get('pasanja',{})
+          old={r['id']:r for r in prior.get('records',[])}
+          today=datetime.now(KST).date().isoformat()
+          cp=daily_proof('court',{r['id'] for r in pc.get('records',[])},today)
+          mp=daily_proof('pasanja',set(old),today)
+          if mp:
+              # Keep the most recent real failure separately from the full public list.
+              m={**pm,'complete':False,'public_list_complete':True,'reported_total':mp['reported_total'],'verified_count':mp['verified_count'],'pages':mp['pages'],'current_ids':mp['ids'],'checked_at_kst':mp['checked_at_kst'],'proof_path':'data/pasanja-verification-'+today+'.json','site_reconciliation':False,'new_ids':mp.get('new_ids',[]),'errors':['당일 공개 목록 수집 완료; 저장된 목록의 사이트 반영 확인 대기.']}
+              if mp.get('complete') is True and mp.get('site_reconciliation',{}).get('complete') is True:
+                  m['complete']=True;m['site_reconciliation']=True;m['errors']=[]
+              verified={}
+          else:
+              m,verified=collect()
+              if m['complete']:
+                  now=datetime.now(KST).isoformat(timespec='seconds');ids=list(verified);n=len(ids)
+                  mp={'schema':1,'source':MIRROR,'checked_at_kst':now,'public_list_complete':True,'complete':False,'reported_total':n,'verified_count':n,'unique_count':n,'duplicates':0,'pages':m['pages'],'page_counts':[min(20,n-i) for i in range(0,n,20)],'ids':ids,'id_sum':sum(ids),'new_ids':[i for i in ids if i not in old],'site_reconciliation':{'complete':False},'remaining':'실사용 사이트 신규·정정 반영 확인 대기'}
+                  Path('data/pasanja-verification-'+today+'.json').write_text(json.dumps(mp,ensure_ascii=False,indent=2)+'\n')
+                  m.update(complete=False,public_list_complete=True,checked_at_kst=now,current_ids=ids,proof_path='data/pasanja-verification-'+today+'.json',new_ids=mp['new_ids'],site_reconciliation=False)
+          merged={**old,**verified}
+          if cp:
+              c={**pc,'complete':False,'official_collection_complete':True,'official_checked_at_kst':cp['official_checked_at_kst'],'reported_total':cp['reported_total'],'verified_count':cp['verified_count'],'pages':cp['pages'],'current_ids':cp['ids'],'proof_path':'data/court-verification-'+today+'.json','errors':['당일 공식 목록 수집 완료; 저장된 목록의 사이트 반영 확인 대기.']}
+              # Keep last_success only if it already represents a validated site reconciliation.
+              last=pc.get('last_success') or {}
+              if cp.get('complete') is True and cp.get('site_reconciliation',{}).get('complete') is True and last.get('site_reconciliation') is True and last.get('ids')==cp['ids'] and last.get('checked_at_kst','')[:10]==today:
+                  c['complete']=True;c['errors']=[]
+          else:
+              c=collect_court(pc,verified,old)
+              if c['complete']:
+                  snapshot=c['last_success'];ids=snapshot['ids'];n=len(ids)
+                  cp={'schema':1,'source':COURT,'scope':'전국 법원 선택 없음, 검색어 없음, 공식 첫~끝 페이지 번호/총수 검증','official_checked_at_kst':snapshot['checked_at_kst'],'checked_at_kst':snapshot['checked_at_kst'],'official_complete':True,'complete':False,'reported_total':n,'verified_count':n,'unique_count':n,'duplicate_count':0,'pages':c['pages'],'page_counts':[min(10,n-i) for i in range(0,n,10)],'ids':ids,'id_sum':sum(ids),'site_reconciliation':{'complete':False},'remaining':'실사용 탐색기 공고번호 및 신규·정정 표시 대조 대기'}
+                  Path('data/court-verification-'+today+'.json').write_text(json.dumps(cp,ensure_ascii=False,indent=2)+'\n')
+                  c.update(complete=False,official_collection_complete=True,official_checked_at_kst=snapshot['checked_at_kst'],last_success=pc.get('last_success'),proof_path='data/court-verification-'+today+'.json')
+          o=prev.get('onbid',{}) if cp and mp else probe(ONBID)
+          # This reachability probe is not an Onbid full listing verification.
+          o={**o,'complete':False}
           stamp=datetime.now(KST).isoformat(timespec='seconds')
-          report={'checked_at_kst':stamp,'last_complete_mirror':stamp if m['complete'] else prior.get('report',{}).get('last_complete_mirror'),'court':c,'pasanja':m,'onbid':o,'initial_snapshot':not bool(prior),'new_vs_repository':len(verified.keys()-old.keys()) if prior else 0,'changed_vs_repository':sum(old[i]!=verified[i] for i in verified.keys()&old.keys()),'absent_from_mirror_not_deleted':len(old.keys()-verified.keys()) if m['complete'] else 0,'confirmed_ended':0,'official_full_reconciliation':False,'records_preserved':len(merged)}
+          report={**prev,'checked_at_kst':stamp,'last_complete_mirror':m.get('checked_at_kst') if m['complete'] else prev.get('last_complete_mirror'),'court':c,'pasanja':m,'onbid':o,'initial_snapshot':not bool(prior),'new_vs_repository':len(verified.keys()-old.keys()) if not mp else len(mp.get('new_ids',[])),'changed_vs_repository':sum(old[i]!=verified[i] for i in verified.keys()&old.keys()) if verified else prev.get('changed_vs_repository',0),'absent_from_mirror_not_deleted':len(set(old)-set(m.get('current_ids',[]))) if mp else 0,'confirmed_ended':0,'official_full_reconciliation':bool(c['complete']),'records_preserved':len(merged)}
           prior_updates=prior.get('report',{}).get('item_updates',{})
           updates={str(i):v for i,v in prior_updates.items() if isinstance(v,str)}
           if prior:
@@ -186,6 +238,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/feed.json data/details.json
+          for f in data/court-verification-*.json data/pasanja-verification-*.json; do [ ! -f "$f" ] || git add -- "$f"; done
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public notice index'
             git push
