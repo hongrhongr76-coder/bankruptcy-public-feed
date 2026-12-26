@@ -758,6 +758,22 @@
         }
       ],
       "source_note": "12:06 공식 API 부분 수집 자료에 대한 실제 사이트 대조, 온비드 후속 회차 원문 독립 재조회 미완료. 확인된 낙찰/접수 여부 추가 없음."
+    },
+    "latest_header_retry": {
+      "checked_at_kst": "2026-12-26T17:09:14+09:00",
+      "site_total": 1724,
+      "site_onbid_api_time": "2026-12-26 12:06",
+      "scheduled_notices": 249,
+      "under_50000000": 193,
+      "checked_ranges": 10,
+      "total_ranges": 42,
+      "remaining_ranges": 32,
+      "current_checked_rows": 1413,
+      "current_checked_notices": 320,
+      "cancelled_rounds_verified": 19,
+      "full_public_results_complete": false,
+      "source_requery": false,
+      "reason": "앞선 정상 브라우저 접근 제한 존중, 동일 출처 재접속하지 않음. 새 공식 수집 실행 확인 안 됨. 16시 대조 36건의 새 회차 반영 증빙 보존."
     }
   },
   "public_results_check": {
@@ -1210,6 +1226,16 @@
       "blob": "4a9f9e58ff705860076aaa23b684ba20bd739462",
       "records": 260,
       "checked_at": "2026-12-26T02:43:43.564065+00:00"
+    },
+    "latest_status_check": {
+      "at_kst": "2026-12-26T17:09:14+09:00",
+      "onbid_blob": "831bc7cb91c412c6a065156d397d040bfa607e90",
+      "repository_round_count": 1761,
+      "repository_notice_count": 395,
+      "photo_candidates_blob": "046367a164c28157ee38038f4d62b855ad0d7eea",
+      "details_blob": "4a9f9e58ff705860076aaa23b684ba20bd739462",
+      "changes_since_previous_check": 0,
+      "official_source_requery": false
     }
   }
 }
