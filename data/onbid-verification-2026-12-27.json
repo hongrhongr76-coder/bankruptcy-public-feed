@@ -1,0 +1,92 @@
+{
+  "date_kst": "2026-12-27",
+  "checked_at_kst": "2026-12-27T02:05:29+09:00",
+  "complete": false,
+  "public_list_complete": false,
+  "site_reconciliation": false,
+  "state": "official API workflow requested, queued; output not yet verified",
+  "workflow": {
+    "run_id": 51979805138,
+    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51979805138",
+    "observed_status": "queued",
+    "previous_run_id": 51958625122,
+    "previous_run_completed_successfully": true
+  },
+  "previous_data": {
+    "sha": "826c117fc141e0c25f23232da66e8a413afd5997",
+    "checked_at_kst": "2026-12-26T23:06:23.101273+09:00",
+    "records": 1761,
+    "notices": 395,
+    "coverage_complete": false,
+    "scope": "official API / bankruptcy assets / all three asset codes / required opening-date range; not all historical notices or award results",
+    "coverage_segments_total": 42,
+    "public_check": {
+      "checked_at_kst": "2026-12-26T10:12:00+09:00",
+      "complete_within_scope": true,
+      "published_from": "2025-12-27",
+      "published_to": "2026-12-26",
+      "bid_from": "2026-12-26",
+      "bid_to": "2027-12-25",
+      "pages": 3,
+      "reported_total": 103,
+      "verified_count": 103,
+      "duplicates": 1,
+      "categories": [
+        {
+          "code": "0001",
+          "total": 28,
+          "pages": 1,
+          "complete": true
+        },
+        {
+          "code": "0002",
+          "total": 10,
+          "pages": 1,
+          "complete": true
+        },
+        {
+          "code": "0003",
+          "total": 65,
+          "pages": 1,
+          "complete": true
+        }
+      ],
+      "proof_path": "data/onbid-public-verification-2026-12-26.json",
+      "unique_pairs": 102,
+      "cross_asset_overlap": [
+        "920448:10133599"
+      ]
+    },
+    "detail_status": {
+      "checked_at_kst": "2026-12-26T23:08:36.442106+09:00",
+      "verified": 0,
+      "failed": 3,
+      "eligible": 395,
+      "public_identity_pending_rounds": 0,
+      "attempted": 3,
+      "not_attempted": 392,
+      "matched_rounds": 0,
+      "unmatched_response_groups": 0,
+      "stop_reason": "service access or availability response: HTTP 429",
+      "failure_counts": {
+        "RemoteDisconnected": 2,
+        "HTTP 429": 1
+      }
+    }
+  },
+  "site": {
+    "complete": false,
+    "displayed_total": 1724,
+    "vehicle_916447": {
+      "visible_names": [
+        "싼타페 (2013년식)",
+        "그랜저 (2020년식)",
+        "투싼 (2021년식)"
+      ],
+      "individual_memos_visible": true
+    }
+  },
+  "errors": [
+    "당일 새 수집 실행 대기. 전일 공식 상세 API RemoteDisconnected 2회 및 HTTP 429 1회, 392건 미시도; 공개 낙찰 결과 전체 미검증."
+  ]
+}
