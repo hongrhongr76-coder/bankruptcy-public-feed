@@ -999,7 +999,8 @@
       "property_map_links_absent": true
     },
     "latest_retry": {
-      "checked_at_kst": "2026-12-26T12:05:19+09:00",
+      "checked_at_kst": "2026-12-26T16:05:51+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "site_total": 1724,
       "site_header_last_court_success": "2026-12-22 02:59",
       "site_header_last_attempt": "2026-12-26 11:43",
@@ -1011,7 +1012,11 @@
       "sample_property_display": true,
       "sample_current_listing_status": "기존 수록 공고 · 현재 게시 여부 미확인",
       "actual_current_list_label_verified": false,
-      "official_requery": false
+      "official_requery": false,
+      "repository_blob": "ec41954c46027cee4653e3131f66f0abf4428791",
+      "repository_membership_matches": 457,
+      "repository_duplicate_count": 0,
+      "site_source_repair_attempt": "실제 사이트 재조회 및 기존 운영 소스 갱신 준비 시도; 소스 동기화 준비 실패로 배포 없음. 기존 당일 공식 46페이지/457건 증빙 및 12/22 최종 성공 보존."
     },
     "schema_repair": {
       "at_kst": "2026-12-26T10:59:24+09:00",
@@ -1041,7 +1046,24 @@
       "sample_property_display": true,
       "sample_current_listing_status": "기존 수록 공고 · 현재 게시 여부 미확인",
       "actual_current_list_label_verified": false
-    }
+    },
+    "retry_history": [
+      {
+        "checked_at_kst": "2026-12-26T12:05:19+09:00",
+        "site_total": 1724,
+        "site_header_last_court_success": "2026-12-22 02:59",
+        "site_header_last_attempt": "2026-12-26 11:43",
+        "site_header_attempt_pages": 4,
+        "site_header_attempt_count": 40,
+        "site_header_attempt_total": 457,
+        "sample_case_no": 36270,
+        "sample_court": "부산회생법원",
+        "sample_property_display": true,
+        "sample_current_listing_status": "기존 수록 공고 · 현재 게시 여부 미확인",
+        "actual_current_list_label_verified": false,
+        "official_requery": false
+      }
+    ]
   },
   "previous_full_success": "2026-12-22T02:59:32.000+09:00",
   "remaining": "공식 46페이지 457건 및 기존 사이트 번호 전수 대조 증빙 보존. 11:43 후속 실패로 증빙 요약이 덮인 문제는 main 복구 및 워크플로 가드 수정. 실사용 사이트는 아직 11:43 실패 표시/36270 현재 게시 미확인. 원본 재수집 없이 반영 재시도.",
