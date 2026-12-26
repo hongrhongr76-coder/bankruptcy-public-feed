@@ -8,9 +8,11 @@
   "workflow": {
     "run_id": 51979805138,
     "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51979805138",
-    "observed_status": "queued",
+    "observed_status": "in_progress",
     "previous_run_id": 51958625122,
-    "previous_run_completed_successfully": true
+    "previous_run_completed_successfully": true,
+    "job_id": 160713424468,
+    "step": "Collect verified Onbid notices"
   },
   "previous_data": {
     "sha": "826c117fc141e0c25f23232da66e8a413afd5997",
@@ -83,8 +85,19 @@
         "그랜저 (2020년식)",
         "투싼 (2021년식)"
       ],
-      "individual_memos_visible": true
-    }
+      "individual_memos_visible": true,
+      "repository_rounds": 3,
+      "repository_distinct_lot_ids": [
+        "2084295",
+        "2084299",
+        "2084292"
+      ]
+    },
+    "checked_at_kst": "2026-12-27T02:07:17+09:00",
+    "displayed_latest": "2026-12-26 23:06",
+    "displayed_latest_court_attempt": "2026-12-26 11:43 (4페이지 40건/457)",
+    "post_metadata_write_recheck": true,
+    "new_attempt_metadata_visible": false
   },
   "errors": [
     "당일 새 수집 실행 대기. 전일 공식 상세 API RemoteDisconnected 2회 및 HTTP 429 1회, 392건 미시도; 공개 낙찰 결과 전체 미검증."
