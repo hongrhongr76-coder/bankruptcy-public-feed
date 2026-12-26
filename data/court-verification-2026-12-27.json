@@ -227,6 +227,33 @@
     "displayed_total": 1724,
     "displayed_latest": "2026-12-26 23:06",
     "displayed_last_court_success": "2026-12-22 02:59",
-    "reason": "실사용 사이트 목록 전체 및 최신 표시 대조 미완료"
+    "reason": "법원 목록 16/46쪽 부분 확인, 저장소 160개 일치. 사이트의 최신 시도 보고가 이전 날짜이며 전체 대조 미완료.",
+    "checked_at_kst": "2026-12-27T02:07:17+09:00",
+    "displayed_latest_court_attempt": "2026-12-26 11:43 (4페이지 40건/457)",
+    "post_metadata_write_recheck": true,
+    "new_attempt_metadata_visible": false,
+    "verified_title_price_samples": [
+      {
+        "id": 36894,
+        "title": "부동산 매각공고",
+        "public_list_price": 80000000,
+        "displayed_price": 80000000,
+        "match": true
+      },
+      {
+        "id": 36893,
+        "title": "자동차 매각공고",
+        "public_list_price": 4000000,
+        "displayed_price": 4000000,
+        "match": true
+      },
+      {
+        "id": 36892,
+        "title": "자동차 매각공고",
+        "public_list_price": 5000000,
+        "displayed_price": 5000000,
+        "match": true
+      }
+    ]
   }
 }
