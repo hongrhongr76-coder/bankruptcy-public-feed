@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at_kst": "2026-12-26T09:08:14.000+09:00",
+  "checked_at_kst": "2026-12-26T10:05:15+09:00",
   "official_checked_at_kst": "2026-12-26T09:05:00+09:00",
   "official_complete": true,
   "complete": false,
@@ -840,13 +840,177 @@
   },
   "site_reconciliation": {
     "complete": false,
+    "number_set_complete": true,
+    "checked_at_kst": "2026-12-26T10:05:15+09:00",
     "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
-    "site_total": 1715,
     "site_pages": 86,
-    "checked_pages": 2,
-    "remaining_pages": "3~86",
-    "note": "페이지 전환 시 상세창 열림으로 사이트 전체 번호 대조 미완료. 공식 수집은 완료했으므로 저장 번호로 사이트 반영부터 재시도."
+    "checked_pages": 86,
+    "site_total": 1715,
+    "site_unique": 1715,
+    "matched_count": 457,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "other_court_archive_count": 867,
+    "onbid_standalone_count": 391,
+    "site_court_id_ranges": [
+      [
+        31315,
+        31315
+      ],
+      [
+        35286,
+        35307
+      ],
+      [
+        35491,
+        35495
+      ],
+      [
+        35590,
+        35614
+      ],
+      [
+        35616,
+        35892
+      ],
+      [
+        35894,
+        35960
+      ],
+      [
+        35962,
+        35988
+      ],
+      [
+        35990,
+        36190
+      ],
+      [
+        36192,
+        36267
+      ],
+      [
+        36270,
+        36424
+      ],
+      [
+        36426,
+        36671
+      ],
+      [
+        36673,
+        36894
+      ]
+    ],
+    "site_id_sum": 391405841281,
+    "site_page_counts": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      15
+    ],
+    "scope": "실사용 탐색기 전체 공고 기본 필터 첫~끝 86페이지 번호 일치; 자산 세부 반영 및 당일 최신 기록 표시는 미완료",
+    "note": "36270 번호·부산회생법원·부동산 정보 표시 확인. 그러나 현재 게시 여부 미확인 문구와 12/22 마지막 성공/12/25 시도 표기가 남아 main 신규 병합 적용 확인 불가. 공고번호 일치만으로 최종 완료 처리하지 않음.",
+    "vehicle_916447": {
+      "all_three_visible": true,
+      "individual_notes_visible": true,
+      "property_map_links_absent": true
+    }
   },
   "previous_full_success": "2026-12-22T02:59:32.000+09:00",
-  "remaining": "실사용 사이트 전체 번호 대조 및 확인된 누락 데이터 보완. 공식 전국 목록 재수집 불필요."
+  "remaining": "법원 공식 재수집 금지: 저장된 457건 이용, 사이트 최신 반영 및 43개 보완 기록의 실제 표시 검증만 재시도.",
+  "repository_reconciliation_after_merge": {
+    "checked_at_kst": "2026-12-26T10:05:15+09:00",
+    "feed_blob_sha": "d616a024022127deca6a6fc196726207e474f29d",
+    "merge_commit": "a79bf89811f44e6458f0fc0933d2fb1287b3ad32",
+    "official_court_records_matched": 457,
+    "court_records_missing": [],
+    "added_court_records": 43,
+    "absent_from_both_before_merge": [
+      36270
+    ],
+    "unconfirmed_metadata_preserved": true
+  }
 }
