@@ -1474,9 +1474,21 @@
       "source_listed_price": 80000000,
       "site_price": "원문 확인 필요",
       "site_number_present": true
+    },
+    "schema_repair": {
+      "checked_at_kst": "2026-12-26T11:00:30+09:00",
+      "commit": "692adf3b367b49167e324d50e3cc510ef4ff92f0",
+      "records_preserved": 1321,
+      "client_schema_pass": true,
+      "site_displayed_mirror_records": 1274,
+      "site_displayed_last_mirror": "12/22 08:38 (보관)",
+      "sample_id": 36894,
+      "site_price": "원문 확인 필요",
+      "verified_listed_price": 80000000,
+      "site_reflection_complete": false
     }
   },
   "detail_verification": false,
-  "remaining": "기존 1274건 정정 값 대조(목록 해시 차이 원인 미확인), 신규 47건 실제 최신 사이트 표시, 상세 공고 및 상태 별도 확인.",
-  "latest_feed_blob_sha": "aeabf7b79f8c0d084b6554793e0b8e17f7f0ed21"
+  "remaining": "47개 신규 저장소 반영 및 피드 검증 오류 보완 완료. 사이트 최신 피드 수신 및 목록 가격·태그/정정 대조 미완료. 기존 당일 원본 목록 유지.",
+  "latest_feed_blob_sha": "addac7727c4346cab9bffa72d47a2c0dae3f53d6"
 }
