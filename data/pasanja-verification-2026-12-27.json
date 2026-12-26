@@ -1421,6 +1421,34 @@
     "displayed_total": 1724,
     "displayed_latest": "2026-12-26 23:06",
     "displayed_last_pasanja_success": "2026-12-22 08:38",
-    "unchanged_current_ids": true
+    "unchanged_current_ids": true,
+    "checked_at_kst": "2026-12-27T02:07:17+09:00",
+    "displayed_latest_court_attempt": "2026-12-26 11:43 (4페이지 40건/457)",
+    "post_metadata_write_recheck": true,
+    "new_attempt_metadata_visible": false,
+    "verified_title_price_samples": [
+      {
+        "id": 36894,
+        "title": "부동산 매각공고",
+        "public_list_price": 80000000,
+        "displayed_price": 80000000,
+        "match": true
+      },
+      {
+        "id": 36893,
+        "title": "자동차 매각공고",
+        "public_list_price": 4000000,
+        "displayed_price": 4000000,
+        "match": true
+      },
+      {
+        "id": 36892,
+        "title": "자동차 매각공고",
+        "public_list_price": 5000000,
+        "displayed_price": 5000000,
+        "match": true
+      }
+    ],
+    "reason": "1321 번호 전수 저장 대조, 실제 사이트 제목·공개 표시 금액 3개 표본 일치. 전체 필드 대조 및 최신 시도 표시 미완료."
   }
 }
