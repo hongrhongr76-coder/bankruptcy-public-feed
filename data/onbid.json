@@ -44567,22 +44567,28 @@
    "end": "2027-01-11 17:00",
    "opening": "2027-01-12 10:00",
    "round": "1",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 10000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
    ],
    "noticeKind": "일반공고",
    "publicCheckedAt": "2026-12-26T10:14:00+09:00",
    "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
-   "publicNote": "공식 물건정보 2026-1200-072462, 7회 일정·최저입찰가격 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). 2회 이후 공매번호 미확인으로 별도 증빙 보관.",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인.",
    "noticeTitle": "(주)창우이엔지 건설기계(지게차)"
   },
   {
@@ -44834,18 +44840,29 @@
    "end": "2027-01-13 17:00",
    "opening": "2027-01-14 10:00",
    "round": "2",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 9000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 건설기계(지게차)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "921002",
@@ -44893,18 +44910,29 @@
    "end": "2027-01-15 17:00",
    "opening": "2027-01-18 10:00",
    "round": "3",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 8000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 건설기계(지게차)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "921002",
@@ -44987,18 +45015,29 @@
    "end": "2027-01-19 17:00",
    "opening": "2027-01-20 10:00",
    "round": "4",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 7000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 건설기계(지게차)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "921002",
@@ -45046,18 +45085,29 @@
    "end": "2027-01-21 17:00",
    "opening": "2027-01-22 10:00",
    "round": "5",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 6000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 건설기계(지게차)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920973",
@@ -45681,18 +45731,29 @@
    "end": "2027-01-25 17:00",
    "opening": "2027-01-26 10:00",
    "round": "6",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 5000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 건설기계(지게차)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920983",
@@ -45705,18 +45766,29 @@
    "end": "2027-01-27 17:00",
    "opening": "2027-01-28 10:00",
    "round": "7",
-   "updatedAt": "2026-12-26T12:09:44.253118+09:00",
+   "updatedAt": "2026-12-26T14:02:22.000+00:00",
    "lots": [
     {
-     "id": "2094239",
-     "name": "(주)창우이엔지 건설기계(지게차)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072462",
+     "management": "2026-1200-072462",
+     "id_source": "official_public_management_number",
+     "api_id": "2094239",
+     "name": "창우이엔지 건설기계(지게차)",
+     "address": "경기 화성시 만세구",
      "category": "지게차",
      "price": 4000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 건설기계(지게차)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 건설기계(지게차)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072462, 7회 일정·최저입찰가격 확인. 저장된 12:09 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094239 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920901",
