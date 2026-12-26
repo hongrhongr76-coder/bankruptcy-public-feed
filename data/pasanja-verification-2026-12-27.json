@@ -1458,7 +1458,6 @@
     "matched_count": 1321,
     "missing_ids": [],
     "duplicate_ids": [],
-    "other_court_archive_count": 867,
     "onbid_standalone_count": 400,
     "site_court_id_ranges": [
       [
@@ -1622,6 +1621,9 @@
       31315,
       36075,
       36270
-    ]
+    ],
+    "site_nonofficial_preserved_count": 867,
+    "site_archive_label_count": 468,
+    "site_uncompared_label_count": 5
   }
 }
