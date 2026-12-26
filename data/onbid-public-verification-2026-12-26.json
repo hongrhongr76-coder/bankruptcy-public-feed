@@ -332,7 +332,9 @@
     "displayed_default_total": 2428,
     "displayed_default_scope": "공고 및 개찰일 2026-11-26~2026-12-26, 부동산, 전체 재산 유형",
     "reason": "파산자산 재산유형 필터가 열린 상태로 전환되지 않아 조건 교차 검증 실패. 기본 2428건은 파산자산 전수 결과로 사용하지 않음.",
-    "verified_new_results": 0
+    "verified_new_results": 0,
+    "latest_retry_at_kst": "2026-12-26T11:00:30+09:00",
+    "latest_reason": "기존 공식 결과 상세 탭 브라우저 URL 접근 정책 제한. 전체 공개 결과와 추가 회차 미검증; 우회하지 않음."
   },
   "coverage": {
     "completed": 9,
@@ -509,6 +511,24 @@
       ]
     }
   ],
-  "latest_onbid_blob_sha": "b8ea21ef47e21e41a9c8e92d332610cc0c56a603",
-  "last_attempt_at_kst": "2026-12-26T10:58:00+09:00"
+  "latest_onbid_blob_sha": "1c1bb6a5f151fc9203ebfc7949967c74498b8694",
+  "last_attempt_at_kst": "2026-12-26T10:58:00+09:00",
+  "category_metadata_repair": {
+    "checked_at_kst": "2026-12-26T11:00:30+09:00",
+    "commit": "975e9cb86c8ff12903f6e820d8fd6da4c874fead",
+    "counts": [
+      {
+        "code": "0001",
+        "total": 28
+      },
+      {
+        "code": "0002",
+        "total": 10
+      },
+      {
+        "code": "0003",
+        "total": 65
+      }
+    ]
+  }
 }
