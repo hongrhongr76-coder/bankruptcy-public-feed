@@ -45744,10 +45744,11 @@
   }
  ],
  "detail_status": {
-  "checked_at_kst": "2026-12-26T21:07:58.761040+09:00",
-  "verified": 182,
-  "failed": 168,
-  "eligible": 395
+  "checked_at_kst": "2026-12-26T22:11:21.990702+09:00",
+  "verified": 0,
+  "failed": 350,
+  "eligible": 395,
+  "public_identity_pending_rounds": 0
  },
  "public_check": {
   "checked_at_kst": "2026-12-26T10:12:00+09:00",
