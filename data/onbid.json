@@ -44490,12 +44490,25 @@
       "end": "2027-01-11 17:00",
       "opening": "2027-01-12 10:00",
       "round": "1",
-      "updatedAt": "2026-12-26T10:12:00+09:00",
-      "lots": [],
+      "updatedAt": "2026-12-26T10:14:00+09:00",
+      "lots": [
+        {
+          "id": "2026-1200-072462",
+          "management": "2026-1200-072462",
+          "id_source": "official_public_management_number",
+          "api_id": null,
+          "name": "창우이엔지 건설기계(지게차)",
+          "address": "경기 화성시 만세구",
+          "category": "지게차",
+          "price": 10000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
       "noticeKind": "일반공고",
-      "publicCheckedAt": "2026-12-26T10:12:00+09:00",
-      "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancsrch/PbancClgInqController/mvmnSrchPbancClg.do",
-      "publicNote": "공개 공고명: (주)창우이엔지 건설기계(지게차) — 회차별 품목 관리번호·가격·주소 미확인; 상세검증 필요.",
+      "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+      "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920983&pbctNo=10134832&iPinFlag=&urlAdr=",
+      "publicNote": "공식 물건정보 2026-1200-072462, 7회 일정·최저입찰가격 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). 2회 이후 공매번호 미확인으로 별도 증빙 보관.",
       "noticeTitle": "(주)창우이엔지 건설기계(지게차)"
     },
     {
@@ -44509,12 +44522,25 @@
       "end": "2027-01-11 17:00",
       "opening": "2027-01-12 10:00",
       "round": "1",
-      "updatedAt": "2026-12-26T10:12:00+09:00",
-      "lots": [],
+      "updatedAt": "2026-12-26T10:14:00+09:00",
+      "lots": [
+        {
+          "id": "2026-1200-072388",
+          "management": "2026-1200-072388",
+          "id_source": "official_public_management_number",
+          "api_id": null,
+          "name": "포터 II 윙바디 (2016년식)",
+          "address": "경기 화성시 만세구",
+          "category": "화물차",
+          "price": 8000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
       "noticeKind": "일반공고",
-      "publicCheckedAt": "2026-12-26T10:12:00+09:00",
-      "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancsrch/PbancClgInqController/mvmnSrchPbancClg.do",
-      "publicNote": "공개 공고명: (주)창우이엔지 자동차(포터 II윙바디) — 회차별 품목 관리번호·가격·주소 미확인; 상세검증 필요.",
+      "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+      "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
+      "publicNote": "공식 물건정보 2026-1200-072388, 6회 일정·최저입찰가격 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). 2회 이후 공매번호 미확인으로 별도 증빙 보관.",
       "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)"
     },
     {
