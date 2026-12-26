@@ -760,6 +760,449 @@
       "source_note": "12:06 공식 API 부분 수집 자료에 대한 실제 사이트 대조, 온비드 후속 회차 원문 독립 재조회 미완료. 확인된 낙찰/접수 여부 추가 없음."
     },
     "latest_header_retry": {
+      "checked_at_kst": "2026-12-26T19:08:11+09:00",
+      "site_total": 1724,
+      "site_onbid_api_time": "2026-12-26 18:07",
+      "scheduled_notices": 249,
+      "under_50000000": 194,
+      "checked_ranges": 10,
+      "total_ranges": 42,
+      "remaining_ranges": 32,
+      "current_checked_rows": 1413,
+      "current_checked_notices": 320,
+      "aggregate_cancelled_rounds_displayed": 19,
+      "aggregate_result_summary_stale": true,
+      "full_public_results_complete": false,
+      "source_requery": false,
+      "changed_rounds": 38,
+      "changed_notices": 14,
+      "all_changed_rounds_site_visible": true,
+      "changed_lot_prices": 11,
+      "status_changes": {
+        "입찰마감": 11,
+        "유찰": 7,
+        "낙찰": 1,
+        "취소": 6,
+        "0002": 2
+      },
+      "changed_rounds_verification": [
+        {
+          "no": "914131",
+          "bid": "10120570",
+          "round": "5",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "914131",
+          "bid": "10120568",
+          "round": "4",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "915323",
+          "bid": "10123035",
+          "round": "7",
+          "kind": "status",
+          "before": "입찰마감",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "916326",
+          "bid": "10124876",
+          "round": "2",
+          "kind": "status",
+          "before": "입찰마감",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "916855",
+          "bid": "10125918",
+          "round": "4",
+          "kind": "status",
+          "before": "입찰마감",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917392",
+          "bid": "10127084",
+          "round": "3",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128033",
+          "round": "5",
+          "kind": "status",
+          "before": "입찰마감",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128034",
+          "round": "6",
+          "kind": "status",
+          "before": "입찰마감",
+          "after": "낙찰",
+          "expected_site_status": "낙찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128032",
+          "round": "4",
+          "kind": "status",
+          "before": "입찰마감",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128035",
+          "round": "7",
+          "kind": "status",
+          "before": "0002",
+          "after": "취소",
+          "expected_site_status": "취소",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128036",
+          "round": "8",
+          "kind": "status",
+          "before": "0002",
+          "after": "취소",
+          "expected_site_status": "취소",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128037",
+          "round": "9",
+          "kind": "status",
+          "before": "0002",
+          "after": "취소",
+          "expected_site_status": "취소",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128038",
+          "round": "10",
+          "kind": "status",
+          "before": "0001",
+          "after": "취소",
+          "expected_site_status": "취소",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128039",
+          "round": "11",
+          "kind": "status",
+          "before": "0001",
+          "after": "취소",
+          "expected_site_status": "취소",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "917813",
+          "bid": "10128040",
+          "round": "12",
+          "kind": "status",
+          "before": "0001",
+          "after": "취소",
+          "expected_site_status": "취소",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "918223",
+          "bid": "10128789",
+          "round": "5",
+          "kind": "status",
+          "before": "0002",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "918223",
+          "bid": "10128790",
+          "round": "6",
+          "kind": "status",
+          "before": "0002",
+          "after": "유찰",
+          "expected_site_status": "유찰",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "918442",
+          "bid": "10129339",
+          "round": "3",
+          "kind": "status",
+          "before": "0001",
+          "after": "0002",
+          "expected_site_status": "0002",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "918519",
+          "bid": "10129539",
+          "round": "3",
+          "kind": "status",
+          "before": "0001",
+          "after": "0002",
+          "expected_site_status": "0002",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919270",
+          "bid": "10131075",
+          "round": "4",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919889",
+          "bid": "10132286",
+          "round": "2",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919889",
+          "bid": "10132287",
+          "round": "3",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919889",
+          "bid": "10132288",
+          "round": "4",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919889",
+          "bid": "10132289",
+          "round": "5",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919889",
+          "bid": "10132285",
+          "round": "1",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919893",
+          "bid": "10132298",
+          "round": "3",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "919893",
+          "bid": "10132299",
+          "round": "4",
+          "kind": "status",
+          "before": "0002",
+          "after": "입찰마감",
+          "expected_site_status": "입찰마감",
+          "site_round_status_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134022",
+          "round": "1",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 200000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134023",
+          "round": "2",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 190000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134024",
+          "round": "3",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 180000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134025",
+          "round": "4",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 170000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134026",
+          "round": "5",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 160000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134027",
+          "round": "6",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 150000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920615",
+          "bid": "10134028",
+          "round": "7",
+          "kind": "new_lot",
+          "lot_id": "2093305",
+          "price": 140000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920872",
+          "bid": "10134585",
+          "round": "1",
+          "kind": "new_lot",
+          "lot_id": "2093352",
+          "price": 5000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920872",
+          "bid": "10134586",
+          "round": "2",
+          "kind": "new_lot",
+          "lot_id": "2093352",
+          "price": 4000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920872",
+          "bid": "10134587",
+          "round": "3",
+          "kind": "new_lot",
+          "lot_id": "2093352",
+          "price": 3000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        },
+        {
+          "no": "920872",
+          "bid": "10134588",
+          "round": "4",
+          "kind": "new_lot",
+          "lot_id": "2093352",
+          "price": 2000000,
+          "expected_site_status": "0001",
+          "site_round_status_confirmed": true,
+          "site_price_confirmed": true
+        }
+      ],
+      "notice_917813": {
+        "award_round": 6,
+        "cancelled_rounds": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "award_price_verified": false
+      },
+      "site_916447": {
+        "three_vehicles_visible": true,
+        "vehicle_names": [
+          "싼타페 (2013년식)",
+          "그랜저 (2020년식)",
+          "투싼 (2021년식)"
+        ],
+        "individual_notes_visible": true,
+        "property_map_links_absent": true
+      },
+      "reason": "38회차의 실제 목록/개별 상세 표시를 대조. 회차별 낙찰·취소 등은 표시되나 상단 집계는 이전 수치 유지. 코드 0001/0002는 실제 접수 가능 확정 아님."
+    },
+    "previous_header_retry": {
       "checked_at_kst": "2026-12-26T18:08:07+09:00",
       "site_total": 1724,
       "site_onbid_api_time": "2026-12-26 12:06",
@@ -800,7 +1243,7 @@
   "coverage": {
     "completed": 10,
     "total": 42,
-    "checked_at_kst": "2026-12-26T12:06:50.345612+09:00",
+    "checked_at_kst": "2026-12-26T18:07:21.788106+09:00",
     "previous": {
       "completed": 9,
       "total": 42,
@@ -1001,7 +1444,12 @@
         "opening_to": "2027-12-26",
         "error": "Not checked after service connection failure"
       }
-    ]
+    ],
+    "previous_retry": {
+      "completed": 10,
+      "total": 42,
+      "checked_at_kst": "2026-12-26T12:06:50.345612+09:00"
+    }
   },
   "remaining": "공개 조회 103행/102 고유쌍 및 신규 9개 보존. 36개 추가 회차 사이트 일정 표시 일치, 28개 가격 표시 일치, 8개 가격 미확인(921002 5회, 920872 3회). API 10/42 구간 완료(현재 범위), 32개 미완료. 공개 낙찰결과 및 전체 과거 공고 미검증.",
   "vehicle_round_details": [
@@ -1173,7 +1621,7 @@
       ]
     }
   ],
-  "latest_onbid_blob_sha": "831bc7cb91c412c6a065156d397d040bfa607e90",
+  "latest_onbid_blob_sha": "140476ad36ceae3d4cf9af7bf16e1e6bb04adc20",
   "last_attempt_at_kst": "2026-12-26T18:06:39+09:00",
   "category_metadata_repair": {
     "checked_at_kst": "2026-12-26T11:00:30+09:00",
@@ -1238,16 +1686,273 @@
       "checked_at": "2026-12-26T02:43:43.564065+00:00"
     },
     "latest_status_check": {
-      "at_kst": "2026-12-26T17:09:14+09:00",
-      "onbid_blob": "831bc7cb91c412c6a065156d397d040bfa607e90",
+      "at_kst": "2026-12-26T19:08:11+09:00",
+      "onbid_blob": "140476ad36ceae3d4cf9af7bf16e1e6bb04adc20",
       "repository_round_count": 1761,
       "repository_notice_count": 395,
       "photo_candidates_blob": "046367a164c28157ee38038f4d62b855ad0d7eea",
       "details_blob": "4a9f9e58ff705860076aaa23b684ba20bd739462",
-      "changes_since_previous_check": 0,
+      "changed_rounds": 38,
+      "changed_notices": 14,
       "official_source_requery": false
     },
     "api_retry": {
+      "requested_at_kst": "2026-12-26T18:06:39+09:00",
+      "run_id": 51925898053,
+      "status_at_kst": "2026-12-26T19:08:11+09:00",
+      "status": "completed",
+      "previous_range_success_count": 10,
+      "total_ranges": 42,
+      "public_website_requery": false,
+      "source": "existing Onbid daily collection workflow using authorized official public-data API",
+      "completion_verified": true,
+      "conclusion": "success",
+      "completed_at_kst": "2026-12-26T18:26:08+09:00",
+      "source_full_complete": false,
+      "checked_at_kst": "2026-12-26T18:07:21.788106+09:00",
+      "verified_ranges": 10,
+      "remaining_ranges": 32,
+      "verified_rounds": 1413,
+      "verified_notices": 320,
+      "source_coverage_errors": [
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-02-24",
+          "opening_to": "2027-03-25",
+          "complete": false,
+          "error": "RuntimeError"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-02-24",
+          "opening_to": "2027-03-25",
+          "complete": false,
+          "error": "RuntimeError"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-03-26",
+          "opening_to": "2027-04-24",
+          "complete": false,
+          "error": "RuntimeError"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-03-26",
+          "opening_to": "2027-04-24",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-03-26",
+          "opening_to": "2027-04-24",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-04-25",
+          "opening_to": "2027-05-24",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-04-25",
+          "opening_to": "2027-05-24",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-04-25",
+          "opening_to": "2027-05-24",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-05-25",
+          "opening_to": "2027-06-23",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-05-25",
+          "opening_to": "2027-06-23",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-05-25",
+          "opening_to": "2027-06-23",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-06-24",
+          "opening_to": "2027-07-23",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-06-24",
+          "opening_to": "2027-07-23",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-06-24",
+          "opening_to": "2027-07-23",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-07-24",
+          "opening_to": "2027-08-22",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-07-24",
+          "opening_to": "2027-08-22",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-07-24",
+          "opening_to": "2027-08-22",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-08-23",
+          "opening_to": "2027-09-21",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-08-23",
+          "opening_to": "2027-09-21",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-08-23",
+          "opening_to": "2027-09-21",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-09-22",
+          "opening_to": "2027-10-21",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-09-22",
+          "opening_to": "2027-10-21",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-09-22",
+          "opening_to": "2027-10-21",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-10-22",
+          "opening_to": "2027-11-20",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-10-22",
+          "opening_to": "2027-11-20",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-10-22",
+          "opening_to": "2027-11-20",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-11-21",
+          "opening_to": "2027-12-20",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-11-21",
+          "opening_to": "2027-12-20",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-11-21",
+          "opening_to": "2027-12-20",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0001",
+          "opening_from": "2027-12-21",
+          "opening_to": "2027-12-26",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0002",
+          "opening_from": "2027-12-21",
+          "opening_to": "2027-12-26",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        },
+        {
+          "asset_code": "0003",
+          "opening_from": "2027-12-21",
+          "opening_to": "2027-12-26",
+          "complete": false,
+          "error": "Not checked after service connection failure"
+        }
+      ],
+      "public_results_complete": false,
+      "repository_rounds": 1761,
+      "repository_notices": 395,
+      "added_rounds": 0,
+      "removed_rounds": 0,
+      "changed_rounds": 38,
+      "changed_notices": 14,
+      "detail_verified": 277,
+      "detail_failed": 73,
+      "rounds_with_lots": 1756,
+      "reason": "정상 API 실행은 종료 성공했으나 42구간 중 10구간만 완료. 공개 낙찰결과 전수 확인은 미완료."
+    },
+    "previous_api_retry_status": {
       "requested_at_kst": "2026-12-26T18:06:39+09:00",
       "run_id": 51925898053,
       "status_at_kst": "2026-12-26T18:08:07+09:00",
