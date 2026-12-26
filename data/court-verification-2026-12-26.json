@@ -1063,7 +1063,42 @@
         "actual_current_list_label_verified": false,
         "official_requery": false
       }
-    ]
+    ],
+    "latest_header_retry": {
+      "checked_at_kst": "2026-12-26T17:09:14+09:00",
+      "site_total": 1724,
+      "site_header_last_court_success": "2026-12-22 02:59",
+      "site_header_last_attempt": "2026-12-26 11:43",
+      "site_header_attempt_pages": 4,
+      "site_header_attempt_count": 40,
+      "site_header_attempt_total": 457,
+      "actual_current_list_label_verified": false,
+      "official_requery": false,
+      "note": "당일 09:05 공식 목록 자료 보존. 기존 운영 사이트 소스 준비 실패 상태 유지, 소스/데이터 무리한 변경이나 공식 목록 재수집 없음."
+    },
+    "asset_details_refresh": {
+      "checked_at_kst": "2026-12-26T17:09:14+09:00",
+      "source": "data/asset-details.json",
+      "blob": "474c062b1d3ba3719bcbb75acd1b8a03adf2ac29",
+      "generated_at": "2026-12-26T16:08:27.888873+09:00",
+      "previous_count": 428,
+      "current_count": 435,
+      "new_record_ids": [
+        35889,
+        35895,
+        35896,
+        35897,
+        35898,
+        35899,
+        35900
+      ],
+      "removed": 0,
+      "changed_previous_records": 0,
+      "site_reported_current_list_enriched": 209,
+      "workflow_run_id": 51913330030,
+      "workflow_conclusion": "success",
+      "note": "저장된 PDF 자동 추출 레코드 증가 및 사이트 집계 표시 확인. 개별 값·모든 신규 7건 실제 반영은 별도 대조 필요."
+    }
   },
   "previous_full_success": "2026-12-22T02:59:32.000+09:00",
   "remaining": "공식 46페이지 457건 및 기존 사이트 번호 전수 대조 증빙 보존. 11:43 후속 실패로 증빙 요약이 덮인 문제는 main 복구 및 워크플로 가드 수정. 실사용 사이트는 아직 11:43 실패 표시/36270 현재 게시 미확인. 원본 재수집 없이 반영 재시도.",
