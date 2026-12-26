@@ -8,11 +8,17 @@
   "workflow": {
     "run_id": 51979805138,
     "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51979805138",
-    "observed_status": "in_progress",
+    "observed_status": "completed",
     "previous_run_id": 51958625122,
     "previous_run_completed_successfully": true,
     "job_id": 160713424468,
-    "step": "Collect verified Onbid notices"
+    "step": "Collect verified Onbid notices",
+    "conclusion": "failure",
+    "completed_at_kst": "2026-12-27T02:22:35+09:00",
+    "failed_step": "Collect verified Onbid notices",
+    "verified_ranges": 0,
+    "failed_ranges": 9,
+    "unattempted_ranges": 33
   },
   "previous_data": {
     "sha": "826c117fc141e0c25f23232da66e8a413afd5997",
@@ -93,13 +99,16 @@
         "2084292"
       ]
     },
-    "checked_at_kst": "2026-12-27T02:07:17+09:00",
+    "checked_at_kst": "2026-12-27T03:06:43+09:00",
     "displayed_latest": "2026-12-26 23:06",
     "displayed_latest_court_attempt": "2026-12-26 11:43 (4페이지 40건/457)",
     "post_metadata_write_recheck": true,
-    "new_attempt_metadata_visible": false
+    "new_attempt_metadata_visible": false,
+    "site_pages": 87,
+    "site_unique": 1724,
+    "standalone_count": 400
   },
   "errors": [
-    "당일 새 수집 실행 대기. 전일 공식 상세 API RemoteDisconnected 2회 및 HTTP 429 1회, 392건 미시도; 공개 낙찰 결과 전체 미검증."
+    "2026-12-27 02:22 공식 API 9개 범위 모두 URLError, 검증 완료 범위 0/42; 기존 1761회차/395공고 보존. 상세 및 게시 단계 미실행."
   ]
 }
