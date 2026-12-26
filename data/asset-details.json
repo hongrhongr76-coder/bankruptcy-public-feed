@@ -11,10 +11,11 @@
       "pdf_sha256": "7840c398cb649a31590211a8318eefed0a8b7830601d64e0b5486dd54109da50"
     },
     "35850": {
-      "itemName": "차량",
+      "itemName": "포터더블캡 (2015년식)",
       "source": "pdf_text",
-      "checked_at": "2026-12-26T20:09:42.279768+09:00",
-      "pdf_sha256": "1a0df00bae6da33aa9bfcf84b6bb3dba211bae8a5ccc976e7c9fa34cbddb71bb"
+      "checked_at": "2026-12-26T20:13:40+09:00",
+      "pdf_sha256": "1a0df00bae6da33aa9bfcf84b6bb3dba211bae8a5ccc976e7c9fa34cbddb71bb",
+      "extraction_method": "manual_visual_original"
     },
     "35859": {
       "itemName": "낙엽송 데크 일체",
