@@ -1622,7 +1622,7 @@
     }
   ],
   "latest_onbid_blob_sha": "140476ad36ceae3d4cf9af7bf16e1e6bb04adc20",
-  "last_attempt_at_kst": "2026-12-26T18:06:39+09:00",
+  "last_attempt_at_kst": "2026-12-26T20:09:38+09:00",
   "category_metadata_repair": {
     "checked_at_kst": "2026-12-26T11:00:30+09:00",
     "commit": "975e9cb86c8ff12903f6e820d8fd6da4c874fead",
@@ -1963,5 +1963,18 @@
       "source": "existing Onbid daily collection workflow using authorized official public-data API",
       "completion_verified": false
     }
+  },
+  "latest_retry_pending": {
+    "requested_at_kst": "2026-12-26T20:09:38+09:00",
+    "run_id": 51939156781,
+    "status": "in_progress",
+    "completion_verified": false,
+    "source": "existing authorized Onbid public-data API workflow",
+    "public_website_requery": false,
+    "previous_completed_run_id": 51925898053,
+    "previous_verified_ranges": 10,
+    "total_ranges": 42,
+    "remaining_ranges": 32,
+    "previous_coverage_preserved": true
   }
 }
