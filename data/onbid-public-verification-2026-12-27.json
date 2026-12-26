@@ -1343,5 +1343,47 @@
         "previous_cancelled": null
       }
     ]
+  },
+  "site_reconciliation": {
+    "checked_at_kst": "2026-12-27T04:12:48+09:00",
+    "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+    "displayed_total": 1724,
+    "site_onbid_standalone": 400,
+    "displayed_latest": "2026-12-27 04:11",
+    "displayed_onbid_public": "2026-12-27 04:11",
+    "displayed_onbid_api": "2026-12-27 03:12",
+    "scheduled_notices": 248,
+    "before_scheduled_notices": 249,
+    "under_50000000": 193,
+    "correction": {
+      "notice": "916677",
+      "verified_canceled_rounds": 6,
+      "newly_corrected_rounds": 5,
+      "all_round_prices_and_dates_visible": true,
+      "individual_round_cancellation_visible": true,
+      "official_cancelled_label": true,
+      "preview_link_and_memo_visible": true,
+      "external_map_links_hidden": true
+    },
+    "vehicle_916447": {
+      "visible_names": [
+        "싼타페 (2013년식)",
+        "그랜저 (2020년식)",
+        "투싼 (2021년식)"
+      ],
+      "individual_memos_visible": true,
+      "map_links_hidden": true,
+      "notice_preview_visible": true,
+      "verified_before_correction": true
+    },
+    "complete": false,
+    "reason": "공개 목록·개찰 목록 범위 번호 검증, 916677 취소 정정 반영 확인. API 42구간 중 32 미완료, 상세/개별 낙찰 결과 전수 미완료."
+  },
+  "repository_after_merge": {
+    "sha": "4696eaa406fe02c9388a831e286bd6c96e888b2d",
+    "commit": "aad44230fc1d88e30197f9cdaec167651585843d",
+    "records_preserved": 1761,
+    "new_rounds": 0,
+    "corrected_rounds": 5
   }
 }
