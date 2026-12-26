@@ -6,19 +6,11 @@
   "site_reconciliation": false,
   "state": "official API workflow requested, queued; output not yet verified",
   "workflow": {
-    "run_id": 51979805138,
-    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51979805138",
-    "observed_status": "completed",
-    "previous_run_id": 51958625122,
-    "previous_run_completed_successfully": true,
-    "job_id": 160713424468,
-    "step": "Collect verified Onbid notices",
-    "conclusion": "failure",
-    "completed_at_kst": "2026-12-27T02:22:35+09:00",
-    "failed_step": "Collect verified Onbid notices",
-    "verified_ranges": 0,
-    "failed_ranges": 9,
-    "unattempted_ranges": 33
+    "run_id": 51987898719,
+    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51987898719",
+    "requested_at_kst": "2026-12-27T03:12:20.000+09:00",
+    "observed_status": "in_progress",
+    "job_id": 160739129211
   },
   "previous_data": {
     "sha": "826c117fc141e0c25f23232da66e8a413afd5997",
@@ -97,7 +89,8 @@
         "2084295",
         "2084299",
         "2084292"
-      ]
+      ],
+      "last_checked_at_kst": "2026-12-27T03:12:20.000+09:00"
     },
     "checked_at_kst": "2026-12-27T03:06:43+09:00",
     "displayed_latest": "2026-12-26 23:06",
@@ -109,6 +102,23 @@
     "standalone_count": 400
   },
   "errors": [
-    "2026-12-27 02:22 공식 API 9개 범위 모두 URLError, 검증 완료 범위 0/42; 기존 1761회차/395공고 보존. 상세 및 게시 단계 미실행."
-  ]
+    "2026-12-27 02:22 공식 API 9개 범위 모두 URLError, 검증 완료 범위 0/42; 기존 1761회차/395공고 보존. 상세 및 게시 단계 미실행.",
+    "03시대 공식 API 재시도 요청, 완료 결과 대기. 기존 PDF 수집 별도 작업은 중복 실행하지 않음."
+  ],
+  "workflow_previous_attempt": {
+    "run_id": 51979805138,
+    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51979805138",
+    "observed_status": "completed",
+    "previous_run_id": 51958625122,
+    "previous_run_completed_successfully": true,
+    "job_id": 160713424468,
+    "step": "Collect verified Onbid notices",
+    "conclusion": "failure",
+    "completed_at_kst": "2026-12-27T02:22:35+09:00",
+    "failed_step": "Collect verified Onbid notices",
+    "verified_ranges": 0,
+    "failed_ranges": 9,
+    "unattempted_ranges": 33
+  },
+  "latest_attempt_at_kst": "2026-12-27T03:12:20.000+09:00"
 }
