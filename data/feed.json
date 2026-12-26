@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "report": {
-    "checked_at_kst": "2026-12-26T11:43:35+09:00",
+    "checked_at_kst": "2026-12-27T03:06:43+09:00",
     "last_complete_mirror": "2026-12-22T08:38:51.547+09:00",
     "court": {
       "complete": false,
@@ -8924,7 +8924,7 @@
         35287,
         35286
       ],
-      "checked_at_kst": "2026-12-26T10:09:00+09:00",
+      "checked_at_kst": "2026-12-27T02:05:29+09:00",
       "new_ids": [
         36894,
         36893,
@@ -8974,7 +8974,7 @@
         36849,
         36848
       ],
-      "proof_path": "data/pasanja-verification-2026-12-26.json",
+      "proof_path": "data/pasanja-verification-2026-12-27.json",
       "site_reconciliation": false,
       "latest_automatic_attempt": {
         "attempted_at_kst": "2026-12-26T11:43:35+09:00",
@@ -9005,6 +9005,13 @@
         ],
         "site_number_reconciliation": true,
         "site_matched_count": 1321
+      },
+      "previous_public_list_check": {
+        "checked_at_kst": "2026-12-26T10:09:00+09:00",
+        "proof_path": "data/pasanja-verification-2026-12-26.json",
+        "public_list_complete": true,
+        "complete": false,
+        "site_reconciliation": false
       }
     },
     "onbid": {
@@ -9713,6 +9720,13 @@
       "reason": "동일 날짜 공식 수집/공개 목록 증빙 보존; 11:43 실패는 별도 시도 기록으로 유지.",
       "court_proof": "2026-12-26T09:05:00+09:00",
       "mirror_proof": "2026-12-26T10:09:00+09:00"
+    },
+    "metadata_reflection_retry": {
+      "reason": "저장된 당일 검증 증빙과 보고서 최신 확인시각 일치화. 실제 사이트 반영 재시도용; 기존 전수 완료 시각/공고 필드/미완료 판정은 유지.",
+      "court_official_collection_at_kst": "2026-12-27T03:04:00+09:00",
+      "pasanja_public_list_at_kst": "2026-12-27T02:05:29+09:00",
+      "source_reconciliation_at_kst": "2026-12-27T03:06:43+09:00",
+      "complete": false
     }
   },
   "records": [
