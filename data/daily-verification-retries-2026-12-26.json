@@ -135,7 +135,20 @@
         "workflow_enabled": true,
         "scheduled_runs_delayed_or_absent": true,
         "manual_retry_dispatched": false,
-        "note": "온비드 공식 API 재시도 진행 중, 완료 후 미시도 신규가 있다면 기존 PDF 연동 작업 실행. 26건 링크 미확인은 PDF 미제공 확정 아님. 동일 원본 사이트 접근 제한이 해소되기 전 임의 재시도·우회하지 않음."
+        "note": "온비드 공식 API 재시도 진행 중, 완료 후 미시도 신규가 있다면 기존 PDF 연동 작업 실행. 26건 링크 미확인은 PDF 미제공 확정 아님. 동일 원본 사이트 접근 제한이 해소되기 전 임의 재시도·우회하지 않음.",
+        "saved_file_existence_check": {
+          "checked_at_kst": "2026-12-26T18:09:00+09:00",
+          "recorded_saved": 368,
+          "files_present": 368,
+          "byte_length_matches": 368,
+          "methods": {
+            "legacy_no_method": 304,
+            "official_pdf_download": 27,
+            "official_viewer_rendered_copy": 37
+          },
+          "sha256_recomputed": false,
+          "note": "GitHub main directory returned saved filenames and size metadata; no missing/mismatched size among 368 Onbid files. Full file hashes not independently recomputed."
+        }
       }
     }
   ]
