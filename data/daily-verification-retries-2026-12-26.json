@@ -1009,6 +1009,400 @@
         "new_verified_public_photos": 0
       },
       "manual_workflow_dispatches": 1
+    },
+    {
+      "checked_at_kst": "2026-12-26T22:08:09+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+      "site_total": 1724,
+      "scheduled_notices": 249,
+      "under_50000000": 194,
+      "court": {
+        "proof_path": "data/court-verification-2026-12-26.json",
+        "proof_blob": "86f7a7cb8f1ee3a03649d02a147d8fb3b56e14e0",
+        "official_completed_at_kst": "2026-12-26T09:05:00+09:00",
+        "pages": 46,
+        "reported_total": 457,
+        "unique": 457,
+        "duplicates": 0,
+        "id_sum": 16729759,
+        "repo_matched": 457,
+        "previous_site_matched": 457,
+        "site_reflection_complete": false,
+        "site_header_last_success": "2026-12-22 02:59",
+        "site_header_last_attempt": "2026-12-26 11:43 · 4페이지 40/457",
+        "source_requery": false,
+        "site_publish_retry": "failed",
+        "reason": "당일 공식 46페이지 457개, 중복 0 및 저장소 법원 보고 번호 457개 일치, 법원 재조회 없음. 실사용 36270 출처·예정 일정은 정상 표시되나 기존 수록·현재 게시 미확인 문구와 12/22 성공 헤더는 여전히 표시. 소스 최신 checkout SSL certificate problem: self-signed certificate in certificate chain; 우회 및 배포 없음.",
+        "repo_root_matched": 456,
+        "repo_court_report_matched": 457,
+        "repo_combined_matched": 457,
+        "court_report_only_id": "36270",
+        "site_sample_36270": {
+          "source_label": "대법원 공고 목록",
+          "status": "예정 · 진행 미확인",
+          "address_and_schedule_visible": true,
+          "archive_note_still_visible": true,
+          "property_map_links_visible": true,
+          "actual_current_listing_label_consistent": false
+        }
+      },
+      "pasanja": {
+        "proof_path": "data/pasanja-verification-2026-12-26.json",
+        "proof_blob": "52785395f091850bc7ea850b50e63051d9f53a5c",
+        "public_list_completed_at_kst": "2026-12-26T10:09:00+09:00",
+        "pages": 67,
+        "reported_total": 1321,
+        "unique": 1321,
+        "duplicates": 0,
+        "id_sum": 47852170,
+        "repo_matched": 1321,
+        "previous_site_matched": 1321,
+        "site_header_last_success": "2026-12-22 08:38 (보관)",
+        "site_displayed_records": 1274,
+        "site_reflection_complete": false,
+        "source_requery": false,
+        "reason": "당일 67페이지 1321개·47개 신규 저장 증빙 일치. 36894 8천만원 표시 재확인. 사이트 보관 헤더 및 7개 보관 표시/정정 전체 여부 미완료; 소스 최신 checkout SSL 오류로 배포 없음, 원본 재조회 없음."
+      },
+      "onbid": {
+        "proof_path": "data/onbid-public-verification-2026-12-26.json",
+        "proof_blob": "6d4dbbca28cc047322b5c43a809ed399e8192dc6",
+        "coverage_checked_at_kst": "2026-12-26T21:04:41.101808+09:00",
+        "verified_ranges": 10,
+        "total_ranges": 42,
+        "remaining_ranges": 32,
+        "unique_stored_rounds": 1761,
+        "unique_stored_notices": 395,
+        "current_verified_rounds": 1413,
+        "current_verified_notices": 320,
+        "public_list_rows": 103,
+        "public_list_unique_pairs": 102,
+        "public_results_complete": false,
+        "site_reflection_complete": false,
+        "source_retry": {
+          "workflow_run_id": 51952056816,
+          "requested_at_kst": "2026-12-26T22:07+09:00",
+          "requested_at_precision": "minute",
+          "status": "in_progress",
+          "trigger": "guard script commit push",
+          "list_collection": "in_progress",
+          "list_publish": "pending",
+          "detail_enrichment": "pending",
+          "direct_public_site_requery": false,
+          "coverage_complete": false
+        },
+        "new_notices": 0,
+        "new_rounds": 0,
+        "removed_rounds": 0,
+        "changed_rounds_in_published_list": 0,
+        "site_onbid_api_time": "2026-12-26 21:04",
+        "site_aggregate_cancelled_displayed": 19,
+        "site_aggregate_result_summary_stale": true,
+        "remaining_reason": "API 10/42 구간. 세 구간 오류·29구간 미확인, 상세 검증 182/395 그룹(168 실패, 45 미시도). 공개 낙찰결과 전수 미완료. 920983 기존 관리번호 복원 검토 필요; 진행 중 작업과 같은 파일 동시 수정하지 않음.",
+        "vehicle_916447": {
+          "all_three_visible": true,
+          "vehicles": [
+            "싼타페 (2013년식)",
+            "그랜저 (2020년식)",
+            "투싼 (2021년식)"
+          ],
+          "individual_notes_visible": true,
+          "property_map_links_absent": true,
+          "lowest_price": [
+            3000000,
+            10000000,
+            10000000
+          ]
+        },
+        "previous_retry_completed": {
+          "workflow_run_id": 51945006650,
+          "completed_at_kst": "2026-12-26T21:25:57+09:00",
+          "workflow_conclusion": "success",
+          "coverage_complete": false,
+          "detail_verified": 182,
+          "detail_failed": 168,
+          "detail_not_attempted": 45,
+          "previous_detail_verified": 265,
+          "previous_detail_failed": 85
+        },
+        "previous_completed_retry_changed_rounds": 6,
+        "previous_completed_retry_changed_record": {
+          "no": "921002",
+          "bid_ids": [
+            "10134826",
+            "10134827",
+            "10134828",
+            "10134829",
+            "10134830",
+            "10134831"
+          ],
+          "official_name": "포터 II 윙바디 (2016년식)",
+          "public_management": "2026-1200-072388",
+          "api_id": "2094165",
+          "round_prices": [
+            8000000,
+            7200000,
+            6400000,
+            5600000,
+            4800000,
+            4000000
+          ],
+          "newly_verified_prices": 5,
+          "site_all_six_schedule_prices_verified": true,
+          "site_name_verified": true,
+          "site_memo_visible": true,
+          "site_map_links_absent": true,
+          "site_preview_visible": true,
+          "award_or_bid_eligibility_verified": false,
+          "stable_identity_restored": true
+        },
+        "records_preserved": 1761,
+        "rounds_with_lots": 1761,
+        "previous_rounds_with_lots": 1756,
+        "data_repair": {
+          "commit": "d9a7432a865332625954864132c4e4bf58ba1f76",
+          "blob": "23f79a8e3d838c8389a9c4c53bf6a8cff431a1e2",
+          "changed_rounds": 6,
+          "added_lot_rounds": 5,
+          "no_round_deletions": true,
+          "no_notice_deletions": true,
+          "other_rows_unchanged": true,
+          "guard_commit": "b19305a08ea16b3a9616c980ee0e5600a160651c",
+          "guard_tests_passed": 8,
+          "guard_python_compile": true,
+          "guard_workflow_run_id": 51952056816,
+          "guard_workflow_live_result_pending": true
+        }
+      },
+      "source_blob_shas": {
+        "feed": "ec41954c46027cee4653e3131f66f0abf4428791",
+        "onbid": "23f79a8e3d838c8389a9c4c53bf6a8cff431a1e2",
+        "details": "45de89c264bd197ad79f856267716f222bc54941",
+        "photo_candidates": "046367a164c28157ee38038f4d62b855ad0d7eea",
+        "asset_details": "4916f25cda5c71d6a1b1df0faf1fa47c97b88786",
+        "notice_pdf_status": "0f6caa17eeeea8b211603549509946600e2c5904"
+      },
+      "asset_details": {
+        "workflow_run_ids": [
+          51935469572,
+          51939073167
+        ],
+        "previous_count": 447,
+        "current_count": 447,
+        "new_ids": [],
+        "previous_removed": 0,
+        "new_records_site_display_verified": [
+          35849,
+          35859,
+          35860,
+          35862
+        ],
+        "site_pending": [],
+        "note": "이번 회차 신규 데이터 정정 없음. 앞선 35850 정정 표시 확인."
+      },
+      "manual_notice_data_repairs": {
+        "unique_notices": 10,
+        "records": [
+          {
+            "id": "35859",
+            "verified_item_name": "낙엽송 데크 일체",
+            "source": "data/notice-pdfs/35859.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "asset-details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "36868",
+            "verified_item_name": "포터 II (2015년식), 봉고 III (2019년식) 일괄 매각",
+            "source": "data/notice-pdfs/36868.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "asset-details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "36094",
+            "verified_item_name": "싼타페 하이브리드 (2024년식)",
+            "source": "data/notice-pdfs/36094.pdf",
+            "page": 2,
+            "field": "itemName",
+            "files": [
+              "asset-details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "36608",
+            "verified_item_name": "벤츠 E220 d 4Matic (2018년식)",
+            "source": "data/notice-pdfs/36608.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "asset-details.json",
+              "details.json"
+            ],
+            "site_name_visible": false,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "35906",
+            "verified_item_name": "포터 II (2018년식), 포터 II (2015년식), 봉고 III (2016년식)",
+            "source": "data/notice-pdfs/35906.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "35933",
+            "verified_item_name": "포터 II (2025년식)",
+            "source": "data/notice-pdfs/35933.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "36213",
+            "verified_item_name": "BMW X3 xDrive20d M Sport Package (2020년식)",
+            "source": "data/notice-pdfs/36213.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "36214",
+            "verified_item_name": "기아 K7 3.3 GDI (2016년식)",
+            "source": "data/notice-pdfs/36214.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "36831",
+            "verified_item_name": "뉴다마스 밴 (2018년식), 포터 II 냉동탑차 (2022년식)",
+            "source": "data/notice-pdfs/36831.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "asset-details.json",
+              "details.json"
+            ],
+            "site_name_visible": false,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          },
+          {
+            "id": "35850",
+            "verified_item_name": "포터더블캡 (2015년식)",
+            "source": "data/notice-pdfs/35850.pdf",
+            "page": 1,
+            "field": "itemName",
+            "files": [
+              "asset-details.json",
+              "details.json"
+            ],
+            "site_name_visible": true,
+            "memo_and_reader_present": true,
+            "property_map_links_absent": true
+          }
+        ],
+        "site_visible": 8,
+        "site_pending": [
+          "36608",
+          "36831"
+        ],
+        "notice_35850_rounds": {
+          "dates": [
+            "2026-10-28",
+            "2026-11-04",
+            "2026-11-11",
+            "2026-11-18"
+          ],
+          "original_first_price": 1445000,
+          "subsequent_formula": "전 회차 최저입찰금액의 80%; 원문 명시 계산 결과",
+          "computed_prices": [
+            1156000,
+            924800,
+            739840
+          ],
+          "deadline_time": "11:30",
+          "actual_bid_acceptance_or_award_verified": false,
+          "site_reflection_complete": true
+        },
+        "guard": {
+          "commit": "69a404ba8be841801aa4dd3a014031d59f4c0a3d",
+          "path": "scripts/enrich_saved_assets.py",
+          "description": "표 머리글 2개 이상을 실제 품목으로 인식하지 않게 검증",
+          "compile_passed": true,
+          "assertions_passed": 10,
+          "workflow_run_id": 51939073167,
+          "workflow_conclusion": "success"
+        },
+        "notes": "직전 8/10 확인 상태 보존. 미반영 36608, 36831 실제 재확인; 여전히 일반 공고 제목 또는 차량번호 표시. 사이트 소스 SSL 오류로 무리하게 배포하지 않음.",
+        "site_newly_visible": [],
+        "site_pending_display": {
+          "36608": "자산매각공고 (공고 제목 · 세부 품목 미검증)",
+          "36831": "85어1578 외"
+        }
+      },
+      "notice_pdfs": {
+        "checked_at": "2026-12-26T19:09:43.421578+09:00",
+        "total": 395,
+        "saved": 368,
+        "failed": 27,
+        "unattempted": 0,
+        "link_not_found": 24,
+        "timeout": 3,
+        "confirmed_not_provided": 0,
+        "workflow_last_run_id": 51951707862,
+        "workflow_completed_at_kst": "2026-12-26T19:09:47+09:00",
+        "workflow_status": "in_progress_auto_trigger_onbid_json_change",
+        "manual_retry_dispatched": false,
+        "note": "기존 PDF 395개 시도, 368개 저장. 데이터 수정으로 기존 자동 트리거 실행 중; 수동 중복 실행하지 않음.",
+        "workflow_last_actual_collection_run_id": 51931798105,
+        "active_failed": 6
+      },
+      "details": {
+        "previous_records": 261,
+        "records": 261,
+        "new_records": 0
+      },
+      "photo_candidates": {
+        "records": 560,
+        "new_verified_public_photos": 0
+      },
+      "manual_workflow_dispatches": 0,
+      "onbid_workflow_auto_triggered": 1
     }
   ]
 }
