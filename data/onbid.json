@@ -44596,22 +44596,28 @@
    "end": "2027-01-11 17:00",
    "opening": "2027-01-12 10:00",
    "round": "1",
-   "updatedAt": "2026-12-26T21:07:58.761040+09:00",
+   "updatedAt": "2026-12-26T22:04:00+09:00",
    "lots": [
     {
-     "id": "2094165",
-     "name": "(주)창우이엔지 자동차(포터 II윙바디)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072388",
+     "management": "2026-1200-072388",
+     "id_source": "official_public_management_number",
+     "api_id": "2094165",
+     "name": "포터 II 윙바디 (2016년식)",
+     "address": "경기 화성시 만세구",
      "category": "화물차",
      "price": 8000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 자동차(포터 II윙바디)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
    ],
    "noticeKind": "일반공고",
    "publicCheckedAt": "2026-12-26T10:14:00+09:00",
    "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
-   "publicNote": "공식 물건정보 2026-1200-072388, 6회 일정·최저입찰가격 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). 2회 이후 공매번호 미확인으로 별도 증빙 보관.",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072388, 6회 일정·최저입찰가격 확인. 21:07 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094165 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인.",
    "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)"
   },
   {
@@ -44852,18 +44858,29 @@
    "end": "2027-01-13 17:00",
    "opening": "2027-01-14 10:00",
    "round": "2",
-   "updatedAt": "2026-12-26T21:07:58.761040+09:00",
+   "updatedAt": "2026-12-26T22:04:00+09:00",
    "lots": [
     {
-     "id": "2094165",
-     "name": "(주)창우이엔지 자동차(포터 II윙바디)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072388",
+     "management": "2026-1200-072388",
+     "id_source": "official_public_management_number",
+     "api_id": "2094165",
+     "name": "포터 II 윙바디 (2016년식)",
+     "address": "경기 화성시 만세구",
      "category": "화물차",
      "price": 7200000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 자동차(포터 II윙바디)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072388, 6회 일정·최저입찰가격 확인. 21:07 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094165 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920983",
@@ -44900,18 +44917,29 @@
    "end": "2027-01-15 17:00",
    "opening": "2027-01-18 10:00",
    "round": "3",
-   "updatedAt": "2026-12-26T21:07:58.761040+09:00",
+   "updatedAt": "2026-12-26T22:04:00+09:00",
    "lots": [
     {
-     "id": "2094165",
-     "name": "(주)창우이엔지 자동차(포터 II윙바디)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072388",
+     "management": "2026-1200-072388",
+     "id_source": "official_public_management_number",
+     "api_id": "2094165",
+     "name": "포터 II 윙바디 (2016년식)",
+     "address": "경기 화성시 만세구",
      "category": "화물차",
      "price": 6400000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 자동차(포터 II윙바디)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072388, 6회 일정·최저입찰가격 확인. 21:07 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094165 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "921002",
@@ -44924,18 +44952,29 @@
    "end": "2027-01-19 17:00",
    "opening": "2027-01-20 10:00",
    "round": "4",
-   "updatedAt": "2026-12-26T21:07:58.761040+09:00",
+   "updatedAt": "2026-12-26T22:04:00+09:00",
    "lots": [
     {
-     "id": "2094165",
-     "name": "(주)창우이엔지 자동차(포터 II윙바디)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072388",
+     "management": "2026-1200-072388",
+     "id_source": "official_public_management_number",
+     "api_id": "2094165",
+     "name": "포터 II 윙바디 (2016년식)",
+     "address": "경기 화성시 만세구",
      "category": "화물차",
      "price": 5600000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 자동차(포터 II윙바디)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072388, 6회 일정·최저입찰가격 확인. 21:07 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094165 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920983",
@@ -44972,18 +45011,29 @@
    "end": "2027-01-21 17:00",
    "opening": "2027-01-22 10:00",
    "round": "5",
-   "updatedAt": "2026-12-26T21:07:58.761040+09:00",
+   "updatedAt": "2026-12-26T22:04:00+09:00",
    "lots": [
     {
-     "id": "2094165",
-     "name": "(주)창우이엔지 자동차(포터 II윙바디)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072388",
+     "management": "2026-1200-072388",
+     "id_source": "official_public_management_number",
+     "api_id": "2094165",
+     "name": "포터 II 윙바디 (2016년식)",
+     "address": "경기 화성시 만세구",
      "category": "화물차",
      "price": 4800000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 자동차(포터 II윙바디)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072388, 6회 일정·최저입찰가격 확인. 21:07 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094165 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920983",
@@ -45596,18 +45646,29 @@
    "end": "2027-01-25 17:00",
    "opening": "2027-01-26 10:00",
    "round": "6",
-   "updatedAt": "2026-12-26T21:07:58.761040+09:00",
+   "updatedAt": "2026-12-26T22:04:00+09:00",
    "lots": [
     {
-     "id": "2094165",
-     "name": "(주)창우이엔지 자동차(포터 II윙바디)",
-     "address": "경기도 화성시 만세구 송산면 중송리 387-16",
+     "id": "2026-1200-072388",
+     "management": "2026-1200-072388",
+     "id_source": "official_public_management_number",
+     "api_id": "2094165",
+     "name": "포터 II 윙바디 (2016년식)",
+     "address": "경기 화성시 만세구",
      "category": "화물차",
      "price": 4000000,
      "appraisal": null,
-     "status": "0001"
+     "status": "입찰준비중",
+     "api_status_code": "0001",
+     "api_name": "(주)창우이엔지 자동차(포터 II윙바디)",
+     "api_address": "경기도 화성시 만세구 송산면 중송리 387-16"
     }
-   ]
+   ],
+   "publicCheckedAt": "2026-12-26T10:14:00+09:00",
+   "publicSource": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921002&pbctNo=10134826&iPinFlag=&urlAdr=",
+   "noticeTitle": "(주)창우이엔지 자동차(포터 II윙바디)",
+   "noticeKind": "일반공고",
+   "publicNote": "10:14 공개 원문 물건관리번호 2026-1200-072388, 6회 일정·최저입찰가격 확인. 21:07 공식 API 동일 공고·각 회차·일정·금액·물건 ID 2094165 일치 확인. 현장공개장소: 경기도 화성시 만세구 송산면 중송리 387-16 (보관주소 상세 미확인). API 상태코드는 별도 보존, 실제 접수 가능 여부 미확인."
   },
   {
    "no": "920983",
