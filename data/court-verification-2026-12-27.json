@@ -723,7 +723,29 @@
     "site_uncompared_label_count": 5,
     "post_metadata_write_recheck": true,
     "post_metadata_write_checked_at_kst": "2026-12-27T03:12:20.000+09:00",
-    "new_attempt_metadata_visible": false
+    "new_attempt_metadata_visible": false,
+    "latest_reflection_retry": {
+      "checked_at_kst": "2026-12-27T04:12:48+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+      "displayed_total": 1724,
+      "displayed_latest": "2026-12-27 04:11 (Onbid public check)",
+      "displayed_last_court_success": "2026-12-22 02:59",
+      "displayed_last_pasanja_success": "2026-12-22 08:38",
+      "displayed_latest_court_attempt": "2026-12-26 11:43 (4 pages, 40/457)",
+      "court_status_samples": [
+        {
+          "id": 36854,
+          "classification": "법원 목록 외 보관 · 종료 미확인"
+        },
+        {
+          "id": 36830,
+          "classification": "법원 목록 미대조"
+        }
+      ],
+      "site_source_checkout_attempt": "official Sites source access helper failed TLS: self-signed certificate in certificate chain; no bypass or deploy",
+      "site_metadata_reflected": false,
+      "complete": false
+    }
   },
   "previous_attempts": [
     {
@@ -1076,6 +1098,29 @@
     "site_uncompared_label_count": 5,
     "post_metadata_write_recheck": true,
     "post_metadata_write_checked_at_kst": "2026-12-27T03:12:20.000+09:00",
-    "new_attempt_metadata_visible": false
-  }
+    "new_attempt_metadata_visible": false,
+    "latest_reflection_retry": {
+      "checked_at_kst": "2026-12-27T04:12:48+09:00",
+      "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+      "displayed_total": 1724,
+      "displayed_latest": "2026-12-27 04:11 (Onbid public check)",
+      "displayed_last_court_success": "2026-12-22 02:59",
+      "displayed_last_pasanja_success": "2026-12-22 08:38",
+      "displayed_latest_court_attempt": "2026-12-26 11:43 (4 pages, 40/457)",
+      "court_status_samples": [
+        {
+          "id": 36854,
+          "classification": "법원 목록 외 보관 · 종료 미확인"
+        },
+        {
+          "id": 36830,
+          "classification": "법원 목록 미대조"
+        }
+      ],
+      "site_source_checkout_attempt": "official Sites source access helper failed TLS: self-signed certificate in certificate chain; no bypass or deploy",
+      "site_metadata_reflected": false,
+      "complete": false
+    }
+  },
+  "latest_site_reflection_attempt_at_kst": "2026-12-27T04:12:48+09:00"
 }
