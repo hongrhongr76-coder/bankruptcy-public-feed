@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "attempts": [
+    {
+      "schema": 1,
+      "checked_at_kst": "2026-12-26T09:10:08.000+09:00",
+      "source_status_blob": "02bff92fba1a76ea15bfef68f858632c54712da9",
+      "source_status_checked_at": "2026-12-26T03:57:51.247108+09:00",
+      "scope": "현재 main 온비드 보관 공고번호 집합, 공식 전국 공고 전체가 아님",
+      "total_notices": 386,
+      "saved_notices": 359,
+      "failed_notices": 27,
+      "unattempted_notice_ids": [],
+      "all_current_repository_notices_attempted": true,
+      "full_collection_complete": false,
+      "workflow": {
+        "run_id": 51831146552,
+        "job_id": 160240027981,
+        "status": "completed",
+        "conclusion": "success",
+        "source": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51831146552",
+        "note": "2026-12-26 03:57 상태가 저장된 마지막 확인 성공 실행. 워크플로 성공은 개별 PDF 성공을 의미하지 않음. 06시대 실행 여부는 확인되지 않음. 중복 실행하지 않음."
+      },
+      "previous_status": {
+        "checked_at": "2026-12-25T19:49:27.901327+09:00",
+        "total": 386,
+        "saved": 359
+      },
+      "failed_attempts": [
+        {
+          "notice": "908328",
+          "bid": "10107449",
+          "checked_at": "2026-12-26T03:57:48.218655+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "909395",
+          "bid": "10109582",
+          "checked_at": "2026-12-26T03:49:51.613205+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "910432",
+          "bid": "10111929",
+          "checked_at": "2026-12-26T03:56:52.150989+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "910687",
+          "bid": "10112438",
+          "checked_at": "2026-12-26T03:52:39.824626+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "911271",
+          "bid": "10113647",
+          "checked_at": "2026-12-26T03:50:19.649962+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "911549",
+          "bid": "10114362",
+          "checked_at": "2026-12-26T03:57:20.184693+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "911637",
+          "bid": "10114715",
+          "checked_at": "2026-12-26T03:55:00.007444+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "911649",
+          "bid": "10114682",
+          "checked_at": "2026-12-26T03:55:56.081444+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "912378",
+          "bid": "10116299",
+          "checked_at": "2026-12-26T03:53:35.900087+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "913853",
+          "bid": "10119804",
+          "checked_at": "2026-12-26T03:54:31.971324+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "914104",
+          "bid": "10120540",
+          "checked_at": "2026-12-26T03:49:23.575603+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "914131",
+          "bid": "10120570",
+          "checked_at": "2026-12-26T03:48:55.540680+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "914433",
+          "bid": "10121189",
+          "checked_at": "2026-12-26T03:54:03.935105+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "914487",
+          "bid": "10121320",
+          "checked_at": "2026-12-26T03:55:28.043215+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "915715",
+          "bid": "10123734",
+          "checked_at": "2026-12-26T03:47:59.472076+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "916115",
+          "bid": "10124481",
+          "checked_at": "2026-12-26T03:47:31.435850+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917113",
+          "bid": "10126504",
+          "checked_at": "2026-12-26T03:52:11.789671+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917116",
+          "bid": "10126517",
+          "checked_at": "2026-12-26T03:51:43.754608+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917139",
+          "bid": "10126528",
+          "checked_at": "2026-12-26T03:51:15.717925+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917185",
+          "bid": "10126622",
+          "checked_at": "2026-12-26T03:53:07.861908+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917187",
+          "bid": "10126626",
+          "checked_at": "2026-12-26T03:48:27.505920+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917194",
+          "bid": "10126694",
+          "checked_at": "2026-12-26T03:56:24.116374+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "917469",
+          "bid": "10127222",
+          "checked_at": "2026-12-26T03:50:47.684930+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "918373",
+          "bid": "10129169",
+          "checked_at": "2026-12-26T03:46:35.367360+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "919023",
+          "bid": "10130593",
+          "checked_at": "2026-12-26T03:47:03.402464+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "919524",
+          "bid": "10131595",
+          "checked_at": "2026-12-26T03:46:07.332479+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        },
+        {
+          "notice": "920448",
+          "bid": "10133600",
+          "checked_at": "2026-12-26T03:45:39.289728+09:00",
+          "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
+        }
+      ],
+      "attachment_evidence": [
+        {
+          "notice": "909395",
+          "bid": "10109582",
+          "checked_at_kst": "2026-12-26T09:10:08.000+09:00",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=909395&pbctNo=10109582&iPinFlag=&urlAdr=",
+          "attachment_availability": "hwp_provided_pdf_not_verified",
+          "attachment_name": "암매각공고문3차공고.hwp",
+          "detail": "공식 상세 정상 새로고침 후 관련문서 및 공고문에 HWP 링크 확인. 클릭 시 브라우저 오류 페이지로 전환되고 공식 뷰어 열리지 않음. 공개 HWP 존재 확인, PDF 또는 렌더 사본 저장 실패. 차단 우회 없음."
+        },
+        {
+          "notice": "920448",
+          "bid": "10133599",
+          "checked_at_kst": "2026-12-22T13:06:33+09:00",
+          "source": "data/onbid-public-verification-2026-12-22.json",
+          "attachment_availability": "not_provided_on_verified_round",
+          "detail": "공식 상세 HTML 공고문 제공, 공고문 및 첨부파일 각각 없음. 확인된 회차에 한함. 다른 회차는 미확인."
+        }
+      ],
+      "remaining": "27건 최신 시도 페이지 접근 시간초과; 909395 HWP 제공 및 미리보기 접근 오류, 920448 과거 확인 회차 PDF 미제공, 나머지 25개 첨부 제공 여부 미확인. 수집 오류와 PDF 미제공 구분, 원본 접근 우회 없이 유지.",
+      "actual_new_pdfs": 0,
+      "existing_site_unchanged": true
+    }
+  ]
+}
