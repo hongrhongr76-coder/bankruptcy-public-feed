@@ -1488,22 +1488,17 @@
       "site_reflection_complete": false
     },
     "latest_retry": {
-      "checked_at_kst": "2026-12-26T16:05:51+09:00",
+      "checked_at_kst": "2026-12-26T17:09:14+09:00",
       "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "site_total": 1724,
       "site_header_last_mirror": "2026-12-22 08:38 (보관)",
-      "sample_id": 36894,
-      "source_listed_price": 80000000,
-      "site_visible_price": 80000000,
-      "site_price_label": "공개 목록 기재 가격 · 회차 미확인",
-      "site_source": "파산자.ai 공개 목록 자동 수집",
-      "sample_reflection_verified": true,
-      "all_changes_verified": false,
+      "site_displayed_mirror_records": 1274,
       "repository_blob": "ec41954c46027cee4653e3131f66f0abf4428791",
       "repository_membership_matches": 1321,
       "repository_duplicate_count": 0,
       "source_requery": false,
-      "note": "오전 67페이지/1321건 원본 목록과 47개 신규 저장 증빙 보존. 사이트 최신 확인 시각/전체 변경 반영 미완료."
+      "all_changes_verified": false,
+      "note": "47건 개별 공고 UI 검색 대조. 공개 목록 가격 직접 표시 38건, 개별 하위 가격 문구 포함 5건에서 원본 금액 존재, 원본 가격 미제공 4건 미확인 유지. 7건 기존 수록 라벨. 정정/태그 및 최신 확인 표시 전수 검증 미완료."
     },
     "retry_history": [
       {
@@ -1516,11 +1511,609 @@
         "site_source": "파산자.ai 공개 목록 자동 수집",
         "sample_reflection_verified": true,
         "all_changes_verified": false
+      },
+      {
+        "checked_at_kst": "2026-12-26T16:05:51+09:00",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+        "site_total": 1724,
+        "site_header_last_mirror": "2026-12-22 08:38 (보관)",
+        "sample_id": 36894,
+        "source_listed_price": 80000000,
+        "site_visible_price": 80000000,
+        "site_price_label": "공개 목록 기재 가격 · 회차 미확인",
+        "site_source": "파산자.ai 공개 목록 자동 수집",
+        "sample_reflection_verified": true,
+        "all_changes_verified": false,
+        "repository_blob": "ec41954c46027cee4653e3131f66f0abf4428791",
+        "repository_membership_matches": 1321,
+        "repository_duplicate_count": 0,
+        "source_requery": false,
+        "note": "오전 67페이지/1321건 원본 목록과 47개 신규 저장 증빙 보존. 사이트 최신 확인 시각/전체 변경 반영 미완료."
       }
-    ]
+    ],
+    "price_reflection": {
+      "checked_at_kst": "2026-12-26T17:09:14+09:00",
+      "scope": "신규 ID 36848~36894 47건, 실제 탐색기 검색 결과 가격 문자열 대조",
+      "count": 47,
+      "number_visible": 47,
+      "expected_price_exists": 43,
+      "public_list_label_price_matches": 38,
+      "other_visible_price_amount_matches": 5,
+      "source_price_unknown": 4,
+      "archive_label_count": 7,
+      "all_memos_visible": true,
+      "rows": [
+        {
+          "id": 36894,
+          "number_visible": true,
+          "expected_listed_price": 80000000,
+          "visible_public_list_label_price": 80000000,
+          "other_visible_price_labels": [
+            80000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36893,
+          "number_visible": true,
+          "expected_listed_price": 4000000,
+          "visible_public_list_label_price": 4000000,
+          "other_visible_price_labels": [
+            4000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36892,
+          "number_visible": true,
+          "expected_listed_price": 5000000,
+          "visible_public_list_label_price": 5000000,
+          "other_visible_price_labels": [
+            5000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36891,
+          "number_visible": true,
+          "expected_listed_price": 1000000,
+          "visible_public_list_label_price": 1000000,
+          "other_visible_price_labels": [
+            1000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36890,
+          "number_visible": true,
+          "expected_listed_price": 50000000,
+          "visible_public_list_label_price": 50000000,
+          "other_visible_price_labels": [
+            50000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36889,
+          "number_visible": true,
+          "expected_listed_price": 8100000,
+          "visible_public_list_label_price": 8100000,
+          "other_visible_price_labels": [
+            8100000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36888,
+          "number_visible": true,
+          "expected_listed_price": null,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [],
+          "expected_amount_visible": null,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36887,
+          "number_visible": true,
+          "expected_listed_price": 40000000,
+          "visible_public_list_label_price": 40000000,
+          "other_visible_price_labels": [
+            40000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36886,
+          "number_visible": true,
+          "expected_listed_price": 1430000,
+          "visible_public_list_label_price": 1430000,
+          "other_visible_price_labels": [
+            1430000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36885,
+          "number_visible": true,
+          "expected_listed_price": 4000000,
+          "visible_public_list_label_price": 4000000,
+          "other_visible_price_labels": [
+            4000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36884,
+          "number_visible": true,
+          "expected_listed_price": 16000000,
+          "visible_public_list_label_price": 16000000,
+          "other_visible_price_labels": [
+            16000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36883,
+          "number_visible": true,
+          "expected_listed_price": 3000000,
+          "visible_public_list_label_price": 3000000,
+          "other_visible_price_labels": [
+            3000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36882,
+          "number_visible": true,
+          "expected_listed_price": null,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [],
+          "expected_amount_visible": null,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36881,
+          "number_visible": true,
+          "expected_listed_price": 13500000,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [
+            13500000,
+            13500000,
+            5000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36880,
+          "number_visible": true,
+          "expected_listed_price": 5000000,
+          "visible_public_list_label_price": 5000000,
+          "other_visible_price_labels": [
+            5000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36879,
+          "number_visible": true,
+          "expected_listed_price": 8500000,
+          "visible_public_list_label_price": 8500000,
+          "other_visible_price_labels": [
+            8500000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36878,
+          "number_visible": true,
+          "expected_listed_price": 20000000,
+          "visible_public_list_label_price": 20000000,
+          "other_visible_price_labels": [
+            20000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36877,
+          "number_visible": true,
+          "expected_listed_price": 10000000,
+          "visible_public_list_label_price": 10000000,
+          "other_visible_price_labels": [
+            10000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36876,
+          "number_visible": true,
+          "expected_listed_price": 10000000,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [
+            10000000,
+            10000000,
+            10000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36875,
+          "number_visible": true,
+          "expected_listed_price": 5000000,
+          "visible_public_list_label_price": 5000000,
+          "other_visible_price_labels": [
+            5000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36874,
+          "number_visible": true,
+          "expected_listed_price": 30000000,
+          "visible_public_list_label_price": 30000000,
+          "other_visible_price_labels": [
+            30000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36873,
+          "number_visible": true,
+          "expected_listed_price": 21000000,
+          "visible_public_list_label_price": 21000000,
+          "other_visible_price_labels": [
+            21000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36872,
+          "number_visible": true,
+          "expected_listed_price": null,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [],
+          "expected_amount_visible": null,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36871,
+          "number_visible": true,
+          "expected_listed_price": 15000000,
+          "visible_public_list_label_price": 15000000,
+          "other_visible_price_labels": [
+            15000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36870,
+          "number_visible": true,
+          "expected_listed_price": 20000000,
+          "visible_public_list_label_price": 20000000,
+          "other_visible_price_labels": [
+            20000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36869,
+          "number_visible": true,
+          "expected_listed_price": 300000,
+          "visible_public_list_label_price": 300000,
+          "other_visible_price_labels": [
+            300000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36868,
+          "number_visible": true,
+          "expected_listed_price": 10000000,
+          "visible_public_list_label_price": 10000000,
+          "other_visible_price_labels": [
+            10000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36867,
+          "number_visible": true,
+          "expected_listed_price": 20000000,
+          "visible_public_list_label_price": 20000000,
+          "other_visible_price_labels": [
+            20000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36866,
+          "number_visible": true,
+          "expected_listed_price": 20000000,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [
+            20000000,
+            20000000,
+            10000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36865,
+          "number_visible": true,
+          "expected_listed_price": 250000000,
+          "visible_public_list_label_price": 250000000,
+          "other_visible_price_labels": [
+            250000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36864,
+          "number_visible": true,
+          "expected_listed_price": 160000000,
+          "visible_public_list_label_price": 160000000,
+          "other_visible_price_labels": [
+            160000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36863,
+          "number_visible": true,
+          "expected_listed_price": 3000000,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [
+            3000000,
+            3000000,
+            1000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36862,
+          "number_visible": true,
+          "expected_listed_price": 150000000,
+          "visible_public_list_label_price": 150000000,
+          "other_visible_price_labels": [
+            150000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36861,
+          "number_visible": true,
+          "expected_listed_price": null,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [],
+          "expected_amount_visible": null,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36860,
+          "number_visible": true,
+          "expected_listed_price": 1205116,
+          "visible_public_list_label_price": 1205116,
+          "other_visible_price_labels": [
+            1205116
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36859,
+          "number_visible": true,
+          "expected_listed_price": 435000000,
+          "visible_public_list_label_price": 435000000,
+          "other_visible_price_labels": [
+            435000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36858,
+          "number_visible": true,
+          "expected_listed_price": 11000000,
+          "visible_public_list_label_price": 11000000,
+          "other_visible_price_labels": [
+            11000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36857,
+          "number_visible": true,
+          "expected_listed_price": 10000000,
+          "visible_public_list_label_price": 10000000,
+          "other_visible_price_labels": [
+            10000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36856,
+          "number_visible": true,
+          "expected_listed_price": 5000000,
+          "visible_public_list_label_price": 5000000,
+          "other_visible_price_labels": [
+            5000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36855,
+          "number_visible": true,
+          "expected_listed_price": 9490000,
+          "visible_public_list_label_price": 9490000,
+          "other_visible_price_labels": [
+            9490000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": false,
+          "memo_visible": true
+        },
+        {
+          "id": 36854,
+          "number_visible": true,
+          "expected_listed_price": 3500000,
+          "visible_public_list_label_price": 3500000,
+          "other_visible_price_labels": [
+            3500000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        },
+        {
+          "id": 36853,
+          "number_visible": true,
+          "expected_listed_price": 14300000,
+          "visible_public_list_label_price": 14300000,
+          "other_visible_price_labels": [
+            14300000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        },
+        {
+          "id": 36852,
+          "number_visible": true,
+          "expected_listed_price": 2500000,
+          "visible_public_list_label_price": 2500000,
+          "other_visible_price_labels": [
+            2500000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        },
+        {
+          "id": 36851,
+          "number_visible": true,
+          "expected_listed_price": 30000000,
+          "visible_public_list_label_price": null,
+          "other_visible_price_labels": [
+            30000000,
+            30000000,
+            5000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        },
+        {
+          "id": 36850,
+          "number_visible": true,
+          "expected_listed_price": 87000000,
+          "visible_public_list_label_price": 87000000,
+          "other_visible_price_labels": [
+            87000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        },
+        {
+          "id": 36849,
+          "number_visible": true,
+          "expected_listed_price": 50000000,
+          "visible_public_list_label_price": 50000000,
+          "other_visible_price_labels": [
+            50000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        },
+        {
+          "id": 36848,
+          "number_visible": true,
+          "expected_listed_price": 300000000,
+          "visible_public_list_label_price": 300000000,
+          "other_visible_price_labels": [
+            300000000
+          ],
+          "expected_amount_visible": true,
+          "archive_label": true,
+          "memo_visible": true
+        }
+      ]
+    }
   },
   "detail_verification": false,
-  "remaining": "공개 목록 67페이지 1321건 보존, 47건 병합. 36894 공개 가격 8천만원 및 출처 실제 표시 확인. 다른 신규 및 정정의 값과 당일 최신 표시 전수 확인은 미완료. 원본 목록 재수집하지 않음.",
+  "remaining": "공개 원본 67페이지 1321건·47건 병합 보존. 신규 47건 번호 및 원본 가격 있는 43건 금액 표시 확인(38건 목록 직접·5건 하위 가격 문구), 4건 미확인. 7건 기존 수록 표시, 기타 태그·정정 값 및 당일 최신 표시 미완료.",
   "latest_feed_blob_sha": "addac7727c4346cab9bffa72d47a2c0dae3f53d6",
   "automatic_regression": {
     "checked_at_kst": "2026-12-26T12:05:19+09:00",
