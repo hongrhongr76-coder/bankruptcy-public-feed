@@ -30,10 +30,21 @@ async function discoRead(url,fetcher,html=false){
 function discoDecodeTitle(s){
  return s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,n)=>{try{return String.fromCodePoint(n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):Number(n))}catch{return ''}}).replace(/&(?:quot|apos|amp|#39|nbsp);/g,m=>({'&quot;':'"','&apos;':"'",'&amp;':'&','&#39;':"'",'&nbsp;':' '})[m]);
 }
-export function discoTitleMatches(html,address){
+export function discoPnuMatches(pnu,address){
+ if(typeof pnu!=='string'||!/^\d{19}$/.test(pnu))return false;
+ const m=discoCanonicalAddress(address).match(/ (산)?(\d+)(?:-(\d+))?$/);
+ return !!m&&pnu[10]===(m[1]?'2':'1')&&Number(pnu.slice(11,15))===Number(m[2])&&Number(pnu.slice(15,19))===Number(m[3]||0);
+}
+export function discoTitleMatches(html,address,pnu){
+ const canonical=discoCanonicalAddress(address);
  const title=discoDecodeTitle(html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1]||'').trim();
  const m=title.match(/^['"‘“](.+?)['"’”]\s+실거래가(?:\s|$)/);
- return !!m&&discoCanonicalAddress(m[1])===discoCanonicalAddress(address);
+ if(!m)return false;
+ const shown=discoCanonicalAddress(m[1]);
+ if(shown===canonical)return true;
+ // Disco's rural titles can omit province/city. Require the exact suffix
+ // and number plus a valid PNU matching the requested lot, never a loose search.
+ return shown.split(' ').length>=3&&canonical.endsWith(' '+shown)&&discoPnuMatches(pnu,canonical);
 }
 // Returns only a unique matching parcel, and verifies that its detail page
 // names that very parcel. A returned code alone is insufficient.
@@ -48,12 +59,12 @@ export async function resolveDiscoAddress(raw,fetcher=fetch){
    if(matches.length!==1)return {status:matches.length?'ambiguous_road':'road_not_matched'};
    lot=matches[0];
   }
-  const params=new URLSearchParams({lat:'',lng:'',address:lot,road_address:'',to_main_address:'0'});
+  const params=new URLSearchParams({lat:'',lng:'',address:lot.replace(/산(?=\d)/g,'산 '),road_address:'',to_main_address:'0'});
   const result=await discoRead(discoOrigin+'/home/check_uuid/?'+params,fetcher);
-  if(!discoCodeValid(result?.u)||discoCanonicalAddress(result?.address)!==lot)return {status:'address_not_matched'};
+  if(!discoCodeValid(result?.u)||discoCanonicalAddress(result?.address)!==lot||(result?.pnu!==undefined&&!discoPnuMatches(result.pnu,lot)))return {status:'address_not_matched'};
   const url=discoOrigin+'/d/'+result.u;
   const page=await discoRead(url,fetcher,true);
-  if(!discoTitleMatches(page,lot))return {status:'detail_not_matched'};
+  if(!discoTitleMatches(page,lot,result.pnu))return {status:'detail_not_matched'};
   return {status:'verified',requested,address:lot,code:result.u,kind,checked_at:new Date().toISOString()};
  }catch(e){return {status:e.reason||'upstream_unavailable',http_status:e.httpStatus||null};}
 }
@@ -93,14 +104,14 @@ async function main(){
   if(row.asset!=='부동산'||row.cancelled||!row.end||row.end.slice(0,10)<today)continue;
   for(const lot of row.lots||[])add(lot.address);
  }
- const selected=[...candidates].filter(x=>!prior.records[x]&&(!prior.attempts[x]?.checked_at||Date.now()-Date.parse(prior.attempts[x].checked_at)>7*86400000));
+ const selected=[...candidates].filter(x=>!prior.records[x]&&(prior.attempts[x]?.resolver_version!==2||!prior.attempts[x]?.checked_at||Date.now()-Date.parse(prior.attempts[x].checked_at)>7*86400000));
  // New addresses first, capped to keep the request volume bounded.
  const limit=300;
  let attempts=0,verified=0,failures=0,consecutive=0;const counts={};
  for(const requested of selected.slice(0,limit)){
   const r=await resolveDiscoAddress(requested);attempts++;
   if(r.status==='verified'){prior.records[requested]=r;delete prior.attempts[requested];verified++;consecutive=0;}
-  else{prior.attempts[requested]={status:r.status,http_status:r.http_status||null,checked_at:new Date().toISOString()};failures++;consecutive=['upstream_http','upstream_unavailable','invalid_json'].includes(r.status)?consecutive+1:0;}
+  else{prior.attempts[requested]={resolver_version:2,status:r.status,http_status:r.http_status||null,checked_at:new Date().toISOString()};failures++;consecutive=['upstream_http','upstream_unavailable','invalid_json'].includes(r.status)?consecutive+1:0;}
   counts[r.status]=(counts[r.status]||0)+1;
   // Stop on service denial/rate limit rather than retrying or evading restrictions.
   if([403,429,503].includes(r.http_status)||consecutive>=3)break;
