@@ -1,0 +1,41 @@
+name: Resolve verified Disco parcel links
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/collect_disco_links.mjs'
+      - 'data/disco-address-seed.json'
+      - '.github/workflows/disco-links.yml'
+  workflow_run:
+    workflows: ['Daily public notice index']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: disco-parcel-links
+  cancel-in-progress: false
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Resolve only exact public parcel addresses
+        run: node scripts/collect_disco_links.mjs
+      - name: Publish verified links and unresolved status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/disco-links.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh verified Disco parcel links'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          node -e 'console.log(JSON.stringify(require("./data/disco-links.json").report,null,2))' >> "$GITHUB_STEP_SUMMARY"

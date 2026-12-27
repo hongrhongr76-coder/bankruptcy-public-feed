@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-27T13:25:03+09:00",
+  "records": {
+    "인천광역시 영종구 덕교동 186": {
+      "status": "verified",
+      "requested": "인천광역시 영종구 덕교동 186",
+      "address": "인천광역시 영종구 덕교동 186",
+      "code": "3xyjko6",
+      "kind": "lot",
+      "checked_at": "2026-12-27T13:25:03+09:00"
+    }
+  },
+  "attempts": {},
+  "report": {
+    "candidates": 263,
+    "new_verified": 1,
+    "complete": false
+  }
+}
