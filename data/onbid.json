@@ -45831,19 +45831,20 @@
   }
  ],
  "detail_status": {
-  "checked_at_kst": "2026-12-27T09:05:15.616047+09:00",
-  "verified": 284,
-  "failed": 66,
+  "checked_at_kst": "2026-12-27T10:05:13.779998+09:00",
+  "verified": 160,
+  "failed": 45,
   "eligible": 395,
   "public_identity_pending_rounds": 0,
-  "attempted": 350,
-  "not_attempted": 45,
-  "matched_rounds": 1339,
+  "attempted": 205,
+  "not_attempted": 190,
+  "matched_rounds": 780,
   "unmatched_response_groups": 0,
-  "stop_reason": null,
+  "stop_reason": "service access or availability response: HTTP 429",
   "failure_counts": {
-   "URLError": 9,
-   "RemoteDisconnected": 57
+   "RemoteDisconnected": 42,
+   "URLError": 2,
+   "HTTP 429": 1
   }
  },
  "public_check": {
