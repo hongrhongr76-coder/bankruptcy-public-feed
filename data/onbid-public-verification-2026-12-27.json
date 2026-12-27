@@ -1444,9 +1444,34 @@
     ],
     "retry_run_id": 52035285326,
     "retry_run_number": 37,
-    "retry_run_status": "queued (confirmed in Actions UI)",
+    "retry_run_status": "in_progress; list collection and publication completed, detail enrichment running",
     "complete": false,
     "observed_recorded_at_kst": "2026-12-27T10:05:06.000+09:00",
-    "retry_requested_time_precision": "10시 재시도 중 실행 접수 확인; 정확한 접수 시각 미기록"
+    "retry_requested_time_precision": "10시 재시도 중 실행 접수 확인; 정확한 접수 시각 미기록",
+    "retry_list_result": {
+      "checked_at_kst": "2026-12-27T10:02:48.062469+09:00",
+      "blob_sha": "a5dd390a3d20f8b0644441e9502a8095d04154ac",
+      "verified_windows": 10,
+      "total_windows": 42,
+      "unverified_windows": 32,
+      "current_notices": 312,
+      "verified_rounds": 1369,
+      "repository_records": 1761,
+      "new_rounds": 0,
+      "removed_rounds": 0,
+      "meaningful_record_changes": 0,
+      "coverage_complete": false
+    },
+    "retry_result_recorded_at_kst": "2026-12-27T10:06:38.000+09:00",
+    "site_after_retry": {
+      "checked_at_kst": "2026-12-27T10:06:38.000+09:00",
+      "displayed_total": 1724,
+      "displayed_onbid_api": "2026-12-27 09:02",
+      "expected_onbid_api": "2026-12-27 10:02",
+      "latest_retry_metadata_visible": false,
+      "first_reload_http_status": 503,
+      "normal_reload_succeeded": true,
+      "complete": false
+    }
   }
 }
