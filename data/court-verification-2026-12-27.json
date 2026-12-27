@@ -725,9 +725,10 @@
     "post_metadata_write_checked_at_kst": "2026-12-27T03:12:20.000+09:00",
     "new_attempt_metadata_visible": false,
     "latest_reflection_retry": {
-      "checked_at_kst": "2026-12-27T09:03:00.000+09:00",
+      "checked_at_kst": "2026-12-27T10:05:06.000+09:00",
       "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "displayed_total": 1724,
+      "displayed_latest": "2026-12-27 09:02",
       "displayed_last_court_success": "2026-12-22 02:59",
       "displayed_last_pasanja_success": "2026-12-22 08:38",
       "displayed_latest_court_attempt": "2026-12-27 03:01 · 46페이지 457건/457건 · 전수 미완료 (보관 기록)",
@@ -737,20 +738,62 @@
       "displayed_pasanja_pages": 64,
       "expected_pasanja_count": 1321,
       "expected_pasanja_pages": 67,
+      "classification_samples": {
+        "checked_ids": [
+          36854,
+          36853,
+          36852,
+          36851,
+          36850,
+          36849,
+          36848,
+          36837,
+          36835,
+          36833,
+          36830
+        ],
+        "old_archive_label_not_visible": [
+          36854,
+          36853,
+          36852,
+          36851,
+          36850,
+          36849,
+          36848
+        ],
+        "explicit_uncompared_label_still_visible": [
+          36837,
+          36835,
+          36833,
+          36830
+        ],
+        "all_11_official_current_classification_not_verified": true,
+        "matched_cards": 11,
+        "scope": "각 번호 검색 후 실제 카드 확인. 앞 7개 보관 라벨 미표시, 나머지 4개 미대조 라벨 확인. 당일 공식 분류 긍정 확인과 전체 필드 대조 미완료."
+      },
       "site_extract_status": {
-        "extracted": 503,
-        "applied_to_current_list": 234,
-        "displayed_at_kst": "2026-12-27T07:25:47+09:00",
-        "previous_observation_extracted": 490,
-        "previous_observation_applied": 230,
-        "delta_extracted": 13,
-        "delta_applied": 4,
-        "scope": "displayed enrichment counters; individual changed IDs not independently reconciled"
+        "extracted": 507,
+        "applied_to_current_list": 235,
+        "displayed_at_kst": "2026-12-27T09:05:10+09:00",
+        "previous_observation_extracted": 503,
+        "previous_observation_applied": 234,
+        "delta_extracted": 4,
+        "delta_applied": 1,
+        "scope": "실사용 화면 자동 추출 결과 수치. 개별 변경 ID 전수 대조 미완료."
+      },
+      "verified_price_sample": {
+        "id": 36892,
+        "public_list_price": 5000000,
+        "displayed_price": 5000000,
+        "round_unverified": true,
+        "match": true
       },
       "feed_blob_sha": "db89fb406f76cfa63d91a3cac9a857de474566cf",
-      "site_source_checkout_attempt": "Fresh authorized official Sites source helper failed SSL self-signed certificate in certificate chain; no bypass or deploy",
-      "site_metadata_reflected": "partial; site displays cached records, court and Pasanja complete site reconciliation still not established; classification discrepancy from earlier proof not resolved",
-      "complete": false
+      "onbid_blob_sha": "aa7f7bfbb2b728c4d3481d61184a4b151f397bb1",
+      "site_source_checkout_attempt": "Fresh authorized Sites source helper failed SSL self-signed certificate in certificate chain; stopped, no bypass/deploy",
+      "site_metadata_reflected": "partial; current official list present in stored evidence but site classification and Pasanja summary stale",
+      "complete": false,
+      "observation_time_precision": "10시 재시도 중 화면 확인, 기록 시각 기준"
     },
     "reflection_attempt_history": [
       {
@@ -824,9 +867,37 @@
         "site_source_checkout_attempt": "fresh authorized Sites credential; official helper failed SSL self-signed certificate in certificate chain; no bypass or deployment",
         "site_metadata_reflected": "partial; court attempt date/count displayed but cached status and Pasanja previous public list count remain",
         "complete": false
+      },
+      {
+        "checked_at_kst": "2026-12-27T09:03:00.000+09:00",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+        "displayed_total": 1724,
+        "displayed_last_court_success": "2026-12-22 02:59",
+        "displayed_last_pasanja_success": "2026-12-22 08:38",
+        "displayed_latest_court_attempt": "2026-12-27 03:01 · 46페이지 457건/457건 · 전수 미완료 (보관 기록)",
+        "court_report_attempt_metadata_visible": true,
+        "displayed_independent_collection": "2026-12-27 03:06:43",
+        "displayed_pasanja_count": 1274,
+        "displayed_pasanja_pages": 64,
+        "expected_pasanja_count": 1321,
+        "expected_pasanja_pages": 67,
+        "site_extract_status": {
+          "extracted": 503,
+          "applied_to_current_list": 234,
+          "displayed_at_kst": "2026-12-27T07:25:47+09:00",
+          "previous_observation_extracted": 490,
+          "previous_observation_applied": 230,
+          "delta_extracted": 13,
+          "delta_applied": 4,
+          "scope": "displayed enrichment counters; individual changed IDs not independently reconciled"
+        },
+        "feed_blob_sha": "db89fb406f76cfa63d91a3cac9a857de474566cf",
+        "site_source_checkout_attempt": "Fresh authorized official Sites source helper failed SSL self-signed certificate in certificate chain; no bypass or deploy",
+        "site_metadata_reflected": "partial; site displays cached records, court and Pasanja complete site reconciliation still not established; classification discrepancy from earlier proof not resolved",
+        "complete": false
       }
     ],
-    "latest_site_reflection_attempt_at_kst": "2026-12-27T09:03:00.000+09:00"
+    "latest_site_reflection_attempt_at_kst": "2026-12-27T10:05:06.000+09:00"
   },
   "previous_attempts": [
     {
@@ -1181,9 +1252,10 @@
     "post_metadata_write_checked_at_kst": "2026-12-27T03:12:20.000+09:00",
     "new_attempt_metadata_visible": false,
     "latest_reflection_retry": {
-      "checked_at_kst": "2026-12-27T09:03:00.000+09:00",
+      "checked_at_kst": "2026-12-27T10:05:06.000+09:00",
       "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "displayed_total": 1724,
+      "displayed_latest": "2026-12-27 09:02",
       "displayed_last_court_success": "2026-12-22 02:59",
       "displayed_last_pasanja_success": "2026-12-22 08:38",
       "displayed_latest_court_attempt": "2026-12-27 03:01 · 46페이지 457건/457건 · 전수 미완료 (보관 기록)",
@@ -1193,22 +1265,94 @@
       "displayed_pasanja_pages": 64,
       "expected_pasanja_count": 1321,
       "expected_pasanja_pages": 67,
+      "classification_samples": {
+        "checked_ids": [
+          36854,
+          36853,
+          36852,
+          36851,
+          36850,
+          36849,
+          36848,
+          36837,
+          36835,
+          36833,
+          36830
+        ],
+        "old_archive_label_not_visible": [
+          36854,
+          36853,
+          36852,
+          36851,
+          36850,
+          36849,
+          36848
+        ],
+        "explicit_uncompared_label_still_visible": [
+          36837,
+          36835,
+          36833,
+          36830
+        ],
+        "all_11_official_current_classification_not_verified": true,
+        "matched_cards": 11,
+        "scope": "각 번호 검색 후 실제 카드 확인. 앞 7개 보관 라벨 미표시, 나머지 4개 미대조 라벨 확인. 당일 공식 분류 긍정 확인과 전체 필드 대조 미완료."
+      },
       "site_extract_status": {
-        "extracted": 503,
-        "applied_to_current_list": 234,
-        "displayed_at_kst": "2026-12-27T07:25:47+09:00",
-        "previous_observation_extracted": 490,
-        "previous_observation_applied": 230,
-        "delta_extracted": 13,
-        "delta_applied": 4,
-        "scope": "displayed enrichment counters; individual changed IDs not independently reconciled"
+        "extracted": 507,
+        "applied_to_current_list": 235,
+        "displayed_at_kst": "2026-12-27T09:05:10+09:00",
+        "previous_observation_extracted": 503,
+        "previous_observation_applied": 234,
+        "delta_extracted": 4,
+        "delta_applied": 1,
+        "scope": "실사용 화면 자동 추출 결과 수치. 개별 변경 ID 전수 대조 미완료."
+      },
+      "verified_price_sample": {
+        "id": 36892,
+        "public_list_price": 5000000,
+        "displayed_price": 5000000,
+        "round_unverified": true,
+        "match": true
       },
       "feed_blob_sha": "db89fb406f76cfa63d91a3cac9a857de474566cf",
-      "site_source_checkout_attempt": "Fresh authorized official Sites source helper failed SSL self-signed certificate in certificate chain; no bypass or deploy",
-      "site_metadata_reflected": "partial; site displays cached records, court and Pasanja complete site reconciliation still not established; classification discrepancy from earlier proof not resolved",
-      "complete": false
+      "onbid_blob_sha": "aa7f7bfbb2b728c4d3481d61184a4b151f397bb1",
+      "site_source_checkout_attempt": "Fresh authorized Sites source helper failed SSL self-signed certificate in certificate chain; stopped, no bypass/deploy",
+      "site_metadata_reflected": "partial; current official list present in stored evidence but site classification and Pasanja summary stale",
+      "complete": false,
+      "observation_time_precision": "10시 재시도 중 화면 확인, 기록 시각 기준"
     },
-    "latest_site_reflection_attempt_at_kst": "2026-12-27T09:03:00.000+09:00"
+    "latest_site_reflection_attempt_at_kst": "2026-12-27T10:05:06.000+09:00",
+    "reflection_attempt_history": [
+      {
+        "checked_at_kst": "2026-12-27T09:03:00.000+09:00",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+        "displayed_total": 1724,
+        "displayed_last_court_success": "2026-12-22 02:59",
+        "displayed_last_pasanja_success": "2026-12-22 08:38",
+        "displayed_latest_court_attempt": "2026-12-27 03:01 · 46페이지 457건/457건 · 전수 미완료 (보관 기록)",
+        "court_report_attempt_metadata_visible": true,
+        "displayed_independent_collection": "2026-12-27 03:06:43",
+        "displayed_pasanja_count": 1274,
+        "displayed_pasanja_pages": 64,
+        "expected_pasanja_count": 1321,
+        "expected_pasanja_pages": 67,
+        "site_extract_status": {
+          "extracted": 503,
+          "applied_to_current_list": 234,
+          "displayed_at_kst": "2026-12-27T07:25:47+09:00",
+          "previous_observation_extracted": 490,
+          "previous_observation_applied": 230,
+          "delta_extracted": 13,
+          "delta_applied": 4,
+          "scope": "displayed enrichment counters; individual changed IDs not independently reconciled"
+        },
+        "feed_blob_sha": "db89fb406f76cfa63d91a3cac9a857de474566cf",
+        "site_source_checkout_attempt": "Fresh authorized official Sites source helper failed SSL self-signed certificate in certificate chain; no bypass or deploy",
+        "site_metadata_reflected": "partial; site displays cached records, court and Pasanja complete site reconciliation still not established; classification discrepancy from earlier proof not resolved",
+        "complete": false
+      }
+    ]
   },
-  "latest_site_reflection_attempt_at_kst": "2026-12-27T04:12:48+09:00"
+  "latest_site_reflection_attempt_at_kst": "2026-12-27T10:05:06.000+09:00"
 }
