@@ -1,7 +1,7 @@
 """Recover asset labels from archived public PDFs only. Never fetch court lists or replace known metadata."""
 import concurrent.futures, datetime, json, re, subprocess, tempfile, hashlib, os
 os.environ.setdefault("OMP_THREAD_LIMIT","1")
-PARSER_VERSION=3
+PARSER_VERSION=4
 from pathlib import Path
 
 ROOT=Path('data/notice-pdfs')
@@ -11,7 +11,7 @@ PROVINCE=r'(?:전남광주통합특별시|서울(?:특별시|시)?|부산(?:광�
 # A full province and place name plus a real street or parcel number are required.
 ADDRESS=re.compile(r'(?<![가-힣])('+PROVINCE+r'\s+(?:[가-힣0-9.·-]+\s+){0,6}?[가-힣0-9.·-]+[동리읍면로길가]\s*(?:산\s*)?\d{1,5}(?:-\d{1,5})?(?:\s+제?\s*\d{1,5}(?:동|층|호)) {0,0})(?!\d|,\d{3}(?:\D|$)|\s*(?:번)?[길로])'.replace(' {0,0}','{0,3}'))
 HEAD=re.compile(r'^\s*(?:제\s*)?[1-3]\s*[.)．]\s*(?:본건\s*)?(?:(?:매각|공매|환가|처분)\s*(?:대상|부동산)|대상\s*자산)[^\n]{0,100}',re.M)
-STOP=re.compile(r'^\s*(?:제\s*)?[2-9]\s*[.)．]\s*(?:입찰|매각\s*(?:방법|조건|가격|대금|기관|주체|방식|절차|장소)|공매\s*(?:방법|조건|가격)|공고|개요|최저|계약|유의|환가|대금|일정)[^\n]*|^\s*(?:[가-하]\.\s*)?(?:입찰\s*장소|입찰\s*방법|파산관재인\s*사무실|매각\s*방법|공매\s*일시|인적\s*사항|접수\s*장소|우편\s*접수)\s*[:：]?',re.M)
+STOP=re.compile(r'^\s*(?:제\s*)?[2-9]\s*[.)．]\s*(?:입찰|매수의향서|매수\s*신청|제출|매각\s*(?:방법|조건|가격|대금|기관|주체|방식|절차|장소)|공매\s*(?:방법|조건|가격)|공고|개요|최저|계약|유의|환가|대금|일정)[^\n]*|^\s*(?:[가-하]\.\s*)?(?:입찰\s*장소|입찰\s*방법|파산관재인\s*사무실|매각\s*방법|공매\s*일시|인적\s*사항|접수\s*장소|제출\s*장소|우편\s*접수)\s*[:：]?',re.M)
 
 def clean(s): return re.sub(r'\s+',' ',s).strip(' \t:：,;')
 
@@ -34,6 +34,9 @@ def addr_list(s):
     lines=s.splitlines()
     expanded=list(lines)
     for i,line in enumerate(lines[:-1]):
+        # Do not fabricate a second address from a share numerator, price or a
+        # following lot when the line already has a complete parcel address.
+        if ADDRESS.search(line):continue
         for m in re.finditer(PROVINCE+r' [가-힣]+(?: [가-힣]+){0,6}',line):
             fragment=m[0]
             if len(fragment)<7 or re.search(r'소재|채무자|소유|관재인',fragment):continue
@@ -64,7 +67,7 @@ def addr_list(s):
                 break
     for line in expanded:
         if re.search(r'입찰\s*장소|관재인|법무법인|변호사|채무자\s*주소|본점\s*주소|연락처|사무실|우편\s*접수',line):continue
-        if re.match(r'^\s*(?:[가-하0-9]+[.)]\s*)?(?:장소|접수처|연락처)\s*[:：]',line):continue
+        if re.match(r'^\s*(?:[가-하0-9]+[.)]\s*)?(?:장소|접수처|제출\s*장소|연락처)\s*[:：]',line):continue
         # Alternate road address is not another lot.
         road_alt=bool(re.search(r'도로명\s*주소',line))
         for m in ADDRESS.finditer(line):
@@ -259,7 +262,9 @@ def self_test():
     assert parse(table,'부동산')=={'addresses':['서울 강서구 화곡동 789-36','서울 금천구 독산동 336-8']}
     assert parse('1. 매각 대상 자산\n차명: 투싼\n2. 매각 방법','차량/중장비')=={'itemName':'투싼'}
     assert parse('1. 매각대상 부동산\n주소 미확인\n2. 매각 기관\n 서울 서초구 반포대로24길 96','부동산')=={}
-    print('5 asset parser regression checks passed')
+    assert parse('1. 매각대상물\n충청북도 충주시 직동 637-20 임야\n2. 매수의향서 제출 방법\n나. 제출장소 : 인천 미추홀구 소성로 153, 205호','부동산')=={'addresses':['충청북도 충주시 직동 637-20']}
+    assert parse('1. 매각 대상\n강원특별자치도 춘천시 동내면 거두리 산166-2, 794m2 중 지분 794분의\n  132\n2. 입찰방법','부동산')=={'addresses':['강원특별자치도 춘천시 동내면 거두리 산166-2']}
+    print('7 asset parser regression checks passed')
 
 def main():
     feed=json.loads(Path('data/feed.json').read_text());old=json.loads(REPORT.read_text()) if REPORT.exists() else {}
