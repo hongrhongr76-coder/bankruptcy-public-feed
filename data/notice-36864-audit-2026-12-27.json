@@ -1,0 +1,120 @@
+{
+  "date_kst": "2026-12-27",
+  "notice": "36864",
+  "case_number": "2024하단5075",
+  "source": "Archived official court notice PDF; GitHub main history and public explorer UI",
+  "timeline": [
+    {
+      "time_kst": "2026-12-23T12:01:52+09:00",
+      "event": "Court collection recorded notice, real-estate top-level classification, missing case/posted/attachment fields",
+      "commit": "a5d8331385677894ba08bcfb3c4b1b4ded67f64f"
+    },
+    {
+      "time_kst": "2026-12-23T12:06:17+09:00",
+      "event": "Original PDF archived"
+    },
+    {
+      "time_kst": "2026-12-23T12:08:34+09:00",
+      "event": "Extraction truncated road address",
+      "commit": "d8ffd35901331485b37e61887cafc247f01e3021"
+    },
+    {
+      "date_kst": "2026-12-24",
+      "event": "Court-only incomplete record retained"
+    },
+    {
+      "date_kst": "2026-12-25",
+      "event": "Court case and posting fields enriched; mirror notice not yet present",
+      "commit": "a2220470d02cdbd92fd047459ee2ef03b6ce1112"
+    },
+    {
+      "time_kst": "2026-12-26T10:09:09+09:00",
+      "event": "Mirror notice added",
+      "commit": "92143747de09d321295890629b36dbb4b02c0e53"
+    },
+    {
+      "date_kst": "2026-12-27",
+      "event": "Pre-existing source-corrected data and public site confirmed; precise first public display time unavailable",
+      "commits": [
+        "1209e73b9ac1870e5ce23e5e4572b2ddb0b53cab",
+        "02e0664371eed0785d873fdccaf2b03e9b242414"
+      ]
+    }
+  ],
+  "verified": {
+    "asset_address": "경기도 의정부시 평화로 568번길 33, 3층 303호(의정부동, 밀레니움)",
+    "asset_group": "부동산",
+    "subtype": "미확인",
+    "incorrect_address_role": "남양주시 다산중앙로82번안길 156: 입찰 서류 제출 장소",
+    "site_address_verified": true
+  },
+  "root_causes": [
+    "Asset block extraction continued past heading into trustee submission place",
+    "Address parsing prematurely truncated street/parcel numbers and mistook fractional share numbers for lots",
+    "UI data precedence or subtype mapping unresolved; deployment source checkout unavailable due to TLS certificate validation failure"
+  ],
+  "archive_audit": {
+    "scope": "527 saved PDF asset extraction records; not nationwide official list and not proof of all sources",
+    "v3_result": {
+      "agreed": 456,
+      "manual_verified_preserved": 11,
+      "discrepancy_candidates": 49,
+      "ocr_review": 11
+    },
+    "additional_verified_data_corrections": [
+      "35662",
+      "35663",
+      "35664",
+      "35779",
+      "36027",
+      "36352",
+      "36353",
+      "36356",
+      "36843",
+      "35643",
+      "35757",
+      "35957",
+      "35958",
+      "36029",
+      "36114",
+      "36346",
+      "36718",
+      "36793"
+    ],
+    "correction_commits": [
+      "484e53b1fb6f9a781c3471f475b97d7453040410",
+      "561d9b8d1945476a78d62a6301edff5b000f4d15"
+    ],
+    "site_address_matches_observed": [
+      "35662",
+      "35663",
+      "35664",
+      "35779",
+      "36027",
+      "36352",
+      "36353",
+      "35643",
+      "35757",
+      "35957",
+      "35958",
+      "36029",
+      "36114",
+      "36346"
+    ],
+    "site_incomplete": [
+      "36356",
+      "36843",
+      "36718",
+      "36793"
+    ],
+    "site_subtype_incomplete": true,
+    "parser_v4": {
+      "commit": "f011e06562376128f6d949eaca80599dd7ee26a4",
+      "local_regression_checks": 7,
+      "workflow_run": 52074025867,
+      "workflow_status_at_observation": "in_progress"
+    }
+  },
+  "complete": false,
+  "notes": "No blanket reclassification or deletion; do not count prior corrections as new. Site matching is not evidence of time of first live update."
+}
