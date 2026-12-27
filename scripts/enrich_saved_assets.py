@@ -1,7 +1,7 @@
 """Recover asset labels from archived public PDFs only. Never fetch court lists or replace known metadata."""
 import concurrent.futures, datetime, json, re, subprocess, tempfile, hashlib, os
 os.environ.setdefault("OMP_THREAD_LIMIT","1")
-PARSER_VERSION=2
+PARSER_VERSION=3
 from pathlib import Path
 
 ROOT=Path('data/notice-pdfs')
@@ -9,9 +9,9 @@ REPORT=Path('data/asset-details.json')
 KST=datetime.timezone(datetime.timedelta(hours=9))
 PROVINCE=r'(?:전남광주통합특별시|서울(?:특별시|시)?|부산(?:광역시)?|대구(?:광역시)?|인천(?:광역시|시)?|광주(?:광역시)?|대전(?:광역시)?|울산(?:광역시)?|세종(?:특별자치시)?|경기(?:도)?|강원(?:특별자치도|도)?|충북|충남|전북|전남|경북|경남|충청북도|충청남도|전라북도|전라남도|전북특별자치도|경상북도|경상남도|제주(?:특별자치도|도)?)'
 # A full province and place name plus a real street or parcel number are required.
-ADDRESS=re.compile(r'(?<![가-힣])('+PROVINCE+r'\s+(?:[가-힣0-9.·-]+\s+){0,6}?[가-힣0-9.·-]+[동리읍면로길가]\s*(?:산\s*)?\d{1,5}(?:-\d{1,5})?(?:\s+제?\s*\d{1,5}(?:동|층|호)) {0,0})(?![\d,])'.replace(' {0,0}','{0,3}'))
+ADDRESS=re.compile(r'(?<![가-힣])('+PROVINCE+r'\s+(?:[가-힣0-9.·-]+\s+){0,6}?[가-힣0-9.·-]+[동리읍면로길가]\s*(?:산\s*)?\d{1,5}(?:-\d{1,5})?(?:\s+제?\s*\d{1,5}(?:동|층|호)) {0,0})(?!\d|,\d{3}(?:\D|$)|\s*(?:번)?[길로])'.replace(' {0,0}','{0,3}'))
 HEAD=re.compile(r'^\s*(?:제\s*)?[1-3]\s*[.)．]\s*(?:본건\s*)?(?:(?:매각|공매|환가|처분)\s*(?:대상|부동산)|대상\s*자산)[^\n]{0,100}',re.M)
-STOP=re.compile(r'^\s*(?:제\s*)?[2-9]\s*[.)．]\s*(?:입찰|매각\s*(?:방법|조건|가격|대금)|공매\s*(?:방법|조건|가격)|공고|개요|최저|계약|유의|환가|대금|일정)[^\n]+|^\s*(?:[가-하]\.\s*)?(?:입찰장소|입찰\s*방법|파산관재인\s*사무실|매각\s*방법|공매\s*일시)\s*[:：]?',re.M)
+STOP=re.compile(r'^\s*(?:제\s*)?[2-9]\s*[.)．]\s*(?:입찰|매각\s*(?:방법|조건|가격|대금|기관|주체|방식|절차|장소)|공매\s*(?:방법|조건|가격)|공고|개요|최저|계약|유의|환가|대금|일정)[^\n]*|^\s*(?:[가-하]\.\s*)?(?:입찰\s*장소|입찰\s*방법|파산관재인\s*사무실|매각\s*방법|공매\s*일시|인적\s*사항|접수\s*장소|우편\s*접수)\s*[:：]?',re.M)
 
 def clean(s): return re.sub(r'\s+',' ',s).strip(' \t:：,;')
 
@@ -28,6 +28,8 @@ def section(text):
     return s[:stop.start()] if stop else '\n'.join(s.splitlines()[:60])
 
 def addr_list(s):
+    # Join a split road name (e.g. 평화로 568번길), not the building number.
+    s=re.sub(r'([로길])\s+(\d+\s*(?:번)?[길로])',lambda m:m[1]+re.sub(r'\s+','',m[2]),s)
     hits=[]; alternatives=[]
     lines=s.splitlines()
     expanded=list(lines)
@@ -37,6 +39,16 @@ def addr_list(s):
             if len(fragment)<7 or re.search(r'소재|채무자|소유|관재인',fragment):continue
             # Only join fragments from the same aligned table column. Never join money columns.
             pos=m.start()
+            # Some tables put the parcel number on its own line below the address.
+            # Only accept an isolated parcel (not a price, date, or another column).
+            parcel=None
+            for next_line in lines[i+1:i+4]:
+                if re.search(PROVINCE+r'\s',next_line):break
+                candidate=re.fullmatch(r'(\s*)((?:산\s*)?\d{1,5}-\d{1,5})\s*',next_line)
+                if candidate and abs(len(candidate[1])-pos)<=5:
+                    parcel=candidate;break
+            if parcel and re.search(r'[동리읍면가]$',fragment):
+                expanded.append(fragment+' '+parcel[2]);continue
             for nxt in lines[i+1:i+4]:
                 if not nxt.strip():continue
                 col=next((v for v in re.finditer(r'\S(?:[^\n]*?\S)?(?=\s{2,}|$)',nxt) if abs(v.start()-pos)<=2),None)
@@ -51,7 +63,8 @@ def addr_list(s):
                     expanded.append(fragment+' '+c[1])
                 break
     for line in expanded:
-        if re.search(r'입찰장소|관재인|법무법인|변호사|채무자\s*주소|본점\s*주소|연락처|사무실|우편접수',line):continue
+        if re.search(r'입찰\s*장소|관재인|법무법인|변호사|채무자\s*주소|본점\s*주소|연락처|사무실|우편\s*접수',line):continue
+        if re.match(r'^\s*(?:[가-하0-9]+[.)]\s*)?(?:장소|접수처|연락처)\s*[:：]',line):continue
         # Alternate road address is not another lot.
         road_alt=bool(re.search(r'도로명\s*주소',line))
         for m in ADDRESS.finditer(line):
@@ -177,6 +190,77 @@ def one(r):
     except Exception as e:
         return id,{},'extract_'+type(e).__name__,None
 
+def audit_existing_records(records, feed, previous):
+    """Review EVERY saved extraction against its archived PDF without overwriting it.
+    Results flag disagreements for human review; OCR-only results are not called verified.
+    Reuse an unchanged completed audit to avoid needless repeated reads.
+    """
+    sources={str(r['id']):r.get('tags','') for r in feed.get('records',[])}
+    for r in feed.get('report',{}).get('court',{}).get('records',[]):
+        key=str(r['id'])
+        if r.get('asset')=='부동산':
+            sources[key]='부동산'
+        else:
+            sources.setdefault(key,r.get('asset',''))
+    def fields(r):return {k:r[k] for k in ('addresses','itemName') if k in r}
+    eligible=[(key,record,sources.get(key,'')) for key,record in records.items()]
+    fingerprint=hashlib.sha256(json.dumps([(k,fields(v),v.get('source'),v.get('pdf_sha256'),tag)
+        for k,v,tag in sorted(eligible)],ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+    if previous.get('parser_version')==PARSER_VERSION and previous.get('fingerprint')==fingerprint:
+        return previous
+    def check(entry):
+        key,record,tag=entry
+        path=ROOT/(key+'.pdf')
+        try:
+            raw=path.read_bytes()
+            if not raw.startswith(b'%PDF-') or len(raw)>24_000_000:
+                return key,'invalid_pdf',{}
+            if hashlib.sha256(raw).hexdigest()!=record.get('pdf_sha256'):
+                return key,'pdf_hash_mismatch',{}
+            if record.get('source')=='manual_pdf_verified':
+                return key,'manual_evidence_preserved',{}
+            if record.get('source')=='ocr_agreement':
+                return key,'ocr_manual_review_required',{}
+            if not tag:
+                return key,'classification_review_required',{}
+            text=run(['pdftotext','-f','1','-l','6','-layout',str(path),'-'],8)
+            parsed=parse(text,tag)
+            if parsed==fields(record):
+                return key,'parser_agreement',{}
+            return key,'address_or_item_review_required',{'stored':fields(record),'candidate':parsed}
+        except FileNotFoundError:return key,'archive_missing',{}
+        except Exception as e:return key,'audit_'+type(e).__name__,{}
+    counts={}; pending={}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for key,status,extra in ex.map(check,eligible):
+            counts[status]=counts.get(status,0)+1
+            if status not in ('parser_agreement','manual_evidence_preserved'):
+                pending[key]={'status':status,**extra}
+    return {'parser_version':PARSER_VERSION,'fingerprint':fingerprint,
+            'checked_at':datetime.datetime.now(KST).isoformat(),
+            'scope':'All existing saved asset extraction records; PDF hash and text-parser comparison. Not official nationwide or live-site verification.',
+            'total':len(eligible),'counts':counts,'pending':pending,
+            'source_notice_count':len(sources),'source_notices_without_asset_extraction':len(set(sources)-set(records)),
+            'mutated_existing_records':0}
+
+def self_test():
+    office="""1. 매각대상 부동산
+ 경기 광주시 도척면 궁평리 871-13 임야
+2. 매각 기관
+ 나. 인적사항
+ 1) 주소 : 서울 서초구 반포대로24길 96, 202호
+4. 입찰 장소
+ 서울 서초구 반포대로24길 96
+"""
+    assert parse(office,'부동산')=={'addresses':['경기 광주시 도척면 궁평리 871-13']}
+    road='1. 매각 대상 부동산\n 경기도 의정부시 평화로 568번길 33, 3층 303호\n2. 매각 방법\n 경기도 남양주시 다산중앙로82번안길 156'
+    assert parse(road,'부동산')=={'addresses':['경기도 의정부시 평화로568번길 33']}
+    table='1. 매각대상 부동산\n      서울 강서구 화곡동\n 1                  블루힐     202호    302,000,000\n         789-36\n      서울 금천구 독산동\n 2                 미림에이클래스    1005호   310,000,000\n          336-8\n2. 매각 조건'
+    assert parse(table,'부동산')=={'addresses':['서울 강서구 화곡동 789-36','서울 금천구 독산동 336-8']}
+    assert parse('1. 매각 대상 자산\n차명: 투싼\n2. 매각 방법','차량/중장비')=={'itemName':'투싼'}
+    assert parse('1. 매각대상 부동산\n주소 미확인\n2. 매각 기관\n 서울 서초구 반포대로24길 96','부동산')=={}
+    print('5 asset parser regression checks passed')
+
 def main():
     feed=json.loads(Path('data/feed.json').read_text());old=json.loads(REPORT.read_text()) if REPORT.exists() else {}
     records=old.get('records',{}); attempts=old.get('attempts',{})
@@ -202,6 +286,14 @@ def main():
             attempts[id]={'at':stamp,'status':status,'pdf_sha256':digest,'parser_version':PARSER_VERSION}
             if result:records.setdefault(id,result);n+=1
             print(id,status,flush=True)
-    REPORT.write_text(json.dumps({'schema':1,'checked_at':datetime.datetime.now(KST).isoformat(),'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
+    # Retain any existing report fields and manual PDF-reviewed records.
+    audit=audit_existing_records(records,feed,old.get('address_item_audit',{}))
+    report={**old,'schema':1,'checked_at':datetime.datetime.now(KST).isoformat(),'records':records,'attempts':attempts,'address_item_audit':audit}
+    REPORT.write_text(json.dumps(report,ensure_ascii=False,separators=(',',':'))+'\n')
+    print('existing extraction audit',audit['total'],audit['counts'],flush=True)
     print('attempted',len(selected),'new asset fields',n,'total',len(records),flush=True)
-if __name__=='__main__':main()
+if __name__=='__main__':
+    import sys
+    if '--self-test' in sys.argv:self_test()
+    else:main()
+
