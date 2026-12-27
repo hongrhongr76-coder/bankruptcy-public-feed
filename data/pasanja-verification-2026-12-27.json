@@ -1626,7 +1626,7 @@
     "site_archive_label_count": 468,
     "site_uncompared_label_count": 5,
     "latest_reflection_retry": {
-      "checked_at_kst": "2026-12-27T05:08:09.000+09:00",
+      "checked_at_kst": "2026-12-27T09:03:00.000+09:00",
       "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "displayed_total": 1724,
       "displayed_last_court_success": "2026-12-22 02:59",
@@ -1638,41 +1638,19 @@
       "displayed_pasanja_pages": 64,
       "expected_pasanja_count": 1321,
       "expected_pasanja_pages": 67,
-      "classification_samples": {
-        "old_archive_label_no_longer_visible": [
-          36854,
-          36853,
-          36852,
-          36851,
-          36850,
-          36849,
-          36848
-        ],
-        "uncompared_label_still_visible": [
-          36837,
-          36835,
-          36833,
-          36830
-        ],
-        "official_current_classification_still_not_verified": [
-          36854,
-          36853,
-          36852,
-          36851,
-          36850,
-          36849,
-          36848,
-          36837,
-          36835,
-          36833,
-          36830
-        ]
+      "site_extract_status": {
+        "extracted": 503,
+        "applied_to_current_list": 234,
+        "displayed_at_kst": "2026-12-27T07:25:47+09:00",
+        "previous_observation_extracted": 490,
+        "previous_observation_applied": 230,
+        "delta_extracted": 13,
+        "delta_applied": 4,
+        "scope": "displayed enrichment counters; individual changed IDs not independently reconciled"
       },
-      "feed_metadata_commit": "abf9303a828e16db3842193841195588d2c490d4",
       "feed_blob_sha": "db89fb406f76cfa63d91a3cac9a857de474566cf",
-      "feed_records_preserved": true,
-      "site_source_checkout_attempt": "fresh authorized Sites credential; official helper failed SSL self-signed certificate in certificate chain; no bypass or deployment",
-      "site_metadata_reflected": "partial; court attempt date/count displayed but cached status and Pasanja previous public list count remain",
+      "site_source_checkout_attempt": "Fresh authorized official Sites source helper failed SSL self-signed certificate in certificate chain; no bypass or deploy",
+      "site_metadata_reflected": "partial; site displays cached records, court and Pasanja complete site reconciliation still not established; classification discrepancy from earlier proof not resolved",
       "complete": false
     },
     "reflection_attempt_history": [
@@ -1697,9 +1675,59 @@
         "site_source_checkout_attempt": "official Sites source access helper failed TLS: self-signed certificate in certificate chain; no bypass or deploy",
         "site_metadata_reflected": false,
         "complete": false
+      },
+      {
+        "checked_at_kst": "2026-12-27T05:08:09.000+09:00",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+        "displayed_total": 1724,
+        "displayed_last_court_success": "2026-12-22 02:59",
+        "displayed_last_pasanja_success": "2026-12-22 08:38",
+        "displayed_latest_court_attempt": "2026-12-27 03:01 · 46페이지 457건/457건 · 전수 미완료 (보관 기록)",
+        "court_report_attempt_metadata_visible": true,
+        "displayed_independent_collection": "2026-12-27 03:06:43",
+        "displayed_pasanja_count": 1274,
+        "displayed_pasanja_pages": 64,
+        "expected_pasanja_count": 1321,
+        "expected_pasanja_pages": 67,
+        "classification_samples": {
+          "old_archive_label_no_longer_visible": [
+            36854,
+            36853,
+            36852,
+            36851,
+            36850,
+            36849,
+            36848
+          ],
+          "uncompared_label_still_visible": [
+            36837,
+            36835,
+            36833,
+            36830
+          ],
+          "official_current_classification_still_not_verified": [
+            36854,
+            36853,
+            36852,
+            36851,
+            36850,
+            36849,
+            36848,
+            36837,
+            36835,
+            36833,
+            36830
+          ]
+        },
+        "feed_metadata_commit": "abf9303a828e16db3842193841195588d2c490d4",
+        "feed_blob_sha": "db89fb406f76cfa63d91a3cac9a857de474566cf",
+        "feed_records_preserved": true,
+        "site_source_checkout_attempt": "fresh authorized Sites credential; official helper failed SSL self-signed certificate in certificate chain; no bypass or deployment",
+        "site_metadata_reflected": "partial; court attempt date/count displayed but cached status and Pasanja previous public list count remain",
+        "complete": false
       }
     ],
-    "latest_site_reflection_attempt_at_kst": "2026-12-27T05:08:09.000+09:00"
+    "latest_site_reflection_attempt_at_kst": "2026-12-27T09:03:00.000+09:00"
   },
   "latest_site_reflection_attempt_at_kst": "2026-12-27T04:12:48+09:00"
 }
