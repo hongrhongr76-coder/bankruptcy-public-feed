@@ -6,11 +6,12 @@
   "site_reconciliation": false,
   "state": "official API recovered partially (10/42 segments); public listing and one-month opening index complete within stated scope; verified cancellation corrected and visible; total source verification incomplete",
   "workflow": {
-    "run_id": 52001583409,
-    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/52001583409",
-    "requested_at_kst": "2026-12-27T05:06:00+09:00",
-    "observed_status": "queued",
-    "observed_at_kst": "2026-12-27T05:08:09.000+09:00",
+    "run_id": 52028687482,
+    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/52028687482",
+    "requested_at_kst": "2026-12-27T09:02:00+09:00",
+    "observed_status": "in_progress",
+    "job_id": 160869625291,
+    "observed_at_kst": "2026-12-27T09:03:00.000+09:00",
     "started_after_previous_completed": true
   },
   "previous_data": {
@@ -102,9 +103,13 @@
     "site_unique": 1724,
     "standalone_count": 400,
     "latest_reflection_retry": {
-      "checked_at_kst": "2026-12-27T05:08:09.000+09:00",
+      "checked_at_kst": "2026-12-27T09:03:00.000+09:00",
       "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
       "displayed_total": 1724,
+      "displayed_onbid_api": "2026-12-27 05:06",
+      "displayed_onbid_public": "2026-12-27 04:11",
+      "coverage_verified_ranges": 10,
+      "coverage_total_ranges": 42,
       "scheduled_notices": 250,
       "under_50000000": 194,
       "vehicle_916447": {
@@ -118,14 +123,22 @@
         "preview_link_visible": true
       },
       "notice_916677": {
-        "all_six_rounds_cancelled_in_both_tables": true,
         "official_cancelled_label_visible": true,
-        "future_price_missing": true,
-        "display_header_inconsistent": "3회 예정 2026-12-28 09:00 despite every round cancelled",
+        "display_header_inconsistent": "3회 예정 2026-12-28 09:00 despite all six stored rounds cancelled",
         "needs_ui_fix": true
       },
-      "complete": false,
-      "site_source_checkout_attempt": "fresh authorized Sites credential; official helper failed SSL self-signed certificate in certificate chain; no bypass or deployment"
+      "site_extract_status": {
+        "extracted": 503,
+        "applied_to_current_list": 234,
+        "displayed_at_kst": "2026-12-27T07:25:47+09:00",
+        "previous_observation_extracted": 490,
+        "previous_observation_applied": 230,
+        "delta_extracted": 13,
+        "delta_applied": 4,
+        "scope": "displayed enrichment counters; individual changed IDs not independently reconciled"
+      },
+      "site_source_checkout_attempt": "Fresh authorized official Sites source helper failed SSL self-signed certificate in certificate chain; no bypass or deploy",
+      "complete": false
     },
     "reflection_attempt_history": [
       {
@@ -162,6 +175,32 @@
         },
         "complete": false,
         "reason": "공개 목록·개찰 목록 범위 번호 검증, 916677 취소 정정 반영 확인. API 42구간 중 32 미완료, 상세/개별 낙찰 결과 전수 미완료."
+      },
+      {
+        "checked_at_kst": "2026-12-27T05:08:09.000+09:00",
+        "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+        "displayed_total": 1724,
+        "scheduled_notices": 250,
+        "under_50000000": 194,
+        "vehicle_916447": {
+          "names": [
+            "싼타페 (2013년식)",
+            "그랜저 (2020년식)",
+            "투싼 (2021년식)"
+          ],
+          "individual_memos_visible": true,
+          "map_links_hidden": true,
+          "preview_link_visible": true
+        },
+        "notice_916677": {
+          "all_six_rounds_cancelled_in_both_tables": true,
+          "official_cancelled_label_visible": true,
+          "future_price_missing": true,
+          "display_header_inconsistent": "3회 예정 2026-12-28 09:00 despite every round cancelled",
+          "needs_ui_fix": true
+        },
+        "complete": false,
+        "site_source_checkout_attempt": "fresh authorized Sites credential; official helper failed SSL self-signed certificate in certificate chain; no bypass or deployment"
       }
     ]
   },
@@ -170,26 +209,33 @@
     "Public results opening range 2026-11-27–2026-12-27, public notice search 2026-12-27–2027-12-26: scope-only success."
   ],
   "workflow_previous_attempt": {
-    "run_id": 51987898719,
-    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/51987898719",
-    "requested_at_kst": "2026-12-27T03:12:20.000+09:00",
+    "run_id": 52001583409,
+    "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/52001583409",
+    "requested_at_kst": "2026-12-27T05:06:00+09:00",
     "observed_status": "completed",
-    "job_id": 160739129211,
+    "observed_at_kst": "2026-12-27T05:08:09.000+09:00",
+    "started_after_previous_completed": true,
+    "job_id": 160782854321,
     "conclusion": "success",
-    "completed_at_kst": "2026-12-27T03:32:09+09:00",
+    "completed_at_kst": "2026-12-27T05:25:10+09:00",
     "coverage_verified_ranges": 10,
     "coverage_failed_ranges": 3,
     "coverage_unattempted_ranges": 29,
     "api_verified_rounds": 1369,
     "preserved_rounds": 1761,
     "details": {
-      "verified": 276,
-      "failed": 74,
+      "verified": 280,
+      "failed": 70,
       "unattempted": 45,
-      "matched_rounds": 1249
-    }
+      "matched_rounds": 1285,
+      "change_vs_previous": {
+        "verified": 4,
+        "matched_rounds": 36
+      }
+    },
+    "data_sha": "325f1e9469dc17bf45b7abb2ae074d14070ed870"
   },
-  "latest_attempt_at_kst": "2026-12-27T05:08:09.000+09:00",
+  "latest_attempt_at_kst": "2026-12-27T09:03:00.000+09:00",
   "workflow_previous_attempt_history": [
     {
       "run_id": 51979805138,
@@ -225,6 +271,33 @@
         "unattempted": 45,
         "matched_rounds": 1249
       }
+    },
+    {
+      "run_id": 52001583409,
+      "url": "https://github.com/hongrhongr76-coder/bankruptcy-public-feed/actions/runs/52001583409",
+      "requested_at_kst": "2026-12-27T05:06:00+09:00",
+      "observed_status": "completed",
+      "observed_at_kst": "2026-12-27T05:08:09.000+09:00",
+      "started_after_previous_completed": true,
+      "job_id": 160782854321,
+      "conclusion": "success",
+      "completed_at_kst": "2026-12-27T05:25:10+09:00",
+      "coverage_verified_ranges": 10,
+      "coverage_failed_ranges": 3,
+      "coverage_unattempted_ranges": 29,
+      "api_verified_rounds": 1369,
+      "preserved_rounds": 1761,
+      "details": {
+        "verified": 280,
+        "failed": 70,
+        "unattempted": 45,
+        "matched_rounds": 1285,
+        "change_vs_previous": {
+          "verified": 4,
+          "matched_rounds": 36
+        }
+      },
+      "data_sha": "325f1e9469dc17bf45b7abb2ae074d14070ed870"
     }
   ],
   "public_list_complete_within_scope": true,
@@ -239,10 +312,11 @@
     "missing_award_index_bid_ids": 0
   },
   "latest_data": {
-    "sha": "4696eaa406fe02c9388a831e286bd6c96e888b2d",
+    "sha": "325f1e9469dc17bf45b7abb2ae074d14070ed870",
     "round_count": 1761,
     "notice_count": 395,
-    "corrected_rounds": 5,
-    "added_rounds": 0
+    "added_rounds": 0,
+    "corrected_rounds": 0,
+    "previously_verified_cancellations_preserved": 6
   }
 }
