@@ -45831,19 +45831,19 @@
   }
  ],
  "detail_status": {
-  "checked_at_kst": "2026-12-27T05:09:03.830301+09:00",
-  "verified": 280,
-  "failed": 70,
+  "checked_at_kst": "2026-12-27T09:05:15.616047+09:00",
+  "verified": 284,
+  "failed": 66,
   "eligible": 395,
   "public_identity_pending_rounds": 0,
   "attempted": 350,
   "not_attempted": 45,
-  "matched_rounds": 1285,
+  "matched_rounds": 1339,
   "unmatched_response_groups": 0,
   "stop_reason": null,
   "failure_counts": {
-   "RemoteDisconnected": 64,
-   "URLError": 6
+   "URLError": 9,
+   "RemoteDisconnected": 57
   }
  },
  "public_check": {
