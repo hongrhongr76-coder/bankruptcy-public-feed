@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T13:25:03+09:00",
+  "checked_at": "2026-12-27T04:31:49.765Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -9,12 +9,1373 @@
       "code": "3xyjko6",
       "kind": "lot",
       "checked_at": "2026-12-27T13:25:03+09:00"
+    },
+    "경기도 의정부시 평화로 568": {
+      "status": "verified",
+      "requested": "경기도 의정부시 평화로 568",
+      "address": "경기도 의정부시 의정부동 201-2",
+      "code": "xpfgwhp",
+      "kind": "road",
+      "checked_at": "2026-12-27T04:26:20.151Z"
+    },
+    "경상남도 양산시 중부동 54-1": {
+      "status": "verified",
+      "requested": "경상남도 양산시 중부동 54-1",
+      "address": "경상남도 양산시 중부동 54-1",
+      "code": "1fpz1wj",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:26:40.227Z"
+    },
+    "대전광역시 대덕구 신대동 482-5": {
+      "status": "verified",
+      "requested": "대전광역시 대덕구 신대동 482-5",
+      "address": "대전광역시 대덕구 신대동 482-5",
+      "code": "kt02t5j",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:40.948Z"
+    },
+    "대전광역시 대덕구 신대동 482-6": {
+      "status": "verified",
+      "requested": "대전광역시 대덕구 신대동 482-6",
+      "address": "대전광역시 대덕구 신대동 482-6",
+      "code": "3fdnljv",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:42.395Z"
+    },
+    "대전광역시 대덕구 신대동 482-12": {
+      "status": "verified",
+      "requested": "대전광역시 대덕구 신대동 482-12",
+      "address": "대전광역시 대덕구 신대동 482-12",
+      "code": "mib5fel",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:43.842Z"
+    },
+    "대전광역시 대덕구 신대동 482-13": {
+      "status": "verified",
+      "requested": "대전광역시 대덕구 신대동 482-13",
+      "address": "대전광역시 대덕구 신대동 482-13",
+      "code": "3afdb9q",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:45.284Z"
+    },
+    "대전광역시 대덕구 신대동 482-14": {
+      "status": "verified",
+      "requested": "대전광역시 대덕구 신대동 482-14",
+      "address": "대전광역시 대덕구 신대동 482-14",
+      "code": "5tt0wwo",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:46.731Z"
+    },
+    "울산광역시 북구 어물동 436": {
+      "status": "verified",
+      "requested": "울산광역시 북구 어물동 436",
+      "address": "울산광역시 북구 어물동 436",
+      "code": "zf0jho2",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:52.150Z"
+    },
+    "부산광역시 북구 구포동 178-2": {
+      "status": "verified",
+      "requested": "부산광역시 북구 구포동 178-2",
+      "address": "부산광역시 북구 구포동 178-2",
+      "code": "zckpxge",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:27:57.585Z"
+    },
+    "경상남도 김해시 내덕동 216-6": {
+      "status": "verified",
+      "requested": "경상남도 김해시 내덕동 216-6",
+      "address": "경상남도 김해시 내덕동 216-6",
+      "code": "lxntcm1",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:28:35.211Z"
+    },
+    "충청북도 충주시 직동 637-20": {
+      "status": "verified",
+      "requested": "충청북도 충주시 직동 637-20",
+      "address": "충청북도 충주시 직동 637-20",
+      "code": "y6kfjl2",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:28:41.031Z"
+    },
+    "충청북도 충주시 직동 637-32": {
+      "status": "verified",
+      "requested": "충청북도 충주시 직동 637-32",
+      "address": "충청북도 충주시 직동 637-32",
+      "code": "mqwtjnq",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:28:42.484Z"
+    },
+    "경상북도 문경시 점촌동 471-93": {
+      "status": "verified",
+      "requested": "경상북도 문경시 점촌동 471-93",
+      "address": "경상북도 문경시 점촌동 471-93",
+      "code": "e724txa",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:29:16.407Z"
+    },
+    "경상북도 문경시 점촌동 471-94": {
+      "status": "verified",
+      "requested": "경상북도 문경시 점촌동 471-94",
+      "address": "경상북도 문경시 점촌동 471-94",
+      "code": "d6ggyuy",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:29:17.854Z"
+    },
+    "경상북도 문경시 점촌동 471-128": {
+      "status": "verified",
+      "requested": "경상북도 문경시 점촌동 471-128",
+      "address": "경상북도 문경시 점촌동 471-128",
+      "code": "j0cphcc",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:29:19.296Z"
+    },
+    "전남광주통합특별시 여수시 묘도동 403-22": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 여수시 묘도동 403-22",
+      "address": "전남광주통합특별시 여수시 묘도동 403-22",
+      "code": "42215n4",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:29:25.093Z"
+    },
+    "인천광역시 서구 석남동 560-11": {
+      "status": "verified",
+      "requested": "인천광역시 서구 석남동 560-11",
+      "address": "인천광역시 서구 석남동 560-11",
+      "code": "auk26tm",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:29:31.958Z"
+    },
+    "경상남도 진주시 상대동 733-16": {
+      "status": "verified",
+      "requested": "경상남도 진주시 상대동 733-16",
+      "address": "경상남도 진주시 상대동 733-16",
+      "code": "ec6g5je",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:30:33.217Z"
+    },
+    "전남광주통합특별시 서구 서창동 434-4": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 서구 서창동 434-4",
+      "address": "전남광주통합특별시 서구 서창동 434-4",
+      "code": "uh0bm9v",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:30:43.523Z"
+    },
+    "부산광역시 금정구 남산동 115-32": {
+      "status": "verified",
+      "requested": "부산광역시 금정구 남산동 115-32",
+      "address": "부산광역시 금정구 남산동 115-32",
+      "code": "zqeeljk",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:31:07.029Z"
+    },
+    "부산광역시 영도구 신선동2가 131-200": {
+      "status": "verified",
+      "requested": "부산광역시 영도구 신선동2가 131-200",
+      "address": "부산광역시 영도구 신선동2가 131-200",
+      "code": "r9fdxo7",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:31:09.918Z"
+    },
+    "부산광역시 영도구 청학동 236-2": {
+      "status": "verified",
+      "requested": "부산광역시 영도구 청학동 236-2",
+      "address": "부산광역시 영도구 청학동 236-2",
+      "code": "p9cr0p0",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:31:12.815Z"
+    },
+    "경상남도 통영시 당동 315-3": {
+      "status": "verified",
+      "requested": "경상남도 통영시 당동 315-3",
+      "address": "경상남도 통영시 당동 315-3",
+      "code": "8ekkhbl",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:31:41.372Z"
+    },
+    "부산광역시 부산진구 당감동 818-81": {
+      "status": "verified",
+      "requested": "부산광역시 부산진구 당감동 818-81",
+      "address": "부산광역시 부산진구 당감동 818-81",
+      "code": "s2rwyng",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:31:44.276Z"
+    },
+    "부산광역시 부산진구 당감동 98-1": {
+      "status": "verified",
+      "requested": "부산광역시 부산진구 당감동 98-1",
+      "address": "부산광역시 부산진구 당감동 98-1",
+      "code": "cx6zxhy",
+      "kind": "lot",
+      "checked_at": "2026-12-27T04:31:45.722Z"
     }
   },
-  "attempts": {},
+  "attempts": {
+    "경상남도 창녕군 창녕읍 옥천리 산142": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:03.823Z"
+    },
+    "경상남도 창녕군 창녕읍 옥천리 산148": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:04.904Z"
+    },
+    "전남광주통합특별시 영암군 시종면 구산리 65": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:06.354Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 69": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:07.434Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 445": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:08.894Z"
+    },
+    "전남광주통합특별시 영암군 시종면 치리길 43-7": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:11.629Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 446-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:12.706Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 464": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:14.169Z"
+    },
+    "강원특별자치도 춘천시 동산면 군자리 산198": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:15.248Z"
+    },
+    "강원특별자치도 춘천시 서면 서상리 산111-9": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:16.326Z"
+    },
+    "경상북도 울진군 후포면 삼율리 894-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:17.804Z"
+    },
+    "제주특별자치도 제주시 구좌읍 하도리 1668-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:21.595Z"
+    },
+    "제주특별자치도 제주시 구좌읍 하도리 1668-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:23.046Z"
+    },
+    "경상남도 양산시 동면 사송리 1242": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:24.501Z"
+    },
+    "충청남도 금산군 부리면 선원리 산36": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:25.580Z"
+    },
+    "충청남도 금산군 금산읍 중도리 180-37": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:27.031Z"
+    },
+    "충청남도 금산군 금성면 양전리 산34": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:28.110Z"
+    },
+    "충청남도 금산군 부리면 선원리 산67": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:29.188Z"
+    },
+    "충청남도 금산군 부리면 수통리 산38": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:30.267Z"
+    },
+    "충청남도 금산군 군북면 호티리 710-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:31.714Z"
+    },
+    "충청남도 금산군 남이면 매곡리 산37": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:32.793Z"
+    },
+    "서울특별시 서초구 반포대로 24": {
+      "status": "road_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:34.455Z"
+    },
+    "충청남도 예산군 예산읍 간양리 산85": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:35.533Z"
+    },
+    "충청북도 충주시 앙성면 조천리 산2-4": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:36.612Z"
+    },
+    "충청북도 충주시 앙성면 조천리 산2-8": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:37.689Z"
+    },
+    "경기도 화성시 만세구 송산면 마산리 산74-10": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:38.769Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2177": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:41.685Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2178": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:43.156Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2180-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:44.606Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2180-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:46.054Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2191": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:47.132Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2182-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:48.590Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2190": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:50.046Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2190-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:51.491Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2193-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:52.947Z"
+    },
+    "강원특별자치도 횡성군 강림면 강림리 2193-4": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:54.400Z"
+    },
+    "경기도 파주시 조리읍 장곡리 109-140": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:55.846Z"
+    },
+    "경기도 고양시 덕양구 대자동 산171-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:26:56.925Z"
+    },
+    "경상북도 문경시 영순면 율곡리 178": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:58.374Z"
+    },
+    "경상북도 문경시 영순면 율곡리 387": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:26:59.823Z"
+    },
+    "경상북도 성주군 초전면 월곡리 222": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:01.281Z"
+    },
+    "전라남도 순천시 황전면 비촌리 629-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:02.729Z"
+    },
+    "전남광주통합특별시 구례군 구례읍 계산리 515-6": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:04.175Z"
+    },
+    "전남광주통합특별시 구례군 구례읍 계산리 1046-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:05.623Z"
+    },
+    "전북특별자치도 남원시 송동면 장국리 31": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:07.073Z"
+    },
+    "전남광주통합특별시 담양군 용면 추성리 665-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:08.523Z"
+    },
+    "전남광주통합특별시 담양군 용면 추성리 665-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:09.972Z"
+    },
+    "경상남도 거제시 연초면 다공리 산114-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:27:11.052Z"
+    },
+    "경상남도 거제시 연초면 다공리 676": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:12.501Z"
+    },
+    "경상남도 사천시 이흘동 41": {
+      "status": "address_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:14.056Z"
+    },
+    "경상남도 사천시 이흘동 42-1": {
+      "status": "address_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:14.969Z"
+    },
+    "경상남도 사천시 이흘동 산11-4": {
+      "status": "address_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:15.882Z"
+    },
+    "경상북도 문경시 농암면 사현리 산77": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:27:16.959Z"
+    },
+    "경상북도 문경시 농암면 사현리 산119": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:27:18.036Z"
+    },
+    "경상북도 상주시 은척면 두곡리 403": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:19.485Z"
+    },
+    "경상북도 상주시 은척면 두곡리 566": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:20.937Z"
+    },
+    "경상북도 상주시 은척면 두곡리 567": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:22.383Z"
+    },
+    "경상북도 상주시 은척면 두곡리 602": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:23.830Z"
+    },
+    "경상북도 문경시 농암면 사현리 262-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:25.277Z"
+    },
+    "경상북도 문경시 농암면 사현리 262-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:26.725Z"
+    },
+    "경상북도 문경시 농암면 사현리 271": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:28.228Z"
+    },
+    "경상북도 문경시 농암면 사현리 437": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:29.737Z"
+    },
+    "경상북도 문경시 농암면 사현리 503": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:31.183Z"
+    },
+    "경상북도 문경시 농암면 사현리 503-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:32.637Z"
+    },
+    "전북특별자치도 부안군 부안읍 서외리 534-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:34.084Z"
+    },
+    "전라남도 여수시 화양면 이목리 산140-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:27:35.160Z"
+    },
+    "충청남도 부여군 석성면 현내리 1-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:36.603Z"
+    },
+    "경기도 여주시 가남읍 삼군리 399-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:38.051Z"
+    },
+    "경기도 여주시 가남읍 본두리 413-72": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:39.504Z"
+    },
+    "경상남도 사천시 곤양면 대진리 산127-10": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:27:47.807Z"
+    },
+    "경상남도 사천시 곤양면 대진리 723-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:49.254Z"
+    },
+    "경상남도 의령군 의령읍 무전리 495-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:50.699Z"
+    },
+    "울산광역시 북구 어물동 산339": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:27:53.227Z"
+    },
+    "경상남도 고성군 동해면 장좌리 1324": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:54.670Z"
+    },
+    "경상남도 고성군 동해면 장좌리 1211": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:56.139Z"
+    },
+    "경상남도 합천군 가야면 대전리 1032": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:27:59.035Z"
+    },
+    "전북특별자치도 남원시 보절면 도룡리 산3": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:00.113Z"
+    },
+    "전북특별자치도 남원시 보절면 도룡리 산4": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:01.191Z"
+    },
+    "충청남도 서산시 지곡면 환성리 산196-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:02.268Z"
+    },
+    "경기도 김포시 대곶면 대명리 487-21": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:03.714Z"
+    },
+    "광주광역시 남구 용대로 128": {
+      "status": "road_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:05.260Z"
+    },
+    "전남광주통합특별시 해남군 문내면 학동리 552": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:06.336Z"
+    },
+    "전남광주통합특별시 신안군 압해읍 가란리 142": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:07.787Z"
+    },
+    "경상남도 고성군 거류면 가려리 1171-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:09.232Z"
+    },
+    "경상남도 고성군 거류면 가려리 1201-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:10.696Z"
+    },
+    "전북특별자치도 익산시 낭산면 석천리 229-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:12.144Z"
+    },
+    "전북특별자치도 익산시 낭산면 석천리 229-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:13.586Z"
+    },
+    "전북특별자치도 익산시 낭산면 석천리 231-4": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:15.031Z"
+    },
+    "경기도 화성시 만세구 팔탄면 구장리 209-4": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:16.479Z"
+    },
+    "경기도 화성시 만세구 팔탄면 지월리 445-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:17.943Z"
+    },
+    "충청남도 부여군 임천면 두곡리 39": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:19.395Z"
+    },
+    "충청남도 당진시 면천면 송학리 191-6": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:20.840Z"
+    },
+    "서울특별시 동대문구 용두동 788": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:22.288Z"
+    },
+    "전북특별자치도 완주군 삼례읍 후정리 721": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:23.751Z"
+    },
+    "경기도 과천시 갈현동 산126-3": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:25.383Z"
+    },
+    "충청남도 서산시 지곡면 대요리 93-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:26.845Z"
+    },
+    "경기도 화성시 만세구 팔탄면 덕천리 산128-23": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:27.921Z"
+    },
+    "경기도 여주시 대신면 당남리 155-12": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:29.378Z"
+    },
+    "전라남도 영암군 금정면 청용리 217": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:30.830Z"
+    },
+    "전라남도 영암군 금정면 청용리 236": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:32.318Z"
+    },
+    "전라남도 영암군 금정면 청용리 490": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:33.763Z"
+    },
+    "충청북도 옥천군 군북면 자모리 23-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:36.655Z"
+    },
+    "충청북도 옥천군 안남면 종미리 584-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:38.129Z"
+    },
+    "경상남도 통영시 사량면 돈지리 243": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:39.573Z"
+    },
+    "경상북도 경주시 양남면 신대리 23-14": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:43.926Z"
+    },
+    "경상북도 상주시 화남면 평온리 189-4": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:45.402Z"
+    },
+    "전남광주통합특별시 광양시 광양읍 사곡리 산25-3": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:46.477Z"
+    },
+    "전남광주통합특별시 고흥군 도화면 봉룡리 79": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:47.921Z"
+    },
+    "경기도 가평군 설악면 천안리 587-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:49.366Z"
+    },
+    "경기도 의왕시 학의동 산50-3": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:50.443Z"
+    },
+    "충청북도 청주시 상당구 남일면 은행리 439-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:51.888Z"
+    },
+    "충청북도 청주시 상당구 가덕면 인차리 21": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:53.343Z"
+    },
+    "충청북도 청주시 상당구 가덕면 인차리 22": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:54.789Z"
+    },
+    "충청북도 청주시 상당구 가덕면 인차리 산15": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:55.864Z"
+    },
+    "경기도 파주시 조리읍 대원리 311-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:57.306Z"
+    },
+    "경기도 군포시 둔대동 산31-4": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:28:58.382Z"
+    },
+    "전라남도 여수시 화정면 개도리 839": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:28:59.825Z"
+    },
+    "강원특별자치도 영월군 영월읍 덕포리 505-11": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:01.266Z"
+    },
+    "경기도 파주시 장단면 석곶리 36": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:02.708Z"
+    },
+    "경기도 파주시 장단면 석곶리 37": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:04.149Z"
+    },
+    "경기도 파주시 장단면 석곶리 45": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:05.593Z"
+    },
+    "경기도 파주시 장단면 석곶리 46": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:07.033Z"
+    },
+    "경기도 파주시 장단면 석곶리 50": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:08.472Z"
+    },
+    "경기도 파주시 장단면 석곶리 52": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:09.918Z"
+    },
+    "경기도 파주시 장단면 석곶리 311": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:11.362Z"
+    },
+    "경기도 파주시 장단면 석곶리 373": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:12.810Z"
+    },
+    "경기도 파주시 장단면 석곶리 산50": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:13.886Z"
+    },
+    "경상북도 상주시 공검면 오태리 산123-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:14.961Z"
+    },
+    "충청남도 태안군 남면 몽산리 103-2": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:20.763Z"
+    },
+    "충청남도 태안군 남면 몽산리 103-4": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:22.206Z"
+    },
+    "경상남도 김해시 생림면 나전리 868": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:23.650Z"
+    },
+    "경기도 이천시 장호원읍 이황리 산44-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:26.166Z"
+    },
+    "충청남도 보령시 주포면 봉당리 377-11": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:27.614Z"
+    },
+    "제주특별자치도 서귀포시 성산읍 수산리 1899": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:29.060Z"
+    },
+    "강원특별자치도 원주시 지정면 보통리 120-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:30.507Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산10-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:33.034Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산11-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:34.490Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산12-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:35.567Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산13-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:36.643Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산14-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:37.720Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산15-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:38.797Z"
+    },
+    "강원특별자치도 춘천시 북산면 대곡리 산19-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:39.875Z"
+    },
+    "강원특별자치도 춘천시 북산면 부귀리 산59-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:40.953Z"
+    },
+    "경기도 가평군 청평면 청평리 26-23": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:42.398Z"
+    },
+    "경기도 연천군 연천읍 차탄리 산112-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:43.480Z"
+    },
+    "경기도 연천군 연천읍 차탄리 산119-5": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:44.559Z"
+    },
+    "경기도 연천군 연천읍 차탄리 산119-8": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:45.636Z"
+    },
+    "경상남도 거창군 신원면 대현리 1430": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:47.082Z"
+    },
+    "경상남도 창원시 의창구 동읍 봉강리 569-4": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:48.527Z"
+    },
+    "강원특별자치도 정선군 신동읍 예미리 10-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:49.972Z"
+    },
+    "강원특별자치도 정선군 신동읍 예미리 44-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:29:51.417Z"
+    },
+    "경기도 광주시 남종면 삼성리 산53-30": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:52.495Z"
+    },
+    "경기도 포천시 영북면 운천리 산20-23": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:53.572Z"
+    },
+    "강원특별자치도 원주시 지정면 안창리 산12-22": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:54.650Z"
+    },
+    "인천광역시 서구 검암동 14-6": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:55.728Z"
+    },
+    "세종특별자치시 전의면 유천리 산102-3": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:56.804Z"
+    },
+    "경기도 시흥시 금이동 산84": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:57.879Z"
+    },
+    "경기도 화성시 만세구 장안면 장안리 산205-5": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:29:58.959Z"
+    },
+    "경기도 화성시 효행구 비봉면 유포리 산7-11": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:00.035Z"
+    },
+    "강원특별자치도 영월군 영월읍 흥월리 178-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:01.533Z"
+    },
+    "경기도 광주시 목동 산29-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:02.611Z"
+    },
+    "강원특별자치도 화천군 상서면 봉오리 264": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:04.057Z"
+    },
+    "충청남도 당진시 석문면 삼화리 892-24": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:05.500Z"
+    },
+    "충청남도 당진시 석문면 삼화리 892-49": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:06.965Z"
+    },
+    "충청남도 당진시 석문면 삼화리 356-30": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:08.408Z"
+    },
+    "충청남도 당진시 석문면 삼화리 356-42": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:09.854Z"
+    },
+    "경상북도 영천시 임고면 삼매리 산24-50": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:10.931Z"
+    },
+    "강원특별자치도 평창군 평창읍 노론리 15": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:12.379Z"
+    },
+    "경상남도 거제시 거제면 오수리 985": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:13.827Z"
+    },
+    "경상북도 영천시 화산면 화산리 산185": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:14.903Z"
+    },
+    "충청남도 홍성군 금마면 송강리 153": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:16.351Z"
+    },
+    "경상북도 경주시 서면 아화리 1078-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:17.858Z"
+    },
+    "충청북도 제천시 청전동 51-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:19.304Z"
+    },
+    "경기도 안성시 서운면 신촌리 27-7": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:20.758Z"
+    },
+    "충청남도 청양군 대치면 주정리 9-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:22.225Z"
+    },
+    "인천광역시 영종구 덕교동 산47-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:23.303Z"
+    },
+    "충청남도 보령시 천북면 하만리 957-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:24.752Z"
+    },
+    "서울특별시 구로구 오류동 18-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:26.282Z"
+    },
+    "경상북도 칠곡군 북삼읍 인평리 68": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:27.763Z"
+    },
+    "인천광역시 영종구 운북동 산192": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:28.841Z"
+    },
+    "경상남도 밀양시 내이동 720-10": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:30.324Z"
+    },
+    "경상북도 영덕군 강구면 삼사리 493-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:31.772Z"
+    },
+    "전남광주통합특별시 진도군 군내면 녹진리 98-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:34.663Z"
+    },
+    "경기도 가평군 상면 임초리 129-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:36.115Z"
+    },
+    "인천광역시 계양구 둑실동 산90": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:37.193Z"
+    },
+    "서울특별시 구로구 개봉동 139-143": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:39.176Z"
+    },
+    "서울특별시 마포구 동교동 185-7": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:40.638Z"
+    },
+    "서울특별시 광진구 군자동 88-37": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:42.081Z"
+    },
+    "인천광역시 부평구 십정동 350-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:44.964Z"
+    },
+    "경상남도 창원시 진해구 대죽동 15-130": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:46.412Z"
+    },
+    "경상남도 창원시 마산합포구 교원동 24-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:47.854Z"
+    },
+    "전북특별자치도 순창군 인계면 마흘리 265": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:49.302Z"
+    },
+    "경상북도 예천군 은풍면 금곡리 산87-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:50.378Z"
+    },
+    "전북특별자치도 남원시 대산면 풍촌리 382": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:51.833Z"
+    },
+    "강원특별자치도 강릉시 주문진읍 주문리 1157-16": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:53.279Z"
+    },
+    "경상북도 포항시 북구 흥해읍 곡강리 산31-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:30:54.356Z"
+    },
+    "경기도 용인시 처인구 역북동 361-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:55.816Z"
+    },
+    "경기도 용인시 처인구 역북동 336-3": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:57.268Z"
+    },
+    "경기도 용인시 처인구 역북동 365-13": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:30:58.715Z"
+    },
+    "경상북도 영덕군 지품면 율전리 95": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:00.157Z"
+    },
+    "경상남도 거창군 웅양면 신촌리 1336": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:01.605Z"
+    },
+    "경기도 포천시 영북면 자일리 377": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:03.052Z"
+    },
+    "강원특별자치도 철원군 동송읍 관우리 1197": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:04.510Z"
+    },
+    "경기도 가평군 청평면 상천리 산326-86": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:05.585Z"
+    },
+    "경상북도 청도군 청도읍 고수리 513-16": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:08.470Z"
+    },
+    "경기도 광주시 도척면 궁평리 871-13": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:11.360Z"
+    },
+    "부산광역시 북구 만덕동 963": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:14.261Z"
+    },
+    "부산광역시 북구 구포동 1203-10": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:15.708Z"
+    },
+    "경기도 시흥시 월곶동 산131-7": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:16.786Z"
+    },
+    "인천광역시 남동구 서창동 산2-1": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:17.862Z"
+    },
+    "전북특별자치도 순창군 구림면 율북리 375-1": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:19.309Z"
+    },
+    "강원특별자치도 철원군 갈말읍 동막리 산197-59": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:20.386Z"
+    },
+    "강원특별자치도 양구군 국토정중앙면 창리 산12": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:21.463Z"
+    },
+    "강원특별자치도 양구군 국토정중앙면 가오작리 1156": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:22.911Z"
+    },
+    "대구광역시 중구 상서동 17": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:24.374Z"
+    },
+    "경상북도 울진군 온정면 덕산리 373-8": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:25.833Z"
+    },
+    "경상북도 울진군 온정면 덕인리 1578": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:27.300Z"
+    },
+    "경상북도 울진군 온정면 덕인리 산95": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:28.376Z"
+    },
+    "경기도 용인시 처인구 모현읍 갈담리 산54-88": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:29.455Z"
+    },
+    "강원특별자치도 고성군 토성면 신평리 465-72": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:30.899Z"
+    },
+    "대구광역시 달성군 유가읍 용리 245": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:32.345Z"
+    },
+    "경상북도 성주군 월항면 대산리 66": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:33.795Z"
+    },
+    "충청남도 천안시 동남구 목천읍 천정리 2277": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:34.870Z"
+    },
+    "인천광역시 부평구 부평동 756-196": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:36.324Z"
+    },
+    "강원특별자치도 철원군 근남면 육단리 산88-2": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:37.400Z"
+    },
+    "경기도 광주시 도척면 추곡리 349-7": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:38.845Z"
+    },
+    "충청북도 괴산군 청천면 여사왕리 산94": {
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-27T04:31:39.921Z"
+    },
+    "경기도 평택시 오성면 창내리 352-5": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:42.820Z"
+    },
+    "강원특별자치도 영월군 김삿갓면 각동리 509-15": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:47.562Z"
+    },
+    "경상남도 사천시 사남면 종천리 333": {
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-27T04:31:49.015Z"
+    }
+  },
   "report": {
-    "candidates": 263,
-    "new_verified": 1,
+    "candidates": 256,
+    "attempted": 255,
+    "new_verified": 25,
+    "failed": 230,
+    "remaining": 230,
+    "status_counts": {
+      "detail_redirect": 73,
+      "detail_not_matched": 152,
+      "verified": 25,
+      "road_not_matched": 2,
+      "address_not_matched": 3
+    },
     "complete": false
   }
 }
