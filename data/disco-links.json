@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T04:38:08.734Z",
+  "checked_at": "2026-12-28T02:36:16.778Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -1817,6 +1817,14 @@
       "code": "pwfjz2y",
       "kind": "lot",
       "checked_at": "2026-12-27T04:38:07.984Z"
+    },
+    "전남광주통합특별시 나주시 세지면 송제리 675": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 나주시 세지면 송제리 675",
+      "address": "전남광주통합특별시 나주시 세지면 송제리 675",
+      "code": "rei4vme",
+      "kind": "lot",
+      "checked_at": "2026-12-28T02:36:09.680Z"
     }
   },
   "attempts": {
@@ -1993,18 +2001,53 @@
       "status": "detail_not_matched",
       "http_status": null,
       "checked_at": "2026-12-27T04:37:59.469Z"
+    },
+    "경기도 부천시 원미구 춘의동 130-5": {
+      "resolver_version": 2,
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-28T02:36:08.098Z"
+    },
+    "전남광주통합특별시 목포시 산정로 128": {
+      "resolver_version": 2,
+      "status": "road_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-28T02:36:11.767Z"
+    },
+    "전남광주통합특별시 영암군 시종면 구산리 전남광주통합특별시 영암군 시종면 월송리 69": {
+      "resolver_version": 2,
+      "status": "address_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-28T02:36:12.706Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 전남광주통합특별시 영암군 시종면 월송리 445": {
+      "resolver_version": 2,
+      "status": "address_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-28T02:36:13.645Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 전남광주통합특별시 영암군 시종면 치리길 43-7": {
+      "resolver_version": 2,
+      "status": "road_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-28T02:36:15.086Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 전남광주통합특별시 영암군 시종면 월송리 464": {
+      "resolver_version": 2,
+      "status": "address_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-28T02:36:16.027Z"
     }
   },
   "report": {
-    "candidates": 256,
-    "attempted": 230,
-    "new_verified": 201,
-    "failed": 29,
-    "remaining": 29,
+    "candidates": 263,
+    "attempted": 7,
+    "new_verified": 1,
+    "failed": 6,
+    "remaining": 35,
     "status_counts": {
-      "verified": 201,
-      "detail_redirect": 6,
-      "detail_not_matched": 18,
+      "detail_not_matched": 1,
+      "verified": 1,
       "road_not_matched": 2,
       "address_not_matched": 3
     },
