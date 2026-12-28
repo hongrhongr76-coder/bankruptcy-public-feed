@@ -1,13 +1,12 @@
 {
-  "checked_at_kst": "2026-12-28T11:36:09.510456+09:00",
+  "checked_at_kst": "2026-12-28T21:23:52.012776+09:00",
   "scope": "Stored court notice IDs; PDF copies only; no nationwide recheck",
   "total": 1325,
   "active_notices": 537,
   "active_pdf_saved": 537,
   "counts": {
-    "already_saved": 1322,
-    "failed": 2,
-    "restored": 1
+    "already_saved": 1323,
+    "failed": 2
   },
   "records": {
     "36594": {
@@ -5165,7 +5164,7 @@
     },
     "35763": {
       "status": "failed",
-      "checked_at": "2026-12-28T10:40:35.637731+09:00",
+      "checked_at": "2026-12-28T21:23:51.311810+09:00",
       "reason": "mirror_http_404"
     },
     "35762": {
@@ -7305,7 +7304,7 @@
     },
     "36075": {
       "status": "failed",
-      "checked_at": "2026-12-28T10:40:34.642177+09:00",
+      "checked_at": "2026-12-28T21:23:50.399540+09:00",
       "reason": "mirror_http_404"
     },
     "31315": {
@@ -8597,7 +8596,7 @@
       "sha256": "f14c57d3ca499389aad3c693fc2b8f93c1a0cfa78ac6bbd15efb58cf243cc5df"
     },
     "36895": {
-      "status": "restored",
+      "status": "already_saved",
       "checked_at": "2026-12-28T11:36:08.809691+09:00",
       "source": "public_pdf_mirror",
       "bytes": 196881,
