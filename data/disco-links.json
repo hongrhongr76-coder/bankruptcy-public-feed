@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T02:36:16.778Z",
+  "checked_at": "2026-12-29T04:34:38.203Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -1825,6 +1825,62 @@
       "code": "rei4vme",
       "kind": "lot",
       "checked_at": "2026-12-28T02:36:09.680Z"
+    },
+    "충청남도 예산군 덕산면 신평리 102-25": {
+      "status": "verified",
+      "requested": "충청남도 예산군 덕산면 신평리 102-25",
+      "address": "충청남도 예산군 덕산면 신평리 102-25",
+      "code": "xkncytw",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:27.164Z"
+    },
+    "경상북도 의성군 옥산면 정자리 178": {
+      "status": "verified",
+      "requested": "경상북도 의성군 옥산면 정자리 178",
+      "address": "경상북도 의성군 옥산면 정자리 178",
+      "code": "s3zih2f",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:28.711Z"
+    },
+    "경상북도 의성군 옥산면 정자리 180": {
+      "status": "verified",
+      "requested": "경상북도 의성군 옥산면 정자리 180",
+      "address": "경상북도 의성군 옥산면 정자리 180",
+      "code": "7a1zezr",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:31.358Z"
+    },
+    "경상북도 의성군 옥산면 정자리 156": {
+      "status": "verified",
+      "requested": "경상북도 의성군 옥산면 정자리 156",
+      "address": "경상북도 의성군 옥산면 정자리 156",
+      "code": "gmozdv2",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:32.881Z"
+    },
+    "경상남도 창원시 의창구 동읍 단계리 산62": {
+      "status": "verified",
+      "requested": "경상남도 창원시 의창구 동읍 단계리 산62",
+      "address": "경상남도 창원시 의창구 동읍 단계리 산62",
+      "code": "f1y8t83",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:34.407Z"
+    },
+    "경상남도 창녕군 이방면 송곡리 91-1": {
+      "status": "verified",
+      "requested": "경상남도 창녕군 이방면 송곡리 91-1",
+      "address": "경상남도 창녕군 이방면 송곡리 91-1",
+      "code": "10ztmlb",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:35.931Z"
+    },
+    "경상남도 창원시 의창구 동읍 단계리 산41": {
+      "status": "verified",
+      "requested": "경상남도 창원시 의창구 동읍 단계리 산41",
+      "address": "경상남도 창원시 의창구 동읍 단계리 산41",
+      "code": "a0zypab",
+      "kind": "lot",
+      "checked_at": "2026-12-29T04:34:37.452Z"
     }
   },
   "attempts": {
@@ -2037,19 +2093,23 @@
       "status": "address_not_matched",
       "http_status": null,
       "checked_at": "2026-12-28T02:36:16.027Z"
+    },
+    "경상북도 의성군 옥산면 정자리 179": {
+      "resolver_version": 2,
+      "status": "detail_redirect",
+      "http_status": 302,
+      "checked_at": "2026-12-29T04:34:29.826Z"
     }
   },
   "report": {
-    "candidates": 263,
-    "attempted": 7,
-    "new_verified": 1,
-    "failed": 6,
-    "remaining": 35,
+    "candidates": 270,
+    "attempted": 8,
+    "new_verified": 7,
+    "failed": 1,
+    "remaining": 36,
     "status_counts": {
-      "detail_not_matched": 1,
-      "verified": 1,
-      "road_not_matched": 2,
-      "address_not_matched": 3
+      "verified": 7,
+      "detail_redirect": 1
     },
     "complete": false
   }
