@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T04:34:38.203Z",
+  "checked_at": "2026-12-30T03:14:06.909Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -1881,6 +1881,22 @@
       "code": "a0zypab",
       "kind": "lot",
       "checked_at": "2026-12-29T04:34:37.452Z"
+    },
+    "경상남도 창원시 의창구 동읍 용정리 16-27": {
+      "status": "verified",
+      "requested": "경상남도 창원시 의창구 동읍 용정리 16-27",
+      "address": "경상남도 창원시 의창구 동읍 용정리 16-27",
+      "code": "xs118ko",
+      "kind": "lot",
+      "checked_at": "2026-12-30T03:14:04.641Z"
+    },
+    "경상북도 고령군 다산면 곽촌리 469": {
+      "status": "verified",
+      "requested": "경상북도 고령군 다산면 곽촌리 469",
+      "address": "경상북도 고령군 다산면 곽촌리 469",
+      "code": "gu6egjl",
+      "kind": "lot",
+      "checked_at": "2026-12-30T03:14:06.159Z"
     }
   },
   "attempts": {
@@ -2102,14 +2118,13 @@
     }
   },
   "report": {
-    "candidates": 270,
-    "attempted": 8,
-    "new_verified": 7,
-    "failed": 1,
-    "remaining": 36,
+    "candidates": 271,
+    "attempted": 2,
+    "new_verified": 2,
+    "failed": 0,
+    "remaining": 35,
     "status_counts": {
-      "verified": 7,
-      "detail_redirect": 1
+      "verified": 2
     },
     "complete": false
   }
