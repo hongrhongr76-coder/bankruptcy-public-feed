@@ -46,27 +46,67 @@ export function discoTitleMatches(html,address,pnu){
  // and number plus a valid PNU matching the requested lot, never a loose search.
  return shown.split(' ').length>=3&&canonical.endsWith(' '+shown)&&discoPnuMatches(pnu,canonical);
 }
-// Returns only a unique matching parcel, and verifies that its detail page
-// names that very parcel. A returned code alone is insufficient.
+// Normalize a search suggestion only when its address ends in an exact number.
+// A trailing building label separated by a comma is not part of the address.
+function suggestionAddress(raw,kind){
+ if(typeof raw!=='string')return '';
+ const address=discoCanonicalAddress(raw.split(',')[0]);
+ return discoAddressKind(address)===kind?address:'';
+}
+async function discoSuggestions(query,fetcher){
+ const result=await discoRead('https://search.disco.re/typeahead/?phrase='+encodeURIComponent(query),fetcher);
+ return (Array.isArray(result?.suggestions)?result.suggestions:[]).map(x=>({road:suggestionAddress(x?.road,'road'),lot:suggestionAddress(x?.jibun,'lot')})).filter(x=>x.road);
+}
+// The alternate road lookup is safe only if the search results map it to
+// exactly one lot, and that lot equals the requested address.
+function uniqueRoadForLot(rows,lot){
+ const roads=[...new Set(rows.filter(x=>x.lot===lot).map(x=>x.road))];
+ return roads.length===1&&rows.every(x=>x.road!==roads[0]||x.lot===lot)?roads[0]:'';
+}
+async function discoCheckLot(lot,road,fetcher){
+ const params=new URLSearchParams({lat:'',lng:'',address:road?'':lot.replace(/산(?=\d)/g,'산 '),road_address:road||'',to_main_address:'0'});
+ const result=await discoRead(discoOrigin+'/home/check_uuid/?'+params,fetcher);
+ if(!discoCodeValid(result?.u)||discoCanonicalAddress(result?.address)!==lot||(result?.pnu!==undefined&&!discoPnuMatches(result.pnu,lot)))return {status:'address_not_matched'};
+ const page=await discoRead(discoOrigin+'/d/'+result.u,fetcher,true);
+ if(!discoTitleMatches(page,lot,result.pnu)&&!(road&&discoTitleMatches(page,road)))return {status:'detail_not_matched'};
+ return {status:'verified',code:result.u};
+}
+function lookupFailure(e){return {status:e.reason||'upstream_unavailable',http_status:e.httpStatus||null};}
+const canTryAlternate=r=>['address_not_matched','detail_not_matched','detail_redirect'].includes(r.status);
+// Exact lot first; then use the independently cross-matched road address.
+// Never relax address identity in either branch.
 export async function resolveDiscoAddress(raw,fetcher=fetch){
  const requested=discoCanonicalAddress(raw),kind=discoAddressKind(requested);
  if(!kind)return {status:'invalid_address'};
- let lot=requested;
+ let lot=requested,road='';
+ const verified=r=>({status:'verified',requested,address:lot,code:r.code,kind,checked_at:new Date().toISOString()});
  try{
   if(kind==='road'){
-   const result=await discoRead('https://search.disco.re/typeahead/?phrase='+encodeURIComponent(requested),fetcher);
-   const matches=[...new Set((Array.isArray(result?.suggestions)?result.suggestions:[]).filter(x=>discoCanonicalAddress(x?.road)===requested&&discoAddressKind(x?.jibun)==='lot').map(x=>discoCanonicalAddress(x.jibun)))];
-   if(matches.length!==1)return {status:matches.length?'ambiguous_road':'road_not_matched'};
-   lot=matches[0];
+   const rows=await discoSuggestions(requested,fetcher);
+   const matches=[...new Set(rows.filter(x=>x.road===requested).map(x=>x.lot))];
+   if(matches.length!==1||!matches[0])return {status:matches.length>1?'ambiguous_road':'road_not_matched'};
+   lot=matches[0];road=requested;
   }
-  const params=new URLSearchParams({lat:'',lng:'',address:lot.replace(/산(?=\d)/g,'산 '),road_address:'',to_main_address:'0'});
-  const result=await discoRead(discoOrigin+'/home/check_uuid/?'+params,fetcher);
-  if(!discoCodeValid(result?.u)||discoCanonicalAddress(result?.address)!==lot||(result?.pnu!==undefined&&!discoPnuMatches(result.pnu,lot)))return {status:'address_not_matched'};
-  const url=discoOrigin+'/d/'+result.u;
-  const page=await discoRead(url,fetcher,true);
-  if(!discoTitleMatches(page,lot,result.pnu))return {status:'detail_not_matched'};
-  return {status:'verified',requested,address:lot,code:result.u,kind,checked_at:new Date().toISOString()};
- }catch(e){return {status:e.reason||'upstream_unavailable',http_status:e.httpStatus||null};}
+  let first;
+  try{first=await discoCheckLot(lot,'',fetcher)}catch(e){first=lookupFailure(e)}
+  if(first.status==='verified')return verified(first);
+  if(!canTryAlternate(first))return first;
+  try{
+   if(!road){
+    road=uniqueRoadForLot(await discoSuggestions(lot,fetcher),lot);
+    if(!road)return first;
+    // Independently query the road too: a search for the lot alone may
+    // omit other parcels associated with a shared building address.
+    const matches=[...new Set((await discoSuggestions(road,fetcher)).filter(x=>x.road===road).map(x=>x.lot))];
+    if(matches.length!==1||matches[0]!==lot)return first;
+   }
+   const alternate=await discoCheckLot(lot,road,fetcher);
+   return alternate.status==='verified'?verified(alternate):alternate;
+  }catch(e){
+   const alternate=lookupFailure(e);
+   return alternate.http_status&&[403,429,503].includes(alternate.http_status)?alternate:first;
+  }
+ }catch(e){return lookupFailure(e)}
 }
 
 // One bounded pass after the existing daily feed; no hourly rechecks.
@@ -88,6 +128,8 @@ async function main(){
  const already=new Set(seed.existing.map(discoCanonicalAddress));
  const candidates=new Set();
  const add=raw=>{const normalized=propertyPlace(raw);if(normalized&&!already.has(normalized))candidates.add(normalized)};
+ // Known public notice address that was missing from the previous seed; resolve, never assume its code.
+ add('서울특별시 강서구 화곡동 58-2');
  for(const raw of seed.addresses)add(raw);
  const feed=readJson('data/feed.json',{}),court=feed.report?.court,mirror=feed.report?.pasanja;
  const active=new Set([...(court?.current_ids||[]),...(mirror?.current_ids||[])].map(String));
@@ -104,14 +146,14 @@ async function main(){
   if(row.asset!=='부동산'||row.cancelled||!row.end||row.end.slice(0,10)<today)continue;
   for(const lot of row.lots||[])add(lot.address);
  }
- const selected=[...candidates].filter(x=>!prior.records[x]&&(prior.attempts[x]?.resolver_version!==2||!prior.attempts[x]?.checked_at||Date.now()-Date.parse(prior.attempts[x].checked_at)>7*86400000));
+ const selected=[...candidates].filter(x=>!prior.records[x]&&(prior.attempts[x]?.resolver_version!==3||!prior.attempts[x]?.checked_at||Date.now()-Date.parse(prior.attempts[x].checked_at)>7*86400000));
  // New addresses first, capped to keep the request volume bounded.
  const limit=300;
  let attempts=0,verified=0,failures=0,consecutive=0;const counts={};
  for(const requested of selected.slice(0,limit)){
   const r=await resolveDiscoAddress(requested);attempts++;
   if(r.status==='verified'){prior.records[requested]=r;delete prior.attempts[requested];verified++;consecutive=0;}
-  else{prior.attempts[requested]={resolver_version:2,status:r.status,http_status:r.http_status||null,checked_at:new Date().toISOString()};failures++;consecutive=['upstream_http','upstream_unavailable','invalid_json'].includes(r.status)?consecutive+1:0;}
+  else{prior.attempts[requested]={resolver_version:3,status:r.status,http_status:r.http_status||null,checked_at:new Date().toISOString()};failures++;consecutive=['upstream_http','upstream_unavailable','invalid_json'].includes(r.status)?consecutive+1:0;}
   counts[r.status]=(counts[r.status]||0)+1;
   // Stop on service denial/rate limit rather than retrying or evading restrictions.
   if([403,429,503].includes(r.http_status)||consecutive>=3)break;
