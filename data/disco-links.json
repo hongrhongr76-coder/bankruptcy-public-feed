@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T03:19:56.297Z",
+  "checked_at": "2026-12-31T13:56:57.394Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -1897,182 +1897,212 @@
       "code": "gu6egjl",
       "kind": "lot",
       "checked_at": "2026-12-30T03:14:06.159Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 69": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 영암군 시종면 월송리 69",
+      "address": "전남광주통합특별시 영암군 시종면 월송리 69",
+      "code": "8034oqf",
+      "kind": "lot",
+      "checked_at": "2026-12-31T13:55:48.473Z"
+    },
+    "전남광주통합특별시 영암군 시종면 월송리 446-2": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 영암군 시종면 월송리 446-2",
+      "address": "전남광주통합특별시 영암군 시종면 월송리 446-2",
+      "code": "k1wbmmf",
+      "kind": "lot",
+      "checked_at": "2026-12-31T13:55:49.896Z"
+    },
+    "전남광주통합특별시 해남군 문내면 학동리 552": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 해남군 문내면 학동리 552",
+      "address": "전남광주통합특별시 해남군 문내면 학동리 552",
+      "code": "lpvfeu2",
+      "kind": "lot",
+      "checked_at": "2026-12-31T13:56:04.699Z"
+    },
+    "경상남도 창녕군 창녕읍 교하리 32-7": {
+      "status": "verified",
+      "requested": "경상남도 창녕군 창녕읍 교하리 32-7",
+      "address": "경상남도 창녕군 창녕읍 교하리 32-7",
+      "code": "nxkdney",
+      "kind": "lot",
+      "checked_at": "2026-12-31T13:56:53.778Z"
+    },
+    "경상남도 창녕군 장마면 신구리 429": {
+      "status": "verified",
+      "requested": "경상남도 창녕군 장마면 신구리 429",
+      "address": "경상남도 창녕군 장마면 신구리 429",
+      "code": "ojc15d",
+      "kind": "lot",
+      "checked_at": "2026-12-31T13:56:55.222Z"
+    },
+    "전남광주통합특별시 여수시 율촌면 월산리 1265-5": {
+      "status": "verified",
+      "requested": "전남광주통합특별시 여수시 율촌면 월산리 1265-5",
+      "address": "전남광주통합특별시 여수시 율촌면 월산리 1265-5",
+      "code": "31zyun5",
+      "kind": "lot",
+      "checked_at": "2026-12-31T13:56:56.644Z"
     }
   },
   "attempts": {
-    "전남광주통합특별시 영암군 시종면 월송리 69": {
-      "resolver_version": 2,
-      "status": "detail_redirect",
-      "http_status": 302,
-      "checked_at": "2026-12-27T04:32:45.682Z"
-    },
-    "전남광주통합특별시 영암군 시종면 월송리 446-2": {
-      "resolver_version": 2,
-      "status": "detail_redirect",
-      "http_status": 302,
-      "checked_at": "2026-12-27T04:32:51.127Z"
-    },
     "경상남도 양산시 동면 사송리 1242": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:33:01.053Z"
+      "checked_at": "2026-12-31T13:55:53.569Z"
     },
     "서울특별시 서초구 반포대로 24": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "road_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:33:12.827Z"
+      "checked_at": "2026-12-31T13:55:54.879Z"
     },
     "강원특별자치도 횡성군 강림면 강림리 2191": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-27T04:33:25.209Z"
+      "checked_at": "2026-12-31T13:55:56.555Z"
     },
     "경상남도 사천시 이흘동 41": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:33:51.764Z"
+      "checked_at": "2026-12-31T13:55:57.833Z"
     },
     "경상남도 사천시 이흘동 42-1": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:33:52.669Z"
+      "checked_at": "2026-12-31T13:55:59.098Z"
     },
     "경상남도 사천시 이흘동 산11-4": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:33:53.573Z"
+      "checked_at": "2026-12-31T13:56:00.367Z"
     },
     "경기도 김포시 대곶면 대명리 487-21": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:34:34.199Z"
+      "checked_at": "2026-12-31T13:56:02.144Z"
     },
     "광주광역시 남구 용대로 128": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "road_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:34:35.810Z"
-    },
-    "전남광주통합특별시 해남군 문내면 학동리 552": {
-      "resolver_version": 2,
-      "status": "detail_redirect",
-      "http_status": 302,
-      "checked_at": "2026-12-27T04:34:36.878Z"
+      "checked_at": "2026-12-31T13:56:03.276Z"
     },
     "경기도 화성시 만세구 팔탄면 구장리 209-4": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:34:46.887Z"
+      "checked_at": "2026-12-31T13:56:06.470Z"
     },
     "서울특별시 동대문구 용두동 788": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:34:52.589Z"
+      "checked_at": "2026-12-31T13:56:10.018Z"
     },
     "경기도 파주시 조리읍 대원리 311-5": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:35:24.390Z"
+      "checked_at": "2026-12-31T13:56:12.976Z"
     },
     "강원특별자치도 영월군 영월읍 덕포리 505-11": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:35:28.639Z"
+      "checked_at": "2026-12-31T13:56:14.944Z"
     },
     "인천광역시 서구 검암동 14-6": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-27T04:36:20.848Z"
+      "checked_at": "2026-12-31T13:56:16.380Z"
     },
     "충청북도 제천시 청전동 51-5": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:36:46.592Z"
+      "checked_at": "2026-12-31T13:56:19.432Z"
     },
     "서울특별시 구로구 오류동 18-3": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:36:53.727Z"
+      "checked_at": "2026-12-31T13:56:22.585Z"
     },
     "경상남도 밀양시 내이동 720-10": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:36:58.010Z"
+      "checked_at": "2026-12-31T13:56:24.706Z"
     },
     "서울특별시 구로구 개봉동 139-143": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:05.173Z"
+      "checked_at": "2026-12-31T13:56:27.241Z"
     },
     "서울특별시 마포구 동교동 185-7": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:06.615Z"
+      "checked_at": "2026-12-31T13:56:29.855Z"
     },
     "서울특별시 광진구 군자동 88-37": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:08.042Z"
+      "checked_at": "2026-12-31T13:56:33.050Z"
     },
     "인천광역시 부평구 십정동 350-5": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:09.487Z"
+      "checked_at": "2026-12-31T13:56:35.815Z"
     },
     "부산광역시 북구 만덕동 963": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:35.739Z"
+      "checked_at": "2026-12-31T13:56:38.615Z"
     },
     "부산광역시 북구 구포동 1203-10": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:37.148Z"
+      "checked_at": "2026-12-31T13:56:41.422Z"
     },
     "대구광역시 중구 상서동 17": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:47.063Z"
+      "checked_at": "2026-12-31T13:56:44.156Z"
     },
     "강원특별자치도 고성군 토성면 신평리 465-72": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:54.166Z"
+      "checked_at": "2026-12-31T13:56:46.725Z"
     },
     "충청남도 천안시 동남구 목천읍 천정리 2277": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-27T04:37:58.058Z"
+      "checked_at": "2026-12-31T13:56:48.185Z"
     },
     "인천광역시 부평구 부평동 756-196": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-27T04:37:59.469Z"
+      "checked_at": "2026-12-31T13:56:50.930Z"
     },
     "경기도 부천시 원미구 춘의동 130-5": {
       "resolver_version": 2,
@@ -2111,19 +2141,31 @@
       "checked_at": "2026-12-28T02:36:16.027Z"
     },
     "경상북도 의성군 옥산면 정자리 179": {
-      "resolver_version": 2,
+      "resolver_version": 3,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-29T04:34:29.826Z"
+      "checked_at": "2026-12-31T13:56:52.343Z"
+    },
+    "서울특별시 강서구 화곡동 58-2": {
+      "resolver_version": 3,
+      "status": "detail_not_matched",
+      "http_status": null,
+      "checked_at": "2026-12-31T13:55:47.047Z"
     }
   },
   "report": {
-    "candidates": 265,
-    "attempted": 0,
-    "new_verified": 0,
-    "failed": 0,
-    "remaining": 30,
-    "status_counts": {},
+    "candidates": 270,
+    "attempted": 34,
+    "new_verified": 6,
+    "failed": 28,
+    "remaining": 28,
+    "status_counts": {
+      "detail_not_matched": 19,
+      "verified": 6,
+      "road_not_matched": 2,
+      "detail_redirect": 4,
+      "address_not_matched": 3
+    },
     "complete": false
   }
 }
