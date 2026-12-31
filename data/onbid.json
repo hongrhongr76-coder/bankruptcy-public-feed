@@ -48603,7 +48603,60 @@
       "end": "2027-01-13 16:00",
       "opening": "2027-01-14 10:00",
       "round": "3",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072675",
+          "name": "기아 중형차 셀토스 1598cc",
+          "address": "충남 천안시 동남구",
+          "category": "승용차",
+          "price": 18630000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        },
+        {
+          "id": "2026-1200-072674",
+          "name": "기아 소형차 봉고3 2497cc",
+          "address": "충남 천안시 동남구",
+          "category": "화물차",
+          "price": 5265000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        },
+        {
+          "id": "2026-1200-072673",
+          "name": "기아 소형차 봉고3 2497cc",
+          "address": "충남 천안시 동남구",
+          "category": "화물차",
+          "price": 6885000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        },
+        {
+          "id": "2026-1200-072672",
+          "name": "현대 소형차 포터2 2497cc",
+          "address": "충남 천안시 동남구",
+          "category": "화물차",
+          "price": 8910000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        },
+        {
+          "id": "2026-1200-072671",
+          "name": "기아 소형차 봉고3 윙바디 2497cc",
+          "address": "충남 천안시 동남구",
+          "category": "화물차",
+          "price": 18630000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921316&pbctNo=10135540&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921436",
@@ -50806,7 +50859,24 @@
       "end": "2027-01-18 16:00",
       "opening": "2027-01-19 10:00",
       "round": "11",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 12884000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135772&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -50819,7 +50889,24 @@
       "end": "2027-01-18 16:00",
       "opening": "2027-01-19 10:00",
       "round": "11",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 3220000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135668&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -50832,7 +50919,24 @@
       "end": "2027-01-18 16:00",
       "opening": "2027-01-19 10:00",
       "round": "11",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 3220000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135742&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -50845,7 +50949,24 @@
       "end": "2027-01-18 16:00",
       "opening": "2027-01-19 10:00",
       "round": "11",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 55833000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135689&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -50858,7 +50979,24 @@
       "end": "2027-01-18 16:00",
       "opening": "2027-01-19 10:00",
       "round": "11",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 1610000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135722&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -50871,7 +51009,24 @@
       "end": "2027-01-19 16:00",
       "opening": "2027-01-20 10:00",
       "round": "12",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 10307000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135773&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -50884,7 +51039,24 @@
       "end": "2027-01-19 16:00",
       "opening": "2027-01-20 10:00",
       "round": "12",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 2576000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135669&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -50897,7 +51069,24 @@
       "end": "2027-01-19 16:00",
       "opening": "2027-01-20 10:00",
       "round": "12",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 2576000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135743&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -50910,7 +51099,24 @@
       "end": "2027-01-19 16:00",
       "opening": "2027-01-20 10:00",
       "round": "12",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 44666000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135690&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -50923,7 +51129,24 @@
       "end": "2027-01-19 16:00",
       "opening": "2027-01-20 10:00",
       "round": "12",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 1288000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135723&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -50936,7 +51159,24 @@
       "end": "2027-01-20 16:00",
       "opening": "2027-01-21 10:00",
       "round": "13",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 8246000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135774&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -50949,7 +51189,24 @@
       "end": "2027-01-20 16:00",
       "opening": "2027-01-21 10:00",
       "round": "13",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 2060000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135670&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -50962,7 +51219,24 @@
       "end": "2027-01-20 16:00",
       "opening": "2027-01-21 10:00",
       "round": "13",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 2060000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135744&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -50975,7 +51249,24 @@
       "end": "2027-01-20 16:00",
       "opening": "2027-01-21 10:00",
       "round": "13",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 35372000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135691&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -50988,7 +51279,24 @@
       "end": "2027-01-20 16:00",
       "opening": "2027-01-21 10:00",
       "round": "13",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 1030000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135724&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -51001,7 +51309,24 @@
       "end": "2027-01-21 16:00",
       "opening": "2027-01-22 10:00",
       "round": "14",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 6597000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135775&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -51014,7 +51339,24 @@
       "end": "2027-01-21 16:00",
       "opening": "2027-01-22 10:00",
       "round": "14",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 1648000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135671&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51027,7 +51369,24 @@
       "end": "2027-01-21 16:00",
       "opening": "2027-01-22 10:00",
       "round": "14",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 1648000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135745&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51040,7 +51399,24 @@
       "end": "2027-01-21 16:00",
       "opening": "2027-01-22 10:00",
       "round": "14",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 28585000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135692&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -51053,7 +51429,24 @@
       "end": "2027-01-21 16:00",
       "opening": "2027-01-22 10:00",
       "round": "14",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 824000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135725&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -51066,7 +51459,24 @@
       "end": "2027-01-22 16:00",
       "opening": "2027-01-25 10:00",
       "round": "15",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 5277000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135776&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -51079,7 +51489,24 @@
       "end": "2027-01-22 16:00",
       "opening": "2027-01-25 10:00",
       "round": "15",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 1318000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135672&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51092,7 +51519,24 @@
       "end": "2027-01-22 16:00",
       "opening": "2027-01-25 10:00",
       "round": "15",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 1318000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135746&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51105,7 +51549,24 @@
       "end": "2027-01-22 16:00",
       "opening": "2027-01-25 10:00",
       "round": "15",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 22868000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135693&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -51118,7 +51579,24 @@
       "end": "2027-01-22 16:00",
       "opening": "2027-01-25 10:00",
       "round": "15",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 659000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135726&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -51131,7 +51609,24 @@
       "end": "2027-01-25 16:00",
       "opening": "2027-01-26 10:00",
       "round": "16",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 5000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135777&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -51144,7 +51639,24 @@
       "end": "2027-01-25 16:00",
       "opening": "2027-01-26 10:00",
       "round": "16",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 1054000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135673&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51157,7 +51669,24 @@
       "end": "2027-01-25 16:00",
       "opening": "2027-01-26 10:00",
       "round": "16",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 1054000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135747&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51170,7 +51699,24 @@
       "end": "2027-01-25 16:00",
       "opening": "2027-01-26 10:00",
       "round": "16",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 18294000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135694&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -51183,7 +51729,24 @@
       "end": "2027-01-25 16:00",
       "opening": "2027-01-26 10:00",
       "round": "16",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 527000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135727&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -51196,7 +51759,24 @@
       "end": "2027-01-26 16:00",
       "opening": "2027-01-27 10:00",
       "round": "17",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 4200000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135778&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -51209,7 +51789,24 @@
       "end": "2027-01-26 16:00",
       "opening": "2027-01-27 10:00",
       "round": "17",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 843000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135674&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51222,7 +51819,24 @@
       "end": "2027-01-26 16:00",
       "opening": "2027-01-27 10:00",
       "round": "17",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 843000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135748&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51235,7 +51849,24 @@
       "end": "2027-01-26 16:00",
       "opening": "2027-01-27 10:00",
       "round": "17",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 14635000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135695&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -51248,7 +51879,24 @@
       "end": "2027-01-26 16:00",
       "opening": "2027-01-27 10:00",
       "round": "17",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 422000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135728&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921380",
@@ -51261,7 +51909,24 @@
       "end": "2027-01-27 16:00",
       "opening": "2027-01-28 10:00",
       "round": "18",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072654",
+          "name": "이씨플라자 데이터 및 도메인",
+          "address": "서울 강남구",
+          "category": "서버및하드웨어",
+          "price": 3360000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921380&pbctNo=10135779&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -51274,7 +51939,24 @@
       "end": "2027-01-27 16:00",
       "opening": "2027-01-28 10:00",
       "round": "18",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 674000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135675&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51287,7 +51969,24 @@
       "end": "2027-01-27 16:00",
       "opening": "2027-01-28 10:00",
       "round": "18",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 674000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135749&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51300,7 +51999,24 @@
       "end": "2027-01-27 16:00",
       "opening": "2027-01-28 10:00",
       "round": "18",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 11708000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135696&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921395",
@@ -51313,7 +52029,24 @@
       "end": "2027-01-27 16:00",
       "opening": "2027-01-28 10:00",
       "round": "18",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072661",
+          "name": "비상장회사 티에프엠 주식회사에 대한 보통주식 10,000주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 300000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921395&pbctNo=10135729&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921389",
@@ -51326,7 +52059,24 @@
       "end": "2027-01-28 16:00",
       "opening": "2027-01-29 10:00",
       "round": "19",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 539000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135676&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51339,7 +52089,24 @@
       "end": "2027-01-28 16:00",
       "opening": "2027-01-29 10:00",
       "round": "19",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 539000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135750&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51352,7 +52119,24 @@
       "end": "2027-01-28 16:00",
       "opening": "2027-01-29 10:00",
       "round": "19",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 9366000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135697&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921358",
@@ -51485,7 +52269,24 @@
       "end": "2027-01-29 16:00",
       "opening": "2027-02-01 10:00",
       "round": "20",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072618",
+          "name": "비상장회사 아폴로플래닛앤컨텐츠 주식회사에 대한 주식 117,725주",
+          "address": "",
+          "category": "유가증권(주식, 채권 등)",
+          "price": 431000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921389&pbctNo=10135677&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921379",
@@ -51498,7 +52299,24 @@
       "end": "2027-01-29 16:00",
       "opening": "2027-02-01 10:00",
       "round": "20",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072659",
+          "name": "무형자산(특허권)",
+          "address": "",
+          "category": "특허권",
+          "price": 500000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921379&pbctNo=10135751&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51511,7 +52329,24 @@
       "end": "2027-01-29 16:00",
       "opening": "2027-02-01 10:00",
       "round": "20",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 7492000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135698&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51524,7 +52359,24 @@
       "end": "2027-02-01 16:00",
       "opening": "2027-02-02 10:00",
       "round": "21",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 5993000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135699&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51537,7 +52389,24 @@
       "end": "2027-02-02 16:00",
       "opening": "2027-02-03 10:00",
       "round": "22",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 4794000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135700&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51550,7 +52419,24 @@
       "end": "2027-02-03 16:00",
       "opening": "2027-02-04 10:00",
       "round": "23",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 3835000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135701&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51563,7 +52449,24 @@
       "end": "2027-02-04 16:00",
       "opening": "2027-02-05 10:00",
       "round": "24",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 3068000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135702&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51576,7 +52479,24 @@
       "end": "2027-02-05 16:00",
       "opening": "2027-02-10 10:00",
       "round": "25",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 2454000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135703&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     },
     {
       "no": "921391",
@@ -51589,7 +52509,24 @@
       "end": "2027-02-10 16:00",
       "opening": "2027-02-11 10:00",
       "round": "26",
-      "updatedAt": "2026-12-31T12:44:45.866845+09:00"
+      "updatedAt": "2026-12-31T13:45:03.277Z",
+      "lots": [
+        {
+          "id": "2026-1200-072621",
+          "name": "보증금 반환채권",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 2000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표 후속 페이지",
+        "checked_at": "2026-12-31T13:45:03.277Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135704&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     }
   ],
   "detail_status": {
@@ -51613,9 +52550,11 @@
       "verified_lot_rows": 141,
       "exact_matching_rounds": 130,
       "filled_rounds": 130,
-      "remaining_future_rounds_without_prices": 53,
-      "notices_remaining": 6,
-      "scope": "공개 상세 원문 표의 물건 관리번호, 회차, 입찰 시작·마감 일시 일치; 전체 온비드 수집 완료 아님"
+      "remaining_future_rounds_without_prices": 0,
+      "notices_remaining": 0,
+      "scope": "공개 상세 원문 표의 물건 관리번호, 회차, 입찰 시작·마감 일시 일치; 전체 온비드 수집 완료 아님",
+      "followup_checked_at": "2026-12-31T13:45:03.277Z",
+      "followup_filled_rounds": 53
     }
   },
   "public_check": {
