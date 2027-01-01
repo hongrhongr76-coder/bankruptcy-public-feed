@@ -427,5 +427,36 @@
       ]
     }
   ],
-  "note": "공개 검색 범위 3개 자산유형 전체. 원문 신규 4건의 5회차 가격 확인. 2~5회차는 공고별 회차번호와 물건관리번호 확인, 공식 PBCT 식별자 미확인이라 추정하지 않음. API 전기간·공개 낙찰결과 전수 검증 미완료."
+  "note": "공개 검색 범위 3개 자산유형 전체. 원문 신규 4건의 5회차 가격 확인. 2~5회차는 공고별 회차번호와 물건관리번호 확인, 공식 PBCT 식별자 미확인이라 추정하지 않음. API 전기간·공개 낙찰결과 전수 검증 미완료.",
+  "repository_check_after_merge": {
+    "records": 1987,
+    "unique_pairs": 1987,
+    "new_exact_pairs": 4,
+    "missing_public_pairs": [],
+    "existing_records_preserved": true
+  },
+  "site_reconciliation_after_merge": {
+    "checked_at_kst": "2027-01-01T12:59:01.270+09:00",
+    "verified_new_notice_ids": [
+      "921635",
+      "921645",
+      "921629",
+      "921602"
+    ],
+    "site_total_before": 1799,
+    "site_total_after": 1803,
+    "site_onbid_standalone_after": 436,
+    "complete_within_scope_for_new_notices": true,
+    "remaining_round_bid_identifiers": 16,
+    "existing_regressions_checked": [
+      "36123",
+      "36072",
+      "36346",
+      "36356",
+      "36864",
+      "916447"
+    ],
+    "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
+    "note": "공고번호별 실제 검색 1건씩 확인. 기존 36072 혜성팰리스 제2동 503호 및 916447 싼타페/그랜저/투싼 정상. 신규 공고별 2~5회차 가격은 proof에 보존; 해당 회차 PBCT 확인 전 site에는 1회차만 넣음."
+  }
 }
