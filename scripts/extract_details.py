@@ -1,11 +1,59 @@
 """Conservative PDF enrichment. Only explicitly labelled asset addresses and unambiguous bid tables are published."""
-import json,re,subprocess,tempfile,urllib.request,datetime,concurrent.futures
+import json,re,subprocess,tempfile,urllib.request,datetime,concurrent.futures,hashlib,sys
 from pathlib import Path
 BASE='https://pub-1d31fbeccd2a487890cf402c2a380ea2.r2.dev/pdfs/'
 DATE=r'(20\d\d)\s*[.년]\s*(\d{1,2})\s*[.월]\s*(\d{1,2})\s*[.일]?'
 AMOUNT=r'(\d{1,3}(?:,\d{3})+|0)'
 PROVINCE=r'(?:서울(?:특별시|시)?|부산(?:광역시)?|대구(?:광역시)?|인천(?:광역시|시)?|광주(?:광역시)?|대전(?:광역시)?|울산(?:광역시)?|세종(?:특별자치시)?|경기(?:도)?|강원(?:특별자치도|도)?|충북|충남|전북|전남|경북|경남|충청북도|충청남도|전라북도|전라남도|전북특별자치도|경상북도|경상남도|제주(?:특별자치도|도)?)'
 ADDR=re.compile(r'^\s*(?:부동산\s*)?소재지\s+('+PROVINCE+r'\s+[가-힣0-9\s]{2,42}?(?:[동리읍면로길가])\s*(?:산\s*)?\d+(?:-\d+)?)(?=\s|,|$)',re.M)
+TABLE_PRICE=re.compile(r'^최저(?:가)?(?:입찰|매각)(?:금액|가격|가액|금|가)(?:\(원\)|\(만원\))?$')
+TABLE_DATE=re.compile(r'^입찰(?:서)?(?:제출)?(?:마감)?(?:일시|일자|일|기한)$')
+TABLE_DAY=re.compile(r'(20\d{2})\s*[.년/-]\s*(\d{1,2})\s*[.월/-]\s*(\d{1,2})\s*[.일]?')
+def parse_exact_table(text):
+ # Read labelled columns, not the nearest number. Never identify an opening
+ # date or a deposit as the closing date or minimum price.
+ lines=text.replace('，',',').splitlines()
+ # Individually sold/multi-price offerings are unsafe to collapse to one series.
+ blocked=re.search(r'개별\s*입찰|개별\s*매각|물건별|추가\s*현금|반환채무',text)
+ asset_section=re.split(r'\n\s*2\s*[.]',text,maxsplit=1)[0]
+ single_unit=len(set(re.findall(r'제?\s*\d+\s*층\s*제?\s*\d+\s*호',asset_section)))==1
+ if blocked and not single_unit:return []
+ if re.search(r'물건별|추가\s*현금',text):return []
+ candidates=[]
+ for i,line in enumerate(lines):
+  cols=re.split(r'[ \t]{2,}',line.strip())
+  heads=[re.sub(r'\s+','',x) for x in cols]
+  if not heads or heads[0] not in ('회차','차수','횟수'):continue
+  if any(re.search(r'물건|자산|품목|소재지|지번|번호',x) for x in heads[1:]):continue
+  pi=[j for j,x in enumerate(heads) if TABLE_PRICE.fullmatch(x)]
+  di=[j for j,x in enumerate(heads) if TABLE_DATE.fullmatch(x)]
+  if len(pi)!=1 or len(di)!=1:continue
+  p,d=pi[0],di[0]
+  unit=10000 if '(만원)' in heads[p] else 1
+  rows=[];invalid=False
+  for row in lines[i+1:i+50]:
+   if not row.strip():continue
+   fields=re.split(r'[ \t]{2,}',row.strip())
+   numbered=bool(re.fullmatch(r'(?:제\s*)?\d{1,2}\s*(?:회차|차|회)?',fields[0]))
+   if not numbered:
+    if rows:break
+    continue
+   if len(fields)<=max(p,d):invalid=True;break
+   n=int(re.search(r'\d+',fields[0])[0])
+   dates=list(TABLE_DAY.finditer(fields[d]))
+   if len(dates)!=1 or re.search(r'~|～|부터',fields[d]):invalid=True;break
+   try:day=datetime.date(*map(int,dates[0].groups())).isoformat()
+   except ValueError:invalid=True;break
+   # Allow an explicit per-cell 만원 suffix, but never double-multiply.
+   mp=re.fullmatch(r'(?:금\s*)?(\d{1,3}(?:,\d{3})+|\d+)\s*(만원|원)?',fields[p])
+   if not mp:invalid=True;break
+   if unit==10000 and mp[2]=='원':invalid=True;break
+   price=int(mp[1].replace(',',''))*(10000 if mp[2]=='만원' else unit)
+   if not 0<price<=10**14:invalid=True;break
+   rows.append([day,price,n])
+  if not invalid and len(rows)>=2 and [x[2] for x in rows]==list(range(1,len(rows)+1)) and all(a[0]<=b[0] and a[1]>=b[1] for a,b in zip(rows,rows[1:])):candidates.append(rows)
+ if candidates and all(x==candidates[0] for x in candidates):return candidates[0]
+ return []
 def parse(text):
  text=text.replace('，',',')
  # Only accept an unambiguous single asset address in the asset section, before bidding instructions.
@@ -13,6 +61,10 @@ def parse(text):
  addresses=set(ADDR.findall(section))
  result={}
  if len(addresses)==1: result['address']=addresses.pop().strip()
+ exact=parse_exact_table(text)
+ if exact:
+  result['rounds']=exact
+  return result
  # Do not infer price for multiple properties or cash-only/assumption conditions.
  if re.search(r'개별\s*입찰|개별\s*매각|물건별|추가\s*현금|보증금\s*반환채무|단위\s*[:：]?\s*만원|최저입찰가\s*\(만원\)',text): return result
  rows=[]
@@ -129,5 +181,52 @@ def main():
     if any(previous.get(k)!=v for k,v in result.items()):records[key]={**previous,**result,'source':status,'checked_at':stamp}
  path.write_text(json.dumps({'schema':1,'checked_at':stamp,'records':records,'attempts':attempts},ensure_ascii=False,separators=(',',':'))+'\n')
  print('attempted',len(selected),'records',len(records))
-if __name__=='__main__':main()
+def recheck_archived_prices(target_path):
+ # One bounded pass over the user-visible missing-price notices; no new
+ # network downloads and no overwrites of known rounds.
+ path=Path('data/details.json')
+ prior=json.loads(path.read_text())
+ feed=json.loads(Path('data/feed.json').read_text())
+ targets=set(map(str,json.loads(Path(target_path).read_text())['ids']))
+ indexed={str(r['id']):r for r in feed['records']}
+ records=prior['records'];attempts=prior['attempts'];stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
+ today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).date().isoformat()
+ outcomes={};updated=[]
+ def verify(key):
+  r=indexed.get(key)
+  if not r:return key,None,'not_in_feed'
+  if any(x in r['title'] for x in ('취소 표기','취하 표기','정정 표기')):return key,None,'cancel_or_amendment'
+  if records.get(key,{}).get('rounds'):return key,None,'existing_rounds_preserved'
+  if not isinstance(r.get('listedPrice'),int) or r['listedPrice']<=0:return key,None,'no_independent_list_price'
+  p=Path('data/notice-pdfs')/(key+'.pdf')
+  if not key.isdecimal() or not p.is_file() or p.stat().st_size>MAX_PDF_BYTES:return key,None,'archive_unavailable'
+  try:
+   raw=p.read_bytes()
+   if not raw.startswith(b'%PDF-'):return key,None,'invalid_pdf'
+   s=subprocess.run(['pdftotext','-layout',str(p),'-'],capture_output=True,timeout=20,check=True).stdout.decode('utf-8','replace')
+   rows=parse_exact_table(s)
+   if not rows:return key,None,'table_not_unambiguous'
+   if rows[0][1]!=r['listedPrice']:return key,None,'list_price_mismatch'
+   if rows[-1][0]<today:return key,None,'all_rounds_past'
+   old=records.get(key,{})
+   if old.get('schedule') and [(x[0],x[2]) for x in old['schedule']]!=[(x[0],x[2]) for x in rows]:return key,None,'schedule_conflict'
+   return key,{'rounds':rows,'schedule':old.get('schedule') or [[a,None,n] for a,_,n in rows],'source':'partial_or_verified','checked_at':stamp,'price_verification':{'method':'labelled_pdf_table_and_list_price','pdf_sha256':hashlib.sha256(raw).hexdigest(),'source_path':str(p),'checked_at':stamp}},'verified'
+  except Exception:return key,None,'extract_error'
+ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+  for key,result,status in ex.map(verify,sorted(targets)):
+   outcomes[key]=status
+   if result:
+    records[key]={**records.get(key,{}),**result}
+    attempts[key]={**attempts.get(key,{}),'at':stamp,'status':'partial_or_verified','pdf_source':'archived_public_pdf'}
+    updated.append(key)
+ if updated:
+  prior['checked_at']=stamp
+  path.write_text(json.dumps(prior,ensure_ascii=False,separators=(',',':'))+'\n')
+ report={'schema':1,'checked_at':stamp,'target_count':len(targets),'updated':updated,'outcomes':outcomes}
+ Path('data/price-recheck-report-2027-01-01.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+ print(json.dumps({'target_count':len(targets),'updated':len(updated),'status_counts':{x:list(outcomes.values()).count(x) for x in set(outcomes.values())}},ensure_ascii=False))
+if __name__=='__main__':
+ if len(sys.argv)==3 and sys.argv[1]=='--price-recheck':recheck_archived_prices(sys.argv[2])
+ else:main()
+
 
