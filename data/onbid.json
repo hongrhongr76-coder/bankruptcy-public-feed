@@ -52527,6 +52527,142 @@
         "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921391&pbctNo=10135704&iPinFlag=&urlAdr=",
         "identity": "공개 물건관리번호"
       }
+    },
+    {
+      "no": "921635",
+      "bid": "10136455",
+      "management": "202612-48042-00",
+      "asset": "부동산",
+      "court": "수원회생법원",
+      "posted": "2026-12-31",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-14 16:00",
+      "opening": "2027-01-15 10:00",
+      "round": "1",
+      "updatedAt": "2027-01-01T03:55:00.000Z",
+      "publicTitle": "파산재산(상가) 매각공고",
+      "publicLotNumber": "2026-1100-059875",
+      "publicPrice": 1000000,
+      "publicDetailSource": "official_public_notice_detail",
+      "lots": [
+        {
+          "id": "2026-1100-059875",
+          "name": "강원특별자치도 춘천시 퇴계동 1017 춘천시너스카펠라복합빌딩 제지하1층 제비119호 근린생활시설",
+          "address": "강원특별자치도 춘천시 퇴계동 1017 춘천시너스카펠라복합빌딩 제지하1층 제비119호",
+          "category": "문화및집회시설",
+          "price": 1000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표",
+        "checked_at": "2027-01-01T03:55:00.000Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921635&pbctNo=10136455&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
+    },
+    {
+      "no": "921645",
+      "bid": "10136450",
+      "management": "202612-48028-00",
+      "asset": "부동산",
+      "court": "수원회생법원",
+      "posted": "2026-12-31",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-14 16:00",
+      "opening": "2027-01-15 10:00",
+      "round": "1",
+      "updatedAt": "2027-01-01T03:55:00.000Z",
+      "publicTitle": "파산재산(상가) 매각공고",
+      "publicLotNumber": "2026-1100-059882",
+      "publicPrice": 4000000,
+      "publicDetailSource": "official_public_notice_detail",
+      "lots": [
+        {
+          "id": "2026-1100-059882",
+          "name": "강원특별자치도 춘천시 퇴계동 1017 춘천시너스카펠라복합빌딩 제1층 179호 문화및집회시설",
+          "address": "강원특별자치도 춘천시 퇴계동 1017 춘천시너스카펠라복합빌딩 제1층 179호",
+          "category": "문화및집회시설",
+          "price": 4000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표",
+        "checked_at": "2027-01-01T03:55:00.000Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921645&pbctNo=10136450&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
+    },
+    {
+      "no": "921629",
+      "bid": "10136420",
+      "management": "202612-48036-00",
+      "asset": "채권",
+      "court": "서울회생법원",
+      "posted": "2026-12-31",
+      "start": "2027-01-07 10:00",
+      "end": "2027-01-08 17:00",
+      "opening": "2027-01-11 11:00",
+      "round": "1",
+      "updatedAt": "2027-01-01T03:55:00.000Z",
+      "publicTitle": "(주)레스트 보유 채권 매각 및 유찰조건부 환가 포기 공고",
+      "publicLotNumber": "2026-1200-073374",
+      "publicPrice": 52820000,
+      "publicDetailSource": "official_public_notice_detail",
+      "lots": [
+        {
+          "id": "2026-1200-073374",
+          "name": "(주)레스트 보유 채권 매각",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 52820000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표",
+        "checked_at": "2027-01-01T03:55:00.000Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921629&pbctNo=10136420&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
+    },
+    {
+      "no": "921602",
+      "bid": "10136287",
+      "management": "202612-47985-00",
+      "asset": "지식재산권",
+      "court": "서울회생법원",
+      "posted": "2026-12-31",
+      "start": "2027-01-07 10:00",
+      "end": "2027-01-08 17:00",
+      "opening": "2027-01-11 11:00",
+      "round": "1",
+      "updatedAt": "2027-01-01T03:55:00.000Z",
+      "publicTitle": "(주)플랜인피닛 보유 자산(특허권 등) 매각 및 유찰조건부 환가 포기 공고",
+      "publicLotNumber": "2026-1200-073263",
+      "publicPrice": 5000000,
+      "publicDetailSource": "official_public_notice_detail",
+      "lots": [
+        {
+          "id": "2026-1200-073263",
+          "name": "(주)플랜인피닛 보유 자산(특허권 등) 매각",
+          "address": "",
+          "category": "기타권리및증권",
+          "price": 5000000,
+          "appraisal": null,
+          "status": "입찰준비중"
+        }
+      ],
+      "price_verification": {
+        "source": "온비드 공식 공고 상세 물건정보 표",
+        "checked_at": "2027-01-01T03:55:00.000Z",
+        "source_url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921602&pbctNo=10136287&iPinFlag=&urlAdr=",
+        "identity": "공개 물건관리번호"
+      }
     }
   ],
   "detail_status": {
@@ -52555,24 +52691,38 @@
       "scope": "공개 상세 원문 표의 물건 관리번호, 회차, 입찰 시작·마감 일시 일치; 전체 온비드 수집 완료 아님",
       "followup_checked_at": "2026-12-31T13:45:03.277Z",
       "followup_filled_rounds": 53
+    },
+    "latest_public_verification": {
+      "checked_at_kst": "2027-01-01T12:54:27.256+09:00",
+      "new_verified_notice_count": 4,
+      "new_verified_round_prices": 20,
+      "merged_exact_bid_rounds": 4,
+      "round_bid_identity_pending": 16,
+      "proof_path": "data/onbid-public-verification-2027-01-01.json",
+      "new_notice_ids": [
+        "921635",
+        "921645",
+        "921629",
+        "921602"
+      ]
     }
   },
   "public_check": {
-    "checked_at_kst": "2026-12-29T12:47:26.201+09:00",
+    "checked_at_kst": "2027-01-01T12:54:27.256+09:00",
     "complete_within_scope": true,
-    "published_from": "2025-12-30",
-    "published_to": "2026-12-29",
-    "bid_from": "2026-12-29",
-    "bid_to": "2027-12-28",
+    "published_from": "2026-01-02",
+    "published_to": "2027-01-01",
+    "bid_from": "2027-01-01",
+    "bid_to": "2027-12-31",
     "pages": 3,
-    "reported_total": 97,
-    "verified_count": 97,
+    "reported_total": 93,
+    "verified_count": 93,
     "duplicates": 1,
-    "unique_pairs": 96,
+    "unique_pairs": 92,
     "categories": [
       {
         "code": "0001",
-        "total": 33,
+        "total": 35,
         "pages": 1,
         "complete": true
       },
@@ -52584,12 +52734,12 @@
       },
       {
         "code": "0003",
-        "total": 54,
+        "total": 48,
         "pages": 1,
         "complete": true
       }
     ],
-    "proof_path": "data/onbid-public-verification-2026-12-29.json",
+    "proof_path": "data/onbid-public-verification-2027-01-01.json",
     "cross_asset_overlap": [
       "920448:10133599"
     ]
