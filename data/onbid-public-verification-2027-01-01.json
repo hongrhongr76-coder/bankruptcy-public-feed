@@ -427,7 +427,7 @@
       ]
     }
   ],
-  "note": "공개 검색 범위 3개 자산유형 전체. 원문 신규 4건의 5회차 가격 확인. 2~5회차는 공고별 회차번호와 물건관리번호 확인, 공식 PBCT 식별자 미확인이라 추정하지 않음. API 전기간·공개 낙찰결과 전수 검증 미완료.",
+  "note": "공개 검색 범위 3개 자산유형 전체. 원문 신규 4건의 5회차 가격 확인. 2~5회차는 공고별 회차번호와 물건관리번호 확인, 공식 PBCT 식별자 미확인이라 추정하지 않음. API 전기간·공개 낙찰결과 전수 검증 미완료. 최근 한 달 공개 개찰결과 목록은 별도 전수 검증을 완료했으나 개별 낙찰가격 및 전기간 결과는 미완료.",
   "repository_check_after_merge": {
     "records": 1987,
     "unique_pairs": 1987,
@@ -458,5 +458,96 @@
     ],
     "site_url": "https://bankruptcy-auction-finder.reedysundae5.chatgpt.site/",
     "note": "공고번호별 실제 검색 1건씩 확인. 기존 36072 혜성팰리스 제2동 503호 및 916447 싼타페/그랜저/투싼 정상. 신규 공고별 2~5회차 가격은 proof에 보존; 해당 회차 PBCT 확인 전 site에는 1회차만 넣음."
+  },
+  "public_award_result_list_check": {
+    "source": "https://www.onbid.co.kr/op/cltrpbancinf/bidrsltmng/pbancbidrslt/PbancBidRsltController/mvmnPbancBidRsltClg.do",
+    "checked_at_kst": "2027-01-01T13:00:47.506+09:00",
+    "published_from": "2026-01-02",
+    "published_to": "2027-01-01",
+    "opening_from": "2026-12-01",
+    "opening_to": "2027-01-01",
+    "scope": "파산자산 3개 자산유형, 최근 한 달 개찰결과 목록의 공개 페이지 전수 확인",
+    "complete_within_scope_for_result_list": true,
+    "reported_total": 1043,
+    "verified_count": 1043,
+    "unique_pairs": 1033,
+    "cross_asset_overlaps": 10,
+    "states": {
+      "개찰완료": 1026,
+      "개찰준비중": 15,
+      "개찰중": 2
+    },
+    "categories": [
+      {
+        "asset": "0001",
+        "count": 256,
+        "unique": 256,
+        "pages": 3,
+        "page_counts": [
+          100,
+          100,
+          56
+        ],
+        "first": "920988:10134862",
+        "last": "915911:10124083",
+        "sorted_pair_hash": 3623753177
+      },
+      {
+        "asset": "0002",
+        "count": 84,
+        "unique": 84,
+        "pages": 1,
+        "page_counts": [
+          84
+        ],
+        "first": "919804:10132146",
+        "last": "913442:10118754",
+        "sorted_pair_hash": 756020187
+      },
+      {
+        "asset": "0003",
+        "count": 703,
+        "unique": 703,
+        "pages": 8,
+        "page_counts": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          3
+        ],
+        "first": "919366:10131354",
+        "last": "914797:10121921",
+        "sorted_pair_hash": 2081148155
+      }
+    ],
+    "sorted_unique_pair_hash": 1818482823,
+    "duplicate_pairs": [
+      "917469:10127218",
+      "917469:10127219",
+      "917469:10127220",
+      "917469:10127221",
+      "917469:10127222",
+      "914487:10121317",
+      "914487:10121318",
+      "914487:10121319",
+      "914487:10121320",
+      "914487:10121321"
+    ],
+    "cancelled_pairs": [
+      "916677:10125539",
+      "916677:10125538",
+      "916677:10125537",
+      "918595:10129673",
+      "918595:10129674",
+      "918595:10129675"
+    ],
+    "cancelled_already_correct_in_repository": 6,
+    "changed_cancellation_count": 0,
+    "award_price_detail_complete": false,
+    "note": "개찰완료는 낙찰 완료와 동일하지 않음. 개별 매각결과·낙찰금액은 전수 확인하지 못했으므로 낙찰을 추정하거나 기존 기록을 변경하지 않음."
   }
 }
