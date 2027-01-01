@@ -6,7 +6,7 @@ DATE=r'(20\d\d)\s*[.년]\s*(\d{1,2})\s*[.월]\s*(\d{1,2})\s*[.일]?'
 AMOUNT=r'(\d{1,3}(?:,\d{3})+|0)'
 PROVINCE=r'(?:서울(?:특별시|시)?|부산(?:광역시)?|대구(?:광역시)?|인천(?:광역시|시)?|광주(?:광역시)?|대전(?:광역시)?|울산(?:광역시)?|세종(?:특별자치시)?|경기(?:도)?|강원(?:특별자치도|도)?|충북|충남|전북|전남|경북|경남|충청북도|충청남도|전라북도|전라남도|전북특별자치도|경상북도|경상남도|제주(?:특별자치도|도)?)'
 ADDR=re.compile(r'^\s*(?:부동산\s*)?소재지\s+('+PROVINCE+r'\s+[가-힣0-9\s]{2,42}?(?:[동리읍면로길가])\s*(?:산\s*)?\d+(?:-\d+)?)(?=\s|,|$)',re.M)
-TABLE_PRICE=re.compile(r'^최저(?:가)?(?:입찰|매각)(?:금액|가격|가액|금|가)(?:\(원\)|\(만원\))?$')
+TABLE_PRICE=re.compile(r'^최저(?:가)?(?:입찰|매각|응찰)(?:금액|가격|가액|금|가)(?:\(원\)|\(만원\))?$')
 TABLE_DATE=re.compile(r'^입찰(?:서)?(?:제출)?(?:마감)?(?:일시|일자|일|기한)$')
 TABLE_DAY=re.compile(r'(20\d{2})\s*[.년/-]\s*(\d{1,2})\s*[.월/-]\s*(\d{1,2})\s*[.일]?')
 def parse_exact_table(text):
@@ -45,10 +45,10 @@ def parse_exact_table(text):
    try:day=datetime.date(*map(int,dates[0].groups())).isoformat()
    except ValueError:invalid=True;break
    # Allow an explicit per-cell 만원 suffix, but never double-multiply.
-   mp=re.fullmatch(r'(?:금\s*)?(\d{1,3}(?:,\d{3})+|\d+)\s*(만원|원)?',fields[p])
+   mp=re.fullmatch(r'(?:금\s*)?(\d{1,3}(?:,\d{3})+|\d+)\s*(만\s*원|원)?',fields[p])
    if not mp:invalid=True;break
    if unit==10000 and mp[2]=='원':invalid=True;break
-   price=int(mp[1].replace(',',''))*(10000 if mp[2]=='만원' else unit)
+   price=int(mp[1].replace(',',''))*(10000 if mp[2] and re.sub(r'\s+','',mp[2])=='만원' else unit)
    if not 0<price<=10**14:invalid=True;break
    rows.append([day,price,n])
   if not invalid and len(rows)>=2 and [x[2] for x in rows]==list(range(1,len(rows)+1)) and all(a[0]<=b[0] and a[1]>=b[1] for a,b in zip(rows,rows[1:])):candidates.append(rows)
