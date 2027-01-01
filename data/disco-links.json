@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T04:10:45.471Z",
+  "checked_at": "2027-01-01T04:12:42.707Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -2297,299 +2297,343 @@
       "code": "p3m5a7o",
       "kind": "lot",
       "checked_at": "2027-01-01T04:10:40.914Z"
+    },
+    "서울특별시 강서구 화곡동 58-2": {
+      "status": "verified",
+      "requested": "서울특별시 강서구 화곡동 58-2",
+      "address": "서울특별시 강서구 화곡동 58-2",
+      "code": "1faryp2",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:28.139Z"
+    },
+    "경상남도 양산시 동면 사송리 1242": {
+      "status": "verified",
+      "requested": "경상남도 양산시 동면 사송리 1242",
+      "address": "경상남도 양산시 동면 사송리 1242",
+      "code": "ujxxirv",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:29.700Z"
+    },
+    "경기도 김포시 대곶면 대명리 487-21": {
+      "status": "verified",
+      "requested": "경기도 김포시 대곶면 대명리 487-21",
+      "address": "경기도 김포시 대곶면 대명리 487-21",
+      "code": "28e22ya",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:38.966Z"
+    },
+    "서울특별시 동대문구 용두동 788": {
+      "status": "verified",
+      "requested": "서울특별시 동대문구 용두동 788",
+      "address": "서울특별시 동대문구 용두동 788",
+      "code": "dfm5d1",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:43.681Z"
+    },
+    "경기도 파주시 조리읍 대원리 311-5": {
+      "status": "verified",
+      "requested": "경기도 파주시 조리읍 대원리 311-5",
+      "address": "경기도 파주시 조리읍 대원리 311-5",
+      "code": "73o2s3c",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:45.250Z"
+    },
+    "강원특별자치도 영월군 영월읍 덕포리 505-11": {
+      "status": "verified",
+      "requested": "강원특별자치도 영월군 영월읍 덕포리 505-11",
+      "address": "강원특별자치도 영월군 영월읍 덕포리 505-11",
+      "code": "6vnpii",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:46.815Z"
+    },
+    "충청북도 제천시 청전동 51-5": {
+      "status": "verified",
+      "requested": "충청북도 제천시 청전동 51-5",
+      "address": "충청북도 제천시 청전동 51-5",
+      "code": "txy8yl",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:50.498Z"
+    },
+    "서울특별시 구로구 오류동 18-3": {
+      "status": "verified",
+      "requested": "서울특별시 구로구 오류동 18-3",
+      "address": "서울특별시 구로구 오류동 18-3",
+      "code": "n82a3c",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:52.064Z"
+    },
+    "경상남도 밀양시 내이동 720-10": {
+      "status": "verified",
+      "requested": "경상남도 밀양시 내이동 720-10",
+      "address": "경상남도 밀양시 내이동 720-10",
+      "code": "ska7v8",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:53.625Z"
+    },
+    "서울특별시 구로구 개봉동 139-143": {
+      "status": "verified",
+      "requested": "서울특별시 구로구 개봉동 139-143",
+      "address": "서울특별시 구로구 개봉동 139-143",
+      "code": "gunaz42",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:55.187Z"
+    },
+    "서울특별시 마포구 동교동 185-7": {
+      "status": "verified",
+      "requested": "서울특별시 마포구 동교동 185-7",
+      "address": "서울특별시 마포구 동교동 185-7",
+      "code": "e5k404",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:56.763Z"
+    },
+    "서울특별시 광진구 군자동 88-37": {
+      "status": "verified",
+      "requested": "서울특별시 광진구 군자동 88-37",
+      "address": "서울특별시 광진구 군자동 88-37",
+      "code": "rjwogvj",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:58.325Z"
+    },
+    "인천광역시 부평구 십정동 350-5": {
+      "status": "verified",
+      "requested": "인천광역시 부평구 십정동 350-5",
+      "address": "인천광역시 부평구 십정동 350-5",
+      "code": "3k6gjb",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:11:59.886Z"
+    },
+    "부산광역시 북구 만덕동 963": {
+      "status": "verified",
+      "requested": "부산광역시 북구 만덕동 963",
+      "address": "부산광역시 북구 만덕동 963",
+      "code": "wrjpgjo",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:01.449Z"
+    },
+    "부산광역시 북구 구포동 1203-10": {
+      "status": "verified",
+      "requested": "부산광역시 북구 구포동 1203-10",
+      "address": "부산광역시 북구 구포동 1203-10",
+      "code": "qzlczn",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:03.012Z"
+    },
+    "대구광역시 중구 상서동 17": {
+      "status": "verified",
+      "requested": "대구광역시 중구 상서동 17",
+      "address": "대구광역시 중구 상서동 17",
+      "code": "h7u13qx",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:04.575Z"
+    },
+    "강원특별자치도 고성군 토성면 신평리 465-72": {
+      "status": "verified",
+      "requested": "강원특별자치도 고성군 토성면 신평리 465-72",
+      "address": "강원특별자치도 고성군 토성면 신평리 465-72",
+      "code": "mnumcr",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:06.135Z"
+    },
+    "인천광역시 부평구 부평동 756-196": {
+      "status": "verified",
+      "requested": "인천광역시 부평구 부평동 756-196",
+      "address": "인천광역시 부평구 부평동 756-196",
+      "code": "elloeiq",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:09.654Z"
+    },
+    "서울특별시 강북구 수유동 508-11": {
+      "status": "verified",
+      "requested": "서울특별시 강북구 수유동 508-11",
+      "address": "서울특별시 강북구 수유동 508-11",
+      "code": "fxqmza",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:16.229Z"
+    },
+    "경기도 김포시 김포한강10로 190": {
+      "status": "verified",
+      "requested": "경기도 김포시 김포한강10로 190",
+      "address": "경기도 김포시 구래동 6878-7",
+      "code": "k8enih",
+      "kind": "road",
+      "checked_at": "2027-01-01T04:12:18.573Z"
+    },
+    "서울특별시 강서구 등촌동 725": {
+      "status": "verified",
+      "requested": "서울특별시 강서구 등촌동 725",
+      "address": "서울특별시 강서구 등촌동 725",
+      "code": "2f2lfl0",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:29.499Z"
+    },
+    "강원특별자치도 춘천시 퇴계동 1017": {
+      "status": "verified",
+      "requested": "강원특별자치도 춘천시 퇴계동 1017",
+      "address": "강원특별자치도 춘천시 퇴계동 1017",
+      "code": "ixoouf",
+      "kind": "lot",
+      "checked_at": "2027-01-01T04:12:41.957Z"
     }
   },
   "attempts": {
-    "경상남도 양산시 동면 사송리 1242": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:55:53.569Z"
-    },
     "서울특별시 서초구 반포대로 24": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "road_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-31T13:55:54.879Z"
+      "checked_at": "2027-01-01T04:11:31.642Z"
     },
     "강원특별자치도 횡성군 강림면 강림리 2191": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-31T13:55:56.555Z"
+      "checked_at": "2027-01-01T04:11:33.374Z"
     },
     "경상남도 사천시 이흘동 41": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-31T13:55:57.833Z"
+      "checked_at": "2027-01-01T04:11:34.716Z"
     },
     "경상남도 사천시 이흘동 42-1": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-31T13:55:59.098Z"
+      "checked_at": "2027-01-01T04:11:36.054Z"
     },
     "경상남도 사천시 이흘동 산11-4": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-31T13:56:00.367Z"
-    },
-    "경기도 김포시 대곶면 대명리 487-21": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:02.144Z"
+      "checked_at": "2027-01-01T04:11:37.401Z"
     },
     "광주광역시 남구 용대로 128": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "road_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-31T13:56:03.276Z"
+      "checked_at": "2027-01-01T04:11:40.152Z"
     },
     "경기도 화성시 만세구 팔탄면 구장리 209-4": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2026-12-31T13:56:06.470Z"
-    },
-    "서울특별시 동대문구 용두동 788": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:10.018Z"
-    },
-    "경기도 파주시 조리읍 대원리 311-5": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:12.976Z"
-    },
-    "강원특별자치도 영월군 영월읍 덕포리 505-11": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:14.944Z"
+      "checked_at": "2027-01-01T04:11:42.115Z"
     },
     "인천광역시 서구 검암동 14-6": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-31T13:56:16.380Z"
-    },
-    "충청북도 제천시 청전동 51-5": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:19.432Z"
-    },
-    "서울특별시 구로구 오류동 18-3": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:22.585Z"
-    },
-    "경상남도 밀양시 내이동 720-10": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:24.706Z"
-    },
-    "서울특별시 구로구 개봉동 139-143": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:27.241Z"
-    },
-    "서울특별시 마포구 동교동 185-7": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:29.855Z"
-    },
-    "서울특별시 광진구 군자동 88-37": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:33.050Z"
-    },
-    "인천광역시 부평구 십정동 350-5": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:35.815Z"
-    },
-    "부산광역시 북구 만덕동 963": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:38.615Z"
-    },
-    "부산광역시 북구 구포동 1203-10": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:41.422Z"
-    },
-    "대구광역시 중구 상서동 17": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:44.156Z"
-    },
-    "강원특별자치도 고성군 토성면 신평리 465-72": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:46.725Z"
+      "checked_at": "2027-01-01T04:11:48.932Z"
     },
     "충청남도 천안시 동남구 목천읍 천정리 2277": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-31T13:56:48.185Z"
-    },
-    "인천광역시 부평구 부평동 756-196": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2026-12-31T13:56:50.930Z"
+      "checked_at": "2027-01-01T04:12:08.091Z"
     },
     "경기도 부천시 원미구 춘의동 130-5": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:09:05.554Z"
+      "checked_at": "2027-01-01T04:12:14.665Z"
     },
     "전남광주통합특별시 목포시 산정로 128": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "road_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:33.131Z"
+      "checked_at": "2027-01-01T04:12:32.480Z"
     },
     "전남광주통합특별시 영암군 시종면 구산리 전남광주통합특별시 영암군 시종면 월송리 69": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:34.724Z"
+      "checked_at": "2027-01-01T04:12:34.110Z"
     },
     "전남광주통합특별시 영암군 시종면 월송리 전남광주통합특별시 영암군 시종면 월송리 445": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:36.328Z"
+      "checked_at": "2027-01-01T04:12:35.750Z"
     },
     "전남광주통합특별시 영암군 시종면 월송리 전남광주통합특별시 영암군 시종면 치리길 43-7": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "road_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:37.820Z"
+      "checked_at": "2027-01-01T04:12:37.256Z"
     },
     "전남광주통합특별시 영암군 시종면 월송리 전남광주통합특별시 영암군 시종면 월송리 464": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:39.402Z"
+      "checked_at": "2027-01-01T04:12:38.866Z"
     },
     "경상북도 의성군 옥산면 정자리 179": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2026-12-31T13:56:52.343Z"
-    },
-    "서울특별시 강서구 화곡동 58-2": {
-      "resolver_version": 4,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2027-01-01T04:09:00.788Z"
+      "checked_at": "2027-01-01T04:12:40.388Z"
     },
     "서울특별시 중구 청계천로 298": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "ambiguous_road",
       "http_status": null,
-      "checked_at": "2027-01-01T04:09:02.100Z"
-    },
-    "서울특별시 강북구 수유동 508-11": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2027-01-01T04:09:29.625Z"
-    },
-    "경기도 김포시 김포한강10로 190": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2027-01-01T04:09:34.964Z"
+      "checked_at": "2027-01-01T04:12:10.988Z"
     },
     "경기도 포천시 영북면 자일리 경기도 포천시 영북면 자일리 377": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:09:53.174Z"
+      "checked_at": "2027-01-01T04:12:19.931Z"
     },
     "경기도 포천시 영북면 자일리 4319": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2027-01-01T04:09:54.685Z"
+      "checked_at": "2027-01-01T04:12:21.489Z"
     },
     "경상남도 진주시 상대동 경상남도 진주시 상대동 733-16": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:16.183Z"
+      "checked_at": "2027-01-01T04:12:22.917Z"
     },
     "인천광역시 영종구 운북동 산 경상북도 칠곡군 북삼읍 인평리 68": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:17.663Z"
+      "checked_at": "2027-01-01T04:12:24.419Z"
     },
     "서울특별시 영등포구 양평동 5": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2027-01-01T04:10:19.354Z"
+      "checked_at": "2027-01-01T04:12:26.179Z"
     },
     "서울특별시 영등포구 양평동 3": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "detail_redirect",
       "http_status": 302,
-      "checked_at": "2027-01-01T04:10:21.048Z"
-    },
-    "서울특별시 강서구 등촌동 725": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2027-01-01T04:10:27.116Z"
+      "checked_at": "2027-01-01T04:12:27.930Z"
     },
     "강원특별자치도 평창군.읍 노론리 15": {
-      "resolver_version": 3,
+      "resolver_version": 5,
       "status": "address_not_matched",
       "http_status": null,
-      "checked_at": "2027-01-01T04:10:28.611Z"
-    },
-    "강원특별자치도 춘천시 퇴계동 1017": {
-      "resolver_version": 3,
-      "status": "detail_not_matched",
-      "http_status": null,
-      "checked_at": "2027-01-01T04:10:44.722Z"
+      "checked_at": "2027-01-01T04:12:31.046Z"
     }
   },
   "report": {
     "candidates": 332,
-    "attempted": 63,
-    "new_verified": 44,
-    "failed": 19,
-    "remaining": 46,
+    "attempted": 46,
+    "new_verified": 22,
+    "failed": 24,
+    "remaining": 24,
     "status_counts": {
-      "detail_not_matched": 6,
-      "ambiguous_road": 1,
-      "verified": 44,
-      "address_not_matched": 7,
-      "detail_redirect": 3,
-      "road_not_matched": 2
+      "verified": 22,
+      "road_not_matched": 4,
+      "detail_redirect": 7,
+      "address_not_matched": 10,
+      "detail_not_matched": 2,
+      "ambiguous_road": 1
     },
     "complete": false
   }
