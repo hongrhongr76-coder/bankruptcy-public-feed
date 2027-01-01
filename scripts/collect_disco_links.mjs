@@ -68,7 +68,14 @@ async function discoCheckLot(lot,road,fetcher){
  const result=await discoRead(discoOrigin+'/home/check_uuid/?'+params,fetcher);
  if(!discoCodeValid(result?.u)||discoCanonicalAddress(result?.address)!==lot||(result?.pnu!==undefined&&!discoPnuMatches(result.pnu,lot)))return {status:'address_not_matched'};
  const page=await discoRead(discoOrigin+'/d/'+result.u,fetcher,true);
- if(!discoTitleMatches(page,lot,result.pnu)&&!(road&&discoTitleMatches(page,road)))return {status:'detail_not_matched'};
+ if(!discoTitleMatches(page,lot,result.pnu)&&!(road&&discoTitleMatches(page,road))){
+  // Diagnostic for this exact public parcel only; no unverified code is published.
+  if(lot==='서울특별시 강서구 화곡동 58-2'){
+   const title=discoDecodeTitle(page.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1]||'').trim();
+   console.log(JSON.stringify({disco_diagnostic:lot,code:result.u,title,road,exact_address_in_html:page.includes(lot)}));
+  }
+  return {status:'detail_not_matched'};
+ }
  return {status:'verified',code:result.u};
 }
 function lookupFailure(e){return {status:e.reason||'upstream_unavailable',http_status:e.httpStatus||null};}
@@ -146,14 +153,16 @@ async function main(){
   if(row.asset!=='부동산'||row.cancelled||!row.end||row.end.slice(0,10)<today)continue;
   for(const lot of row.lots||[])add(lot.address);
  }
- const selected=[...candidates].filter(x=>!prior.records[x]&&(prior.attempts[x]?.resolver_version!==3||!prior.attempts[x]?.checked_at||Date.now()-Date.parse(prior.attempts[x].checked_at)>7*86400000));
+ const resolverVersion=x=>x==='서울특별시 강서구 화곡동 58-2'?4:3;
+ const selected=[...candidates].filter(x=>!prior.records[x]&&(prior.attempts[x]?.resolver_version!==resolverVersion(x)||!prior.attempts[x]?.checked_at||Date.now()-Date.parse(prior.attempts[x].checked_at)>7*86400000));
+ selected.sort((a,b)=>Number(b==='서울특별시 강서구 화곡동 58-2')-Number(a==='서울특별시 강서구 화곡동 58-2'));
  // New addresses first, capped to keep the request volume bounded.
  const limit=300;
  let attempts=0,verified=0,failures=0,consecutive=0;const counts={};
  for(const requested of selected.slice(0,limit)){
   const r=await resolveDiscoAddress(requested);attempts++;
   if(r.status==='verified'){prior.records[requested]=r;delete prior.attempts[requested];verified++;consecutive=0;}
-  else{prior.attempts[requested]={resolver_version:3,status:r.status,http_status:r.http_status||null,checked_at:new Date().toISOString()};failures++;consecutive=['upstream_http','upstream_unavailable','invalid_json'].includes(r.status)?consecutive+1:0;}
+  else{prior.attempts[requested]={resolver_version:resolverVersion(requested),status:r.status,http_status:r.http_status||null,checked_at:new Date().toISOString()};failures++;consecutive=['upstream_http','upstream_unavailable','invalid_json'].includes(r.status)?consecutive+1:0;}
   counts[r.status]=(counts[r.status]||0)+1;
   // Stop on service denial/rate limit rather than retrying or evading restrictions.
   if([403,429,503].includes(r.http_status)||consecutive>=3)break;
