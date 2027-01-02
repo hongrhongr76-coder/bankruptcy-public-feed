@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T04:12:42.707Z",
+  "checked_at": "2027-01-02T03:05:39.936Z",
   "records": {
     "인천광역시 영종구 덕교동 186": {
       "status": "verified",
@@ -2622,19 +2622,12 @@
     }
   },
   "report": {
-    "candidates": 332,
-    "attempted": 46,
-    "new_verified": 22,
-    "failed": 24,
-    "remaining": 24,
-    "status_counts": {
-      "verified": 22,
-      "road_not_matched": 4,
-      "detail_redirect": 7,
-      "address_not_matched": 10,
-      "detail_not_matched": 2,
-      "ambiguous_road": 1
-    },
+    "candidates": 271,
+    "attempted": 0,
+    "new_verified": 0,
+    "failed": 0,
+    "remaining": 10,
+    "status_counts": {},
     "complete": false
   }
 }
